@@ -1626,6 +1626,10 @@ main {
     .carrito {
         width: 90%;
     }
+
+    .oferta-categorias__lista {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
 }
 
 /* MÓVILES */
@@ -1699,5 +1703,9 @@ main {
 
     h2 {
         font-size: 1.3rem;
+    }
+
+    .oferta-categorias__lista {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }

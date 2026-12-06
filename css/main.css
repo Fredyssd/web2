@@ -351,14 +351,6 @@ main {
     gap: 12px;
 }
 
-.redes-sociales__enlace {
-    color: var(--color-texto);
-    border-radius: 2px;
-    text-decoration: none;
-    font-size: 15px;
-    transition: all 0.3s ease;
-}
-
 .redes-sociales a:hover img {
     background-color: var(--color-verderesalto);
     border: 1px solid var(--color-superficie);
@@ -1051,14 +1043,6 @@ main {
 
 }
 
-.oferta__tarjeta .oferta__categoria {
-
-    margin: 0 0 10px;
-    color: var(--color-texto);
-    font-size: 9px;
-
-}
-
 .tarjeta-juego__accion,
 .oferta__categoria-accion {
 
@@ -1388,11 +1372,6 @@ main {
     width: 70%;
 }
 
-.carrito__titulo-contenedor {
-    display: flex;
-    align-items: center;
-    gap: 6px
-}
 
 /* juegos */
 
@@ -1429,9 +1408,6 @@ main {
     font-weight: bold;
 }
 
-.juego-carrito__información {
-    min-width: 0;
-}
 
 .juego-carrito__titulo {
     font-size: 15px;
@@ -1445,13 +1421,6 @@ main {
     line-height: 1.5;
     margin: 0 0 5px;
 
-}
-
-.juego-carrito__opciones {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 5px;
 }
 
 .juego-carrito__precio {

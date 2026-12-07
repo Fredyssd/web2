@@ -87,7 +87,6 @@ main {
 .header-inicio__izquierda {
 
     display: flex;
-    flex-direction: row;
     align-items: flex-start;
 
 
@@ -136,16 +135,11 @@ main {
     transition: background-color 0.3s ease, color 0.3s ease;
 }
 
+.navegacion-pag.activo,
 .navegacion-pag:hover {
 
     color: var(--color-fondotexto);
     background-color: var(--color-verderesalto);
-}
-
-.navegacion-pag.activo {
-    color: var(--color-fondotexto);
-    background-color: var(--color-verderesalto);
-
 }
 
 /*perfil*/
@@ -175,7 +169,12 @@ main {
 
 }
 
+
 /*menú desplegable*/
+.usuario__opcion {
+    font-size: 24px;
+}
+
 .usuario__menu {
 
     display: none;
@@ -206,11 +205,8 @@ main {
 
 }
 
-.usuario:hover .usuario__menu,
-.usuario:focus-within .usuario__menu {
-
+.usuario__menu.activo {
     display: block;
-
 }
 
 .header-inicio__inferior {
@@ -275,10 +271,8 @@ main {
 
     display: flex;
     align-items: center;
-    gap: 8px;
     padding: 9px 15px;
     text-decoration: none;
-    background-color: var(--color-transparente);
     border: 0.1px solid var(--color-verderesalto);
     border-radius: 5px;
     color: var(--color-verderesalto);

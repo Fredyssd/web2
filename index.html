@@ -6,12 +6,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Página inicial de Nexusstore">
     <meta property="og:title" content="Nexusstore - Tienda de juegos">
-    <meta property="og:description" content="Encuentra tus juegos">
+    <meta property="og:description" content="Encuentra tus juegos novedades y ofertas">
     <meta property="og:type" content="website">
     <link rel="icon" type="image/svg+xml" href="images/gamepad.svg">
     <meta property="og:image" content="images/logo.png">
     <link rel="stylesheet" href="css/main.css">
-    <title>Nexusstore</title>
+    <script src='js/main.js' defer></script>
+    <title>Nexusstore | Tienda de juegos</title>
 </head>
 
 <body>
@@ -39,15 +40,15 @@
                     </nav>
                 </div>
                 <div class="usuario">
-                    <button class="usuario__boton"><img src="images/perfil.jfif" alt="foto de perfil">
+                    <button class="usuario__boton" type="button" aria-expanded="false">
+                        <img src="images/perfil.jfif" alt="foto de perfil">
                         <span>NeonKarma77</span>
-                        <span class="usuario__flecha">▽</span>
+                        <span class="usuario__opcion" aria-hidden="true">☰</span>
                     </button>
 
                     <div class="usuario__menu">
                         <a href="#" title="perfil" aria-label="Ir a perfil de usuario">Perfil</a>
                         <a href="#" title="Cerrar sesión" aria-label="Cerrar perfil de usuario">Cerrar sesión</a>
-
                     </div>
                 </div>
             </div>
@@ -62,7 +63,7 @@
                 <!-- carrito -->
                 <div class="carrito-pago">
 
-                    <a href="carrito.html" class="carrito__boton">Agregar al carrito</a>
+                    <a href="carrito.html" class="carrito__boton">Ir al carrito</a>
                 </div>
             </div>
         </div>
@@ -75,26 +76,18 @@
         <div class="contenedor__inicio">
             <h1 class="titulo-inicio">DESTACADOS Y RECOMENDADOS</h1>
             <div class="exhibicion-juego__contenido">
-                <div class="exhibicion-juego__principal">
+                <button class="exhibicion-juego__principal" type="button" aria-label="Ver siguiente imagen">
                     <img src="images/juegos/blackd.jpg" alt="imagen juego principal">
 
-                </div>
+                </button>
 
                 <!-- imagen grande -->
                 <div class="exhibicion-juego__galeria">
-                    <h2 class="exhibicion-juego__titulo">Nombre del juego</h2>
-                    <div class="exhibicion-juego__miniaturas">
-                        <img src="images/juegos/blackd.jpg" alt="imagen juego">
-                        <img src="images/juegos/blackd.jpg" alt="imagen juego">
-                        <img src="images/juegos/blackd.jpg" alt="imagen juego">
-                        <img src="images/juegos/blackd.jpg" alt="imagen juego">
-                    </div>
-
+                    <h2 class="exhibicion-juego__titulo">Fallout 76</h2>
+                    <div class="exhibicion-juego__miniaturas"></div>
                     <div class="exhibicion-juego__compra">
-                        <div class="exhibicion-juego__descuento"><span>-20%</span></div>
-                        <div class="exhibicion-juego__precio">
-                            <span class="precio">59.99</span>
-                        </div>
+                        <div class="exhibicion-juego__descuento"><span></span></div>
+                        <div class="exhibicion-juego__precio"><span class="precio"></span></div>
                         <button class="exhibicion-juego__boton">AÑADIR AL CARRITO</button>
                     </div>
 
@@ -105,18 +98,11 @@
             <!-- opciones de juegos -->
             <div class="exhibicion-juego__controles">
 
-                <button class="control-juego control-juego--anterior">
+                <button class="control-juego control-juego--anterior" type="button" aria-label="juego anterior">
                     &#10094;
                 </button>
-
-                <div class="exhibicion-juego__indicadores">
-                    <button class="indicador indicador--activo" aria-label="Juego 1"></button>
-                    <button class="indicador" aria-label="Juego 2"></button>
-                    <button class="indicador" aria-label="Juego 3"></button>
-                    <button class="indicador" aria-label="Juego 4"></button>
-                </div>
-
-                <button class="control-juego control-juego--siguiente">
+                <div class="exhibicion-juego__indicadores"></div>
+                <button class="control-juego control-juego--siguiente" type="button" aria-label="juego siguiente">
                     &#10095;
                 </button>
             </div>

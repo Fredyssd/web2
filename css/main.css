@@ -7,10 +7,12 @@
     --color-bordes: rgb(24, 23, 23);
     --color-descuento: #1bc40c;
     --color-fondotexto: black;
-    --color-accion: rgba(255, 0, 0, 0.349);
+    --color-accion: rgba(255, 0, 0, 0.404);
     --color-aventura: rgba(128, 0, 128, 0.445);
     --color-deportes: rgba(0, 128, 0, 0.534);
     --color-estrategia: rgba(0, 0, 255, 0.473);
+    --color-simulacion: rgba(255, 153, 0, 0.473);
+    --color-terror: rgba(255, 0, 119, 0.473);
     --color-boton: #072332;
     --color-transparente: transparent;
     --color-texto-secundario: #9ca3af;
@@ -428,8 +430,6 @@ main {
 }
 
 .exhibicion-juego__contenido {
-
-    margin-top: 30px;
     display: grid;
     grid-template-columns: minmax(0, 13fr) minmax(0, 7fr);
     gap: 20px;
@@ -504,13 +504,10 @@ main {
     aspect-ratio: 16 / 9;
     display: block;
     object-fit: cover;
-    border-radius: 2px;
     transition: transform 0.2s ease;
-    cursor: pointer;
-
 }
 
-.exhibicion-juego__miniaturas img:hover {
+.exhibicion-juego__miniaturas button:hover img {
     transform: scale(1.04);
 }
 
@@ -542,10 +539,16 @@ main {
     font-weight: bold;
 }
 
+.oferta__juego .oferta__descuento,
+.oferta__tarjeta .oferta__descuento,
+.tarjeta-juego__descuento,
+.juego-carrito__descuento,
 .exhibicion-juego__descuento {
-
     background-color: var(--color-descuento);
-    color: var(--color-texto);
+    color: var(--color-fondotexto);
+}
+
+.exhibicion-juego__descuento {
     padding: 8px 14px;
     font-size: 16px;
     font-weight: bold;
@@ -561,6 +564,7 @@ main {
     display: flex;
     justify-content: center;
     align-items: center;
+    flex-wrap: wrap;
     gap: 20px;
     margin-top: 20px;
 }
@@ -679,8 +683,6 @@ main {
 }
 
 .tarjeta-juego__descuento {
-    background-color: var(--color-descuento);
-    color: var(--color-texto);
     font-size: 14px;
     font-weight: bold;
     padding: 6px 10px;
@@ -1157,8 +1159,6 @@ main {
 .oferta__tarjeta .oferta__descuento {
     padding: 6px 10px;
     border-radius: 2px;
-    background-color: var(--color-descuento);
-    color: var(--color-texto);
     font-weight: bold;
 }
 
@@ -1241,8 +1241,6 @@ main {
     min-height: 26px;
     padding: 5px;
     border-radius: 2px;
-    background-color: var(--color-descuento);
-    color: var(--color-texto);
     font-weight: bold;
     font-size: 11px;
     text-align: center;
@@ -1460,8 +1458,6 @@ main {
 .juego-carrito__descuento {
     position: relative;
     text-align: left;
-    background-color: var(--color-descuento);
-    color: var(--color-texto);
     padding: 4px 7px;
     border-radius: 2px;
     font-size: 11px;

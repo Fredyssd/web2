@@ -131,7 +131,7 @@ let temporizadorInd;
 function mostrarImagen() {
     const juego = juegosIndex[indiceJuegoInd];
     imagenPrincipalInd.src = juego.imagenes[indiceImagenInd];
-    imagenPrincipalInd.alt = `${juego.nombre}- Imagen ${indiceImagenInd + 1}`;
+    imagenPrincipalInd.alt = `${juego.nombre} - Imagen ${indiceImagenInd + 1}`;
 }
 
 function mostrarJuegoInd() {
@@ -146,8 +146,9 @@ function mostrarJuegoInd() {
     precioOriginalInd.textContent = `${juego.precio.toFixed(2).replace(".", ",")} €`;
     precioFinalInd.textContent = `${precioFinal.toFixed(2).replace(".", ",")} €`;
 
+    //visualización de precio 
     precioOriginalInd.hidden = juego.descuento <= 0;
-    precioFinalInd.hidden = juego.descuento <= 0;
+    descuentoJuegoInd.hidden = juego.descuento <= 0;
 
     descuentoJuegoInd.textContent = `-${juego.descuento}%`;
 

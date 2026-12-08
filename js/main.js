@@ -16,7 +16,7 @@ document.addEventListener("click", function (eventoPerfil) {
     }
 
 });
-
+//fin menu perfil
 //Index 
 
 const juegosIndex = [
@@ -115,7 +115,8 @@ const imagenPrincipalInd = document.querySelector(".exhibicion-juego__principal 
 const botonImagenInd = document.querySelector(".exhibicion-juego__principal");
 const tituloJuegoInd = document.querySelector(".exhibicion-juego__titulo");
 const miniaturasInd = document.querySelector(".exhibicion-juego__miniaturas");
-const precioJuegoInd = document.querySelector(".exhibicion-juego__precio");
+const precioOriginalInd = document.querySelector(".exhibicion-juego__precio-original");
+const precioFinalInd = document.querySelector(".exhibicion-juego__precio-final");
 const descuentoJuegoInd = document.querySelector(".exhibicion-juego__descuento");
 const botonAnteriorInd = document.querySelector(".control-juego--anterior");
 const botonSiguienteInd = document.querySelector(".control-juego--siguiente");
@@ -142,9 +143,12 @@ function mostrarJuegoInd() {
     mostrarImagen();
 
     tituloJuegoInd.textContent = juego.nombre;
-    precioJuegoInd.textContent = `${precioFinal.toFixed(2).replace(".", ",")} €`;
+    precioOriginalInd.textContent = `${juego.precio.toFixed(2).replace(".", ",")} €`;
+    precioFinalInd.textContent = `${precioFinal.toFixed(2).replace(".", ",")} €`;
 
-    descuentoJuegoInd.hidden = juego.descuento <= 0;
+    precioOriginalInd.hidden = juego.descuento <= 0;
+    precioFinalInd.hidden = juego.descuento <= 0;
+
     descuentoJuegoInd.textContent = `-${juego.descuento}%`;
 
     miniaturasInd.innerHTML = "";

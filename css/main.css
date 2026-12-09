@@ -643,7 +643,7 @@ main {
 
 }
 
-.tarjeta-juego__informacion span {
+.tarjeta-juego__informacion>span {
     color: var(--color-texto);
     font-size: 10px;
     font-weight: bold;
@@ -688,7 +688,7 @@ main {
 
 .tarjeta-juego__valor {
     color: var(--color-texto);
-    font-size: 25px;
+    font-size: 19px;
     font-weight: bold;
 }
 
@@ -1059,37 +1059,31 @@ main {
 .tarjeta-juego__accion {
 
     background-color: var(--color-accion);
-    color: var(--color-texto);
 }
 
 .tarjeta-juego__aventura {
 
     background-color: var(--color-aventura);
-    color: var(--color-texto);
 }
 
 .tarjeta-juego__deportes {
 
     background-color: var(--color-deportes);
-    color: var(--color-texto);
 }
 
 .tarjeta-juego__estrategia {
 
     background-color: var(--color-estrategia);
-    color: var(--color-texto);
 }
 
 .tarjeta-juego__simulacion {
 
     background-color: var(--color-simulacion);
-    color: var(--color-texto);
 }
 
 .tarjeta-juego__terror {
 
     background-color: var(--color-terror);
-    color: var(--color-texto);
 }
 
 

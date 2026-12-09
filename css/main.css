@@ -608,7 +608,6 @@ main {
     margin: 40px auto;
 }
 
-.oferta__tarjeta,
 .juego-carrito,
 .tarjeta-juego {
     background-color: var(--color-superficie);
@@ -645,12 +644,11 @@ main {
 }
 
 .tarjeta-juego__informacion span {
-
+    color: var(--color-texto);
     font-size: 10px;
     font-weight: bold;
-    padding: 4px;
-    width: 45%;
-    height: 25px;
+    padding: 4px 8px;
+    align-self: flex-start;
     line-height: 1.6;
     border-radius: 2px;
 
@@ -674,29 +672,23 @@ main {
 .tarjeta-juego__precio {
 
     display: flex;
-    justify-content: space-between;
     align-items: center;
     margin-top: auto;
-    padding-top: 10px;
-
+    gap: 12px;
+    padding: 15px;
 }
 
 .tarjeta-juego__descuento {
     font-size: 14px;
     font-weight: bold;
     padding: 6px 10px;
+    border-radius: 2px;
 
 }
 
 .tarjeta-juego__valor {
     color: var(--color-texto);
-    font-size: 17px;
-    font-weight: bold;
-}
-
-.tarjeta-juego__boton {
-    width: 100%;
-    padding: 12px;
+    font-size: 25px;
     font-weight: bold;
 }
 
@@ -1062,36 +1054,7 @@ main {
 
 /*primera fila */
 
-.oferta__tarjeta {
 
-    display: flex;
-    flex-direction: column;
-    min-width: 0;
-    overflow: hidden;
-
-}
-
-.oferta__tarjeta:hover {
-    transform: translate(-5px);
-}
-
-.oferta__tarjeta .oferta__imagen {
-
-    display: block;
-    width: 100%;
-    height: 220px;
-    object-fit: cover;
-
-}
-
-.oferta__tarjeta .oferta__informacion {
-    display: flex;
-    flex-direction: column;
-    flex: 1;
-    padding: 18px;
-    min-width: 0;
-
-}
 
 .tarjeta-juego__accion {
 
@@ -1117,40 +1080,19 @@ main {
     color: var(--color-texto);
 }
 
-.oferta__tarjeta .oferta__titulo {
-    margin: 0 0 12px;
-    color: var(--color-verderesalto);
-    font-size: 20px;
-}
+.tarjeta-juego__simulacion {
 
-.oferta__tarjeta .oferta__descripcion {
-
+    background-color: var(--color-simulacion);
     color: var(--color-texto);
-    font-size: 14px;
-    line-height: 1.5;
-
 }
 
-.oferta__tarjeta .oferta__precio {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    margin-top: auto;
+.tarjeta-juego__terror {
+
+    background-color: var(--color-terror);
     color: var(--color-texto);
-    padding: 15px;
 }
 
-.oferta__tarjeta .oferta__descuento {
-    padding: 6px 10px;
-    border-radius: 2px;
-    font-weight: bold;
-}
 
-.oferta__tarjeta .oferta__valor {
-    color: var(--color-texto);
-    font-size: 19px;
-    font-weight: bold;
-}
 
 /*lista juegos*/
 
@@ -1231,15 +1173,6 @@ main {
 }
 
 .oferta__juego .oferta__precio {
-    /* display: flex;
-    align-items: center;
-    justify-content: center;
-    margin: 0;
-    padding: 0;
-    color: var(--color-texto);
-    font-size: 12px;
-    font-weight: bold;
-    white-space: nowrap; */
     display: flex;
     align-items: center;
     gap: 12px;

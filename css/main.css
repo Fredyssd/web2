@@ -1247,7 +1247,7 @@ main {
 }
 
 .oferta__juego .oferta__precio {
-    display: flex;
+    /* display: flex;
     align-items: center;
     justify-content: center;
     margin: 0;
@@ -1255,7 +1255,13 @@ main {
     color: var(--color-texto);
     font-size: 12px;
     font-weight: bold;
-    white-space: nowrap;
+    white-space: nowrap; */
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: auto;
+    color: var(--color-texto);
+    padding: 15px;
 
 }
 

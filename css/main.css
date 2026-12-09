@@ -540,7 +540,6 @@ main {
 }
 
 .oferta__juego .oferta__descuento,
-.oferta__tarjeta .oferta__descuento,
 .tarjeta-juego__descuento,
 .juego-carrito__descuento,
 .exhibicion-juego__descuento {
@@ -1061,17 +1060,6 @@ main {
 
 }
 
-.contenedor-oferta .oferta:first-child {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 20px;
-    width: 100%;
-    max-width: none;
-    margin: 0 0 25px;
-    padding: 15px;
-    box-sizing: border-box;
-}
-
 /*primera fila */
 
 .oferta__tarjeta {
@@ -1105,29 +1093,25 @@ main {
 
 }
 
-.tarjeta-juego__accion,
-.oferta__categoria-accion {
+.tarjeta-juego__accion {
 
     background-color: var(--color-accion);
     color: var(--color-texto);
 }
 
-.tarjeta-juego__aventura,
-.oferta__categoria-aventura {
+.tarjeta-juego__aventura {
 
     background-color: var(--color-aventura);
     color: var(--color-texto);
 }
 
-.tarjeta-juego__deportes,
-.oferta__categoria-deporte {
+.tarjeta-juego__deportes {
 
     background-color: var(--color-deportes);
     color: var(--color-texto);
 }
 
-.tarjeta-juego__estrategia,
-.oferta__categoria-estrategia {
+.tarjeta-juego__estrategia {
 
     background-color: var(--color-estrategia);
     color: var(--color-texto);
@@ -1591,7 +1575,6 @@ main {
 .exhibicion-juego__boton:hover,
 .tarjeta-juego__boton:hover,
 .pagina-categoria .juego-info button:hover,
-.oferta__tarjeta .oferta__boton:hover,
 .oferta__juego .oferta__boton:hover,
 .registro__boton:hover,
 .resumen__pagar:hover,
@@ -1624,9 +1607,6 @@ main {
         gap: 30px;
     }
 
-    .contenedor-oferta .oferta:first-child {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
 
     .carrito__contenido,
     .carrito__juegos,
@@ -1685,10 +1665,6 @@ main {
 
     .pagina-categoria .catalogo {
         grid-template-columns: minmax(0, 1fr);
-    }
-
-    .contenedor-oferta .oferta:first-child {
-        grid-template-columns: 1fr;
     }
 
     .carrito__contenido,

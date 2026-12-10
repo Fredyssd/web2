@@ -955,15 +955,8 @@ main {
 }
 
 /*títulos*/
-.resena__titulo,
-.resena__subtitulo {
+.resena__titulo {
     margin-top: 0;
-}
-
-/*datos ficha*/
-.resena__dato {
-    margin: 10px 0;
-
 }
 
 /* estrellas */
@@ -1001,6 +994,7 @@ main {
     font-size: 20px;
     margin-top: 0;
     margin-bottom: 20px;
+    color: var(--color-verderesalto);
 }
 
 .juego__resena-texto {

@@ -76,11 +76,12 @@
 
         <div class="contenedor-detalle">
             <div class="resena">
-                <h1 class="titulo-inicio">DESCRIPCIÓN DEL JUEGO</h1>
+                <h1 class="titulo-inicio">Warhammer 40,000: Boltgun</h1>
 
                 <div class="resena__video-principal">
-                    <video controls preload="metadata">
-                        <source src="vide0" type="video/mp4">
+                    <video controls preload="none">
+                        <source src="images/video/botgun2.webm" type="video/webm">
+                        <source src="images/video/botgun2.mp4" type="video/mp4">
                     </video>
 
                 </div>
@@ -89,21 +90,23 @@
                 <div class="resena__videos-lista">
                     <div class="resena__video-mini">
                         <video controls preload="none">
-                            <source src="video" type="video/mp4">
+                            <source src="images/video/botgun1.webm" type="video/webm">
+                            <source src="images/video/botgun1.mp4" type="video/mp4">
                         </video>
 
                     </div>
                     <div class="resena__video-mini">
                         <video controls preload="none">
-                            <source src="video" type="video/mp4">
+                            <source src="images/video/botgun3.mp4" type="video/webm">
+                            <source src="images/video/botgun3.mp4" type="video/mp4">
                         </video>
 
                     </div>
                     <div class="resena__video-mini">
                         <video controls preload="none">
-                            <source src="video" type="video/mp4">
+                            <source src="images/video/botgun4.webm" type="video/webm">
+                            <source src="images/video/botgun4.mp4" type="video/mp4">
                         </video>
-
                     </div>
 
                 </div>
@@ -111,60 +114,66 @@
             </div>
 
             <!-- columna  derecha información -->
-            <div class="resena__informacion">
+            <!-- <div class="resena__informacion">
                 <div class="resena__imagen">
-                    <img src="images/juegos/cats.jpg" alt="imagen juego">
+                    <picture>
+                        <source srcset="images/juegos/bolt.webp" type="image/webp">
+                        <img src="images/juegos/bolt.jpg" alt="Warhammer 40,000: Boltgun
+">
+                    </picture>
 
-                </div>
+                </div> -->
 
-                <!-- descripción -->
-                <div class="resena__descripcion">
-                    <h2 class="resena__titulo"> Nombre juego</h2>
-                    <p class="resena__texto">
-                        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ullam consectetur temporibus iure
-                        atque obcaecati, excepturi id, eum!
-                    </p>
+            <!-- descripción -->
+            <div class="resena__descripcion">
+                <div class="tarjeta-juego">
+                    <picture>
+                        <source srcset="images/juegos/bolt.webp" type="image/webp">
+                        <img src="images/juegos/bolt.jpg" alt="Warhammer 40,000: Boltgun">
+                    </picture>
+                    <div class="tarjeta-juego__informacion">
+                        <span class="tarjeta-juego__accion">ACCIÓN</span>
+                        <div class="resena__estrellas">
+                            ★★★★★
+                        </div>
+                        <p class="resena__nota">
+                            <strong>4,8 / 5</strong>
+                        </p>
+                        <div class="tarjeta-juego__precio">
+                            <span class="tarjeta-juego__descuento">-30%</span>
 
-                </div>
+                            <div>
+                                <del class="tarjeta-juego__precio-original">69.99 €</del>
+                                <span class=" tarjeta-juego__valor">48.99 €</span>
+                            </div>
+                        </div>
 
-                <!-- ficha técnica -->
-                <div class="resena__ficha">
-                    <h3 class="resena__subtitulo">Ficha técnica</h3>
-                    <p class="resena__dato">
-                        <strong>CATEGORIA:</strong>TEXTO
-                    </p>
-                    <p class="resena__dato">
-                        <strong>CATEGORIA:</strong>TEXTO
-                    </p>
-                    <p class="resena__dato">
-                        <strong>CATEGORIA:</strong>TEXTO
-                    </p>
-                    <p class="resena__dato">
-                        <strong>CATEGORIA:</strong>TEXTO
-                    </p>
-                    <p class="resena__dato">
-                        <strong>PRECIO:</strong>69.99
-                    </p>
-
-                </div>
-
-                <!-- Valoración -->
-                <div class="resena__valoracion">
-                    <h3 class="resena__subtitulo">VALORACIÓN</h3>
-                    <div class="resena__estrellas">
-                        ★★★★★
+                        <button class="tarjeta-juego__boton">AÑADIR AL CARRITO</button>
                     </div>
-                    <p class="resena__nota">
-                        <strong>4,5 / 5</strong>
-                    </p>
-                    <p class="resena__texto">
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere aut fugiat nihil corporis?
-                        Perferendis sed
-                    </p>
-
+                    <div class="resena__ficha">
+                        <h2 class="juego__resena-titulo">FICHA TÉCNICA</h2>
+                        <div class="juego__resena-requisito">
+                            <span class="juego__resena-etiqueta">DESARROLLADOR</span>
+                            <span class="juego__resena-valor"> Auroch Digital</span>
+                        </div>
+                        <div class="juego__resena-requisito">
+                            <span class="juego__resena-etiqueta">DISTRIBUIDOR</span>
+                            <span class="juego__resena-valor">Focus Entertainment</span>
+                        </div>
+                        <div class="juego__resena-requisito">
+                            <span class="juego__resena-etiqueta">MOTOR GRÁFICO</span>
+                            <span class="juego__resena-valor"> Unreal Engine</span>
+                        </div>
+                        <div class="juego__resena-requisito">
+                            <span class="juego__resena-etiqueta">EXPANSIONES</span>
+                            <span class="juego__resena-valor">Forges of Corruption</span>
+                        </div>
+                    </div>
                 </div>
 
             </div>
+
+        </div>
 
         </div>
 
@@ -173,10 +182,17 @@
 
             <div class="juego__resena-descripcion">
                 <h2 class="juego__resena-titulo">ACERCA DEL JUEGO</h2>
-                <p class="juego__resena-texto">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Officia,
-                    accusantium dolore, saepe facilis maiores tempora suscipit eaque, sint necessitatibus ipsum minima
-                    sed doloribus. Voluptatum, voluptates. Pariatur ullam doloremque obcaecati laboriosam!</p>
-
+                <p class="juego__resena-texto">Si pensamos en juegos retro de disparos en primera persona (lo que hoy
+                    llamamos, con guasa y felizmente, boomer shooters), vienen a la cabeza una serie de elementos en los
+                    que resulta tentador pensar como definitorios: los enemigos planos, hechos con sprites que nos
+                    persiguen con la mirada, como carteles de propaganda electoral, mientras los intentamos esquivar a
+                    golpe de strafe; los proyectiles volando hacia ti desde todos lados; las armas gruesas y potentes,
+                    por supuesto, la boca con la que escupes tu principal verbo en respuesta a las acometidas de los
+                    monstruos. Pero si hay algo realmente definitorio de esos juegos de tiros antiguos que son los
+                    antepasados del boomer shooter actual es su diseño de niveles: laberintos retorcidos y opresivos,
+                    puntuados por arenas amplias en las que se producen los encuentros más multitudinarios y llenos de
+                    paredes falsas y dobles techos ocultos, en los que el dungeon crawl importa lo mismo, y a veces más,
+                    que los propios tiroteos.</p>
             </div>
 
             <!-- columna derecha -->
@@ -184,23 +200,23 @@
                 <h2 class="juego__resena-titulo">REQUISITOS MÍNIMOS</h2>
                 <div class="juego__resena-requisito">
                     <span class="juego__resena-etiqueta"> SISTEMA OPERATIVO</span>
-                    <span class="juego__resena-valor">Intelcore i5</span>
+                    <span class="juego__resena-valor">Windows 10 (64 bits)</span>
                 </div>
                 <div class="juego__resena-requisito">
-                    <span class="juego__resena-etiqueta"> SISTEMA OPERATIVO</span>
-                    <span class="juego__resena-valor">Intelcore i5</span>
+                    <span class="juego__resena-etiqueta">PROESADOR</span>
+                    <span class="juego__resena-valor"> AMD Phenom II X4 965 o Intel Core i3-2120</span>
                 </div>
                 <div class="juego__resena-requisito">
-                    <span class="juego__resena-etiqueta"> SISTEMA OPERATIVO</span>
-                    <span class="juego__resena-valor">Intelcore i5</span>
+                    <span class="juego__resena-etiqueta"> MEMORIA</span>
+                    <span class="juego__resena-valor"> 8 GB de RAM</span>
                 </div>
                 <div class="juego__resena-requisito">
-                    <span class="juego__resena-etiqueta"> SISTEMA OPERATIVO</span>
-                    <span class="juego__resena-valor">Intelcore i5</span>
+                    <span class="juego__resena-etiqueta">GRÁFICOS</span>
+                    <span class="juego__resena-valor">AMD Radeon HD 7770 o NVIDIA GeForce GTX 560 (1 GB de VRAM)</span>
                 </div>
                 <div class="juego__resena-requisito">
-                    <span class="juego__resena-etiqueta"> SISTEMA OPERATIVO</span>
-                    <span class="juego__resena-valor">Intelcore i5</span>
+                    <span class="juego__resena-etiqueta">DIRECTX</span>
+                    <span class="juego__resena-valor"> Versión 11</span>
                 </div>
 
             </div>

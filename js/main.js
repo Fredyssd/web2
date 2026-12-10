@@ -23,7 +23,7 @@ const juegosIndex = [
     {
         nombre: "Fallout 76",
         precio: 39.99,
-        descuento: 80,
+        descuento: 0,
         imagenes: [
             "images/juegos/fallout1.webp",
             "images/juegos/fallout2.webp",
@@ -33,61 +33,21 @@ const juegosIndex = [
         ]
     },
     {
-        nombre: "Fallout 76",
-        precio: 39.99,
-        descuento: 80,
+        nombre: "Palworld",
+        precio: 49.99,
+        descuento: 20,
         imagenes: [
-            "images/juegos/fallout1.webp",
-            "images/juegos/fallout2.webp",
-            "images/juegos/fallout3.webp",
-            "images/juegos/fallout4.webp",
-            "images/juegos/fallout5.webp",
+            "images/juegos/palworld1.webp",
+            "images/juegos/palworld2.webp",
+            "images/juegos/palworld3.webp",
+            "images/juegos/palworld4.webp",
+            "images/juegos/palworld5.webp",
         ]
     },
-
     {
-        nombre: "Fallout 76",
-        precio: 39.99,
-        descuento: 80,
-        imagenes: [
-            "images/juegos/fallout1.webp",
-            "images/juegos/fallout2.webp",
-            "images/juegos/fallout3.webp",
-            "images/juegos/fallout4.webp",
-            "images/juegos/fallout5.webp",
-        ]
-    },
-
-    {
-        nombre: "Fallout 76",
-        precio: 39.99,
-        descuento: 80,
-        imagenes: [
-            "images/juegos/fallout1.webp",
-            "images/juegos/fallout2.webp",
-            "images/juegos/fallout3.webp",
-            "images/juegos/fallout4.webp",
-            "images/juegos/fallout5.webp",
-        ]
-    },
-
-    {
-        nombre: "Fallout 76",
-        precio: 39.99,
-        descuento: 80,
-        imagenes: [
-            "images/juegos/fallout1.webp",
-            "images/juegos/fallout2.webp",
-            "images/juegos/fallout3.webp",
-            "images/juegos/fallout4.webp",
-            "images/juegos/fallout5.webp",
-        ]
-    },
-
-    {
-        nombre: "Fallout 76",
-        precio: 39.99,
-        descuento: 80,
+        nombre: "Forza Horizon 5",
+        precio: 59.99,
+        descuento: 0,
         imagenes: [
             "images/juegos/fallout1.webp",
             "images/juegos/fallout2.webp",
@@ -97,15 +57,27 @@ const juegosIndex = [
         ]
     },
     {
-        nombre: "Fallout 76",
-        precio: 39.99,
-        descuento: 80,
+        nombre: "Red Dead Redemption 2",
+        precio: 69.99,
+        descuento: 0,
         imagenes: [
-            "images/juegos/fallout1.webp",
-            "images/juegos/fallout2.webp",
-            "images/juegos/fallout3.webp",
-            "images/juegos/fallout4.webp",
-            "images/juegos/fallout5.webp",
+            "images/juegos/red1.webp",
+            "images/juegos/red2.webp",
+            "images/juegos/red3.webp",
+            "images/juegos/red4.webp",
+            "images/juegos/red5.webp",
+        ]
+    },
+    {
+        nombre: "Core Keeper",
+        precio: 19.99,
+        descuento: 0,
+        imagenes: [
+            "images/juegos/core1.webp",
+            "images/juegos/core2.webp",
+            "images/juegos/core3.webp",
+            "images/juegos/core4.webp",
+            "images/juegos/core5.webp",
         ]
     },
 

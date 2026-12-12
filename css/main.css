@@ -1084,7 +1084,7 @@ main {
 
 /*lista juegos*/
 
-.contenedor-oferta section.oferta {
+.contenedor-oferta .oferta {
     display: block;
     width: 100%;
     max-width: none;
@@ -1097,7 +1097,7 @@ main {
 }
 
 .oferta__lista {
-    display: flex;
+    display: none;
     flex-direction: column;
     width: 100%;
 
@@ -1117,6 +1117,13 @@ main {
     font-size: 12px;
     font-width: bold;
     cursor: pointer;
+}
+
+.oferta__pestanas {
+    display: flex;
+    flex-direction: wrap;
+    gap: 10px;
+    margin: 20px 0;
 }
 
 .oferta__juego {

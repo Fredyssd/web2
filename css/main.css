@@ -644,6 +644,7 @@ main {
 
 }
 
+.oferta-categorias__nombre,
 .oferta__encabezado>span,
 .tarjeta-juego__informacion>span {
     color: var(--color-texto);

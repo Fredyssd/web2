@@ -1103,6 +1103,22 @@ main {
 
 }
 
+.oferta__lista.activo {
+    display: flex;
+}
+
+.oferta__pestana {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 2px;
+    background-color: var(--color-boton);
+    color: var(--color-verderesalto);
+    font-size: 12px;
+    font-width: bold;
+    cursor: pointer;
+}
+
 .oferta__juego {
 
     display: grid;
@@ -1225,11 +1241,11 @@ main {
     object-fit: cover;
 }
 
-.oferta-categorias__nombre {
+/* .oferta-categorias__nombre {
     margin: 10px 0 5px;
     color: var(--color-texto);
     font-size: 9px;
-}
+} */
 
 .oferta-categorias__cantidad {
     margin: 0;
@@ -1308,6 +1324,8 @@ main {
     text-decoration: none;
 }
 
+.oferta__pestana.activo,
+.oferta__pestana:hover,
 .registro__enlace a:hover {
     background-color: var(--color-verderesalto);
     color: var(--color-fondotexto);

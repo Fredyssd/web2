@@ -264,4 +264,23 @@ botonesOferta.forEach((botonOferta, indice) => {
 
     });
 });
+
+//despliegue
+
+const botonesDetalles = document.querySelectorAll('.oferta__boton-ficha');
+
+botonesDetalles.forEach((boton) => {
+    boton.addEventListener('click', () => {
+        const juego = boton.closest('.oferta__juego');
+        const juegoAbierto = document.querySelector('.oferta__juego.activo');
+
+        if (juegoAbierto && juegoAbierto !== juego) {
+
+            juegoAbierto.classList.remove('activo');
+
+        }
+        juego.classList.toggle('activo');
+    });
+});
+
 //Fin ofertas

@@ -849,7 +849,7 @@ main {
 }
 
 /*filtro visualización*/
-.pagina-categoria . .catalogo-juegos.vista-fila {
+.pagina-categoria .catalogo-juegos.vista-fila {
     grid-template-columns: 1fr;
     gap: 15px;
 }
@@ -878,6 +878,10 @@ main {
     width: auto;
     align-self: flex-start;
     padding: 12px 20px;
+}
+
+.catalogo-juegos .tarjeta-juego.oculto {
+    display: none;
 }
 
 

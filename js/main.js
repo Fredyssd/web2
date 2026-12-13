@@ -287,7 +287,7 @@ botonesDetalles.forEach((boton) => {
 
 //catálogo
 
-//filtros
+//ordenar
 
 const categoriaJuegos = document.querySelector('.catalogo-juegos');
 
@@ -316,6 +316,8 @@ if (categoriaJuegos) {
 
     });
 
+    /*visualizacion*/
+
     const botonCuadricula = document.querySelector('.visualizacion-tienda__cuadricula');
     const botonFila = document.querySelector('.visualizacion-tienda__fila');
 
@@ -330,4 +332,75 @@ if (categoriaJuegos) {
     }
     botonCuadricula.addEventListener('click', () => cambiarVista(false));
     botonFila.addEventListener('click', () => cambiarVista(true));
+
+    /*filtro*/
+    const checkCategoria = document.querySelectorAll('.filtros__categoria');
+    const checkPrecio = document.querySelectorAll('.filtros__precio');
+    const checkOferta = document.querySelector('.filtros__ofertas');
+
+    const botonAplicar = document.querySelector('.filtros__aplicar');
+    const botonBorrar = document.querySelector('.filtros__borrar');
+
+    function obtenerValoresMarcados(listaCheckboxes) {
+        return Array.from(listaCheckboxes)
+            .filter(checkbox => checkbox.checked)
+            .map(checkbox => checkbox.value)
+    }
+
+    function cumpleRangoPrecio(precio, rango) {
+
+        if (rango === '0-25') {
+            return precio >= 0 && precio < 25;
+        }
+        if (rango === '25-50') {
+            return precio >= 25 && precio < 50;
+        }
+        if (rango === '50-100') {
+            return precio >= 50 && precio <= 100;
+        }
+        if (rango === '100') {
+            return precio > 100;
+        }
+        return false;
+
+    }
+
+    function aplicarFiltros() {
+
+        const categoriasActivas = obtenerValoresMarcados(checkCategoria);
+        const rangosPrecioActivos = obtenerValoresMarcados(checkPrecio);
+        const soloOfertas = checkOferta.checked;
+
+        listaOriginalJuegos.forEach(tarjetaJuego => {
+
+            const precioJuego = obtenerPrecio(tarjetaJuego);
+
+            const pasaCategoria = categoriasActivas.length === 0 ||
+                categoriasActivas.some(categoria =>
+                    tarjetaJuego.querySelector(`.tarjeta-juego__${categoria}`)
+                );
+
+            const pasaPrecio = rangosPrecioActivos.length === 0 ||
+                rangosPrecioActivos.some(rango => cumpleRangoPrecio(precioJuego, rango));
+
+            const pasaOferta = !soloOfertas ||
+                tarjetaJuego.querySelector('.tarjeta-juego__descuento') !== null;
+
+            const debeMostrarse = pasaCategoria && pasaPrecio && pasaOferta;
+            tarjetaJuego.classList.toggle('oculto', !debeMostrarse);
+        });
+
+    }
+
+    botonAplicar.addEventListener('click', aplicarFiltros);
+
+    botonBorrar.addEventListener('click', () => {
+
+        const seleccionados = [...checkCategoria, ...checkPrecio, checkOferta];
+        seleccionados.forEach(checkbox => checkbox.checked = false);
+
+        aplicarFiltros();
+    });
+
 }
+/*Fin catalogo*/

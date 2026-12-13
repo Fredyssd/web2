@@ -95,10 +95,12 @@
 
                 <!-- vizualización -->
                 <div class="visualizacion-tienda">
-                    <button class="visualizacion-tienda__boton visualizacion-activa" title="ver en cuadrícula">
+                    <button class="visualizacion-tienda__boton visualizacion-tienda__cuadricula-activa"
+                        title="ver en cuadrícula" type="button" aria-pressed="true">
                         <span>▦</span>
                     </button>
-                    <button class="visualizacion-tienda__boton" title="ver en fila">
+                    <button class="visualizacion-tienda__boton visualizacion-tienda__fila" title="ver en fila"
+                        type="button" aria-pressed="false">
                         <span>☰</span>
                     </button>
 
@@ -115,21 +117,27 @@
                 <div class="filtros">
                     <h2>FILTRAR</h2>
                     <h3>CATEGORÍAS</h3>
-                    <label><input type="checkbox">AVENTURA</label>
-                    <label><input type="checkbox">ESTRATEGIA</label>
-                    <label><input type="checkbox">SIMULACIÓN</label>
-                    <label><input type="checkbox">ACCIÓN</label>
-                    <label><input type="checkbox">DEPORTES</label>
-                    <label><input type="checkbox">TERROR/MISTERIO</label>
+                    <label><input type="checkbox" class="filtros__categoria" value="aventura">AVENTURA</label>
+                    <label><input type="checkbox" class="filtros__categoria" value="estrategia">ESTRATEGIA</label>
+                    <label><input type="checkbox" class="filtros__categoria" value="simulacion">SIMULACIÓN</label>
+                    <label><input type="checkbox" class="filtros__categoria" value="accion">ACCIÓN</label>
+                    <label><input type="checkbox" class="filtros__categoria" value="deportes">DEPORTES</label>
+                    <label><input type="checkbox" class="filtros__categoria" value="terror">TERROR</label>
                     <h3>PRECIO</h3>
-                    <label><input type="checkbox">0 € - 25 €</label>
-                    <label><input type="checkbox">25 € - 50 €</label>
-                    <label><input type="checkbox">50 € - 100 €</label>
-                    <label><input type="checkbox">Más de 100€</label>
-                    <h3>PLATAFORMAS</h3>
-                    <label><input type="checkbox">WINDOWS</label>
-                    <label><input type="checkbox">MacOS</label>
-                    <label><input type="checkbox">STEAM DECK</label>
+                    <label><input type="checkbox" class="filtros__precio" value="0-25">0 € - 25 €</label>
+                    <label><input type="checkbox" class="filtros__precio" value="25-50">25 € - 50 €</label>
+                    <label><input type="checkbox" class="filtros__precio" value="50-100">50 € - 100 €</label>
+                    <label><input type="checkbox" class="filtros__precio" value="100">Más de 100€</label>
+                    <h3>OFERTAS</h3>
+                    <label><input type="checkbox" class="filtro_ofertas">CON DESCUENTO</label>
+                    <div class="filtros__botones">
+                        <button class="filtros__aplicar" type="button">
+                            APLICAR FILTRO
+                        </button>
+                        <button class="filtros__borrar" type="button">
+                            BORRAR
+                        </button>
+                    </div>
                 </div>
 
                 <!-- columna de juegos -->

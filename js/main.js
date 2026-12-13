@@ -284,3 +284,50 @@ botonesDetalles.forEach((boton) => {
 });
 
 //Fin ofertas
+
+//catálogo
+
+//filtros
+
+const categoriaJuegos = document.querySelector('.catalogo-juegos');
+
+if (categoriaJuegos) {
+    const selectorOrden = document.querySelector('.ordenar-tienda__seleccion');
+    const listaOriginalJuegos = Array.from(categoriaJuegos.querySelectorAll('.tarjeta-juego'));
+
+    function obtenerPrecio(tarjetaJuego) {
+        const textoPrecio = tarjetaJuego.querySelector('.tarjeta-juego__valor').textContent;
+        return parseFloat(textoPrecio);
+
+    }
+
+    selectorOrden.addEventListener('change', () => {
+
+        const criterio = selectorOrden.value;
+        const juegosOrdenados = [...listaOriginalJuegos];
+
+        if (criterio === 'menor-precio') {
+            juegosOrdenados.sort((juegoA, juegoB) => obtenerPrecio(juegoA) - obtenerPrecio(juegoB));
+        } else if (criterio === 'mayor-precio') {
+            juegosOrdenados.sort((juegoA, juegoB) => obtenerPrecio(juegoB) - obtenerPrecio(juegoA));
+        }
+
+        categoriaJuegos.append(...juegosOrdenados);
+
+    });
+
+    const botonCuadricula = document.querySelector('.visualizacion-tienda__cuadricula');
+    const botonFila = document.querySelector('.visualizacion-tienda__fila');
+
+    function cambiarVista(esVistaFila) {
+        categoriaJuegos.classList.toggle('vista-fila', esVistaFila);
+
+        botonFila.classList.toggle('visualizacion-activa', esVistaFila);
+        botonCuadricula.classList.toggle('visualizacion-activa', !esVistaFila);
+
+        botonFila.setAttribute('aria-pressed', esVistaFila);
+        botonCuadricula.setAttribute('aria-pressed', !esVistaFila);
+    }
+    botonCuadricula.addEventListener('click', () => cambiarVista(false));
+    botonFila.addEventListener('click', () => cambiarVista(true));
+}

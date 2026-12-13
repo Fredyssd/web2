@@ -793,7 +793,6 @@ main {
 .pagina-categoria .visualizacion-activa {
     background-color: var(--color-busqueda);
     color: var(--color-texto);
-    border: 1px solid var(--color-bordes);
 }
 
 /*contenido categoría*/
@@ -832,6 +831,13 @@ main {
     cursor: pointer;
 }
 
+.filtros__botones {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
 /* columna juegos*/
 
 .pagina-categoria .catalogo-juegos {
@@ -841,6 +847,39 @@ main {
     gap: 25px;
 
 }
+
+/*filtro visualización*/
+.pagina-categoria . .catalogo-juegos.vista-fila {
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+
+.vista-fila .tarjeta-juego {
+    flex-direction: row;
+    align-items: center;
+}
+
+.vista-fila .tarjeta-juego picture {
+
+    width: 25%;
+    flex-shrink: 0;
+}
+
+.vista-fila .tarjeta-juego__informacion {
+    flex: 1;
+    min-width: 0;
+}
+
+.vista-fila .tarjeta-juego__precio {
+    padding: 5px 0;
+}
+
+.vista-fila .tarjeta-juego__boton {
+    width: auto;
+    align-self: flex-start;
+    padding: 12px 20px;
+}
+
 
 .pagina-categoria .juegos {
     background-color: var(--color-superficie);
@@ -1538,7 +1577,8 @@ main {
     margin: 2px;
 }
 
-
+.filtros__aplicar,
+.filtros__borrar,
 .exhibicion-juego__boton,
 .tarjeta-juego__boton,
 .pagina-categoria .juego-info button,
@@ -1557,6 +1597,8 @@ main {
     cursor: pointer;
 }
 
+.filtros__aplicar:hover,
+.filtros__borrar:hover,
 .control-juego:hover,
 .exhibicion-juego__boton:hover,
 .tarjeta-juego__boton:hover,

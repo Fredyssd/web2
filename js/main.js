@@ -295,7 +295,7 @@ actualizarContador();
 
 // mostrar en el carrito de compra
 
-const contenedorCarrito = document.querySelector('carrito__juegos');
+const contenedorCarrito = document.querySelector('.carrito__juegos');
 
 if (contenedorCarrito) {
     const plantillaTarjeta = document.querySelector('.carrito__plantilla');
@@ -316,7 +316,7 @@ if (contenedorCarrito) {
         const imagen = tarjeta.querySelector('.juego-carrito__imagen');
         imagen.src = juego.imagenes[0];
         imagen.alt = juego.nombre;
-        tarjeta.querySelector('source').srcset = juego.imagen[0];
+        tarjeta.querySelector('source').srcset = juego.imagenes[0];
         tarjeta.querySelector('.juego-carrito__titulo').textContent = juego.nombre;
 
         //descuento
@@ -337,6 +337,7 @@ if (contenedorCarrito) {
 
     function mostrarCarrito() {
         const listaJuegos = obtenerCarrito();
+        contenedorCarrito.querySelectorAll('.juego_carrito').forEach(tarjeta.remove());
         mensajeVacio.hidden = listaJuegos.length > 0;
 
         const tarjetasCreadas = listaJuegos.map(juego => crearCarrito(juego));
@@ -503,5 +504,5 @@ if (categoriaJuegos) {
         aplicarFiltros();
     });
 
-}
+};
 /*Fin catalogo*

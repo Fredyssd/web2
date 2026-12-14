@@ -791,8 +791,8 @@ main {
 }
 
 .pagina-categoria .visualizacion-activa {
-    background-color: var(--color-busqueda);
-    color: var(--color-texto);
+    background-color: var(--color-verderesalto);
+    color: var(--color-fondotexto);
 }
 
 /*contenido categoría*/
@@ -1441,12 +1441,23 @@ main {
     flex-direction: column;
     align-items: center;
     gap: 25px;
-    margin-top: 5px;
+    margin-top: 5px auto;
     width: 80%;
 }
 
 .carrito__juegos {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
     width: 70%;
+}
+
+.carrito__vacio {
+    padding: 30px;
+    text-align: center;
+    color: var(--color-texto-secundario);
+    background-color: var(--color-superficie);
+    border-radius: 2px;
 }
 
 
@@ -1506,6 +1517,19 @@ main {
     font-size: 18px;
 }
 
+.juego-carrito__eliminar {
+    background-color: var(--color-transparente);
+    color: var(--color-texto-secundario);
+    border: none;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.juego-carrito__eliminar:hover {
+    color: var(--color-texto);
+    text-decoration: underline;
+}
+
 /*Resumen pedido*/
 
 .resumen {
@@ -1538,6 +1562,11 @@ main {
 
 .resumen__linea-descuento strong {
     color: var(--color-verderesalto);
+}
+
+.resumen__pagar:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
 }
 
 /* total */

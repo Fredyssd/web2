@@ -241,11 +241,112 @@ if (document.querySelector(".exhibicion-juego__principal")) {
     contenedorCarruselInd.addEventListener("mouseenter", pausarCarrusel);
     contenedorCarruselInd.addEventListener("mouseleave", iniciarCarrusel);
 
+    //añadir al carrito
+
+    const botonAgregarCarrito = document.querySelector('.exhibicion-juego__boton');
+
+    if (botonAgregarCarrito) {
+        botonAgregarCarrito.addEventListener('click', () => {
+
+            const juegoActual = juegosIndex[indiceJuegoInd];
+            const carritoActual = obtenerCarrito();
+
+            const juegoExistente = carritoActual.some(juego =>
+                juego.nombre === juegoActual.nombre);
+
+            if (!juegoExistente) {
+
+                carritoActual.push(juegoActual);
+                guardarCrrito(carritoActual);
+                actualizarContador();
+            }
+        });
+    }
+
+
     mostrarJuegoInd();
     iniciarCarrusel();
 }
 
 //fin index
+
+//Funcion carrito compra
+
+function obtenerCarrito() {
+    return JSON.parse(localStorage.getItem('carrito')) || [];
+
+}
+
+function guardarCrrito(carrito) {
+    localStorage.setItem('carrito', JSON.stringify(carrito));
+}
+
+function actualizarContador() {
+    const enlaceCarrito = document.querySelector('.carrito__boton');
+    const carrito = obtenerCarrito();
+
+    if (enlaceCarrito) {
+        enlaceCarrito.textContent = `Ir al carrito (${carrito.length})`;
+
+    }
+}
+
+actualizarContador();
+
+// mostrar en el carrito de compra
+
+const contenedorCarrito = document.querySelector('carrito__juegos');
+
+if (contenedorCarrito) {
+    const plantillaTarjeta = document.querySelector('.carrito__plantilla');
+    const mensajeVacio = document.querySelector('.carrito__vacio');
+
+    function componerPrecio(cantidad) {
+
+        return `${cantidad.toFixed(2)} €`;
+    }
+
+    function crearCarrito(juego) {
+        const tarjeta = plantillaTarjeta.content.cloneNode(true);
+        const tieneDescuento = juego.descuento > 0;
+        const precioFinal = juego.precio * (1 - juego.descuento / 100);
+
+        //imagen 
+
+        const imagen = tarjeta.querySelector('.juego-carrito__imagen');
+        imagen.src = juego.imagenes[0];
+        imagen.alt = juego.nombre;
+        tarjeta.querySelector('source').srcset = juego.imagen[0];
+        tarjeta.querySelector('.juego-carrito__titulo').textContent = juego.nombre;
+
+        //descuento
+
+        const etiquetaDescuento = tarjeta.querySelector('.juego-carrito__descuento');
+        etiquetaDescuento.textContent = `-${juego.descuento}%`;
+        etiquetaDescuento.hidden = !tieneDescuento;
+
+        const precioOriginal = tarjeta.querySelector('.tarjeta-juego__precio-original');
+        precioOriginal.textContent = componerPrecio(juego.precio);
+        precioOriginal.hidden = !tieneDescuento;
+
+        //precio 
+        tarjeta.querySelector('.juego-carrito__valor').textContent = componerPrecio(precioFinal);
+        return tarjeta;
+
+    }
+
+    function mostrarCarrito() {
+        const listaJuegos = obtenerCarrito();
+        mensajeVacio.hidden = listaJuegos.length > 0;
+
+        const tarjetasCreadas = listaJuegos.map(juego => crearCarrito(juego));
+        contenedorCarrito.append(...tarjetasCreadas);
+    }
+
+    mostrarCarrito();
+
+}
+
 
 //Ofertas
 //listado
@@ -403,4 +504,4 @@ if (categoriaJuegos) {
     });
 
 }
-/*Fin catalogo*/
+/*Fin catalogo*

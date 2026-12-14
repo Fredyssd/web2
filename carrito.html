@@ -75,107 +75,87 @@
             <h1 class="carrito__titulo">CARRITO DE COMPRA</h1>
             <div class="carrito__juegos">
 
-                <!-- producto 1 -->
-                <article class="juego-carrito">
-                    <div class="juego-carrito__imagen-contenedor">
-                        <img class="juego-carrito__imagen" src="images/juegos/racing.jpg" alt="juego">
+                <p class="carrito__vacio">
+                    Carrito vacío.
+                </p>
+                <template class="carrito__plantilla">
+                    <article class="juego-carrito">
+                        <div class="juego-carrito__imagen-contenedor">
+                            <picture>
+                                <source type="image/webp">
+                                <img class="juego-carrito__imagen" alt="">
+                            </picture>
 
-                    </div>
-                    <div class="juego-carrito__informacion">
-                        <h2 class="juego-carrito__titulo">
-                            RACING
-                            <span class="juego-carrito__descuento">-20%</span>
-                        </h2>
-                        <p class="juego-carrito__descripcion">
-                            incluye juego + 1 mes
-                        </p>
+                        </div>
+                        <div class="juego-carrito__informacion">
+                            <h2 class="juego-carrito__titulo"></h2>
+                            <span class="juego-carrito__descuento" hidden></span>
+                            <button class="juego-carrito__eliminar" type="button">ELIMINAR</button>
+                        </div>
+                        <div class="juego-carrito__precio">
+                            <del class="tarjeta-juego__precio-original" hidden></del>
+                            <strong class="juego-carrito__valor">23.99</strong>
 
-                    </div>
-                    <div class="juego-carrito__precio">
-                        <strong>23.99</strong>
+                        </div>
 
-                    </div>
+                    </article>
 
-                </article>
+                </template>
 
-                <article class="juego-carrito">
-                    <div class="juego-carrito__imagen-contenedor">
-                        <img class="juego-carrito__imagen" src="images/juegos/racing.jpg" alt="juego">
+                <!-- compra -->
 
-                    </div>
-                    <div class="juego-carrito__informacion">
-                        <h2 class="juego-carrito__titulo">
-                            RACING
-                        </h2>
-                        <p class="juego-carrito__descripcion">
-                            incluye juego + 1 mes
-
-                        </p>
-
-                    </div>
-                    <div class="juego-carrito__precio">
-                        <strong>49.99</strong>
+                <aside class="resumen">
+                    <div class="resumen__cabecera">
+                        <h2 class="resumen__titulo">RESUMEN DE COMPRA</h2>
 
                     </div>
 
-                </article>
+                    <div class="resumen__linea">
+                        <span>Subtotal</span>
+                        <strong class="resumen__subtotal">0.00 €</strong>
+
+                    </div>
+                    <div class="resumen__linea resumen__linea-descuento">
+                        <span>Descuento</span>
+                        <strong class="resumen__descuento">0.00 €</strong>
+
+                    </div>
+
+                    <!-- total -->
+                    <div class="resumen__totalpedido">
+                        <div>
+                            <span class="resumen__total">TOTAL A PAGAR</span>
+                        </div>
+                        <strong class="resumen__total-precio">0.00 €</strong>
+                    </div>
+                    <button class="resumen__pagar">
+                        PAGAR
+                    </button>
+
+                    <!-- métodos de pago -->
+                    <div class="resumen__metodos">
+                        <div class="resumen__metodos-lista">
+
+                            <div class="resumen__metodo">
+                                <button>TARJETA</button>
+
+                            </div>
+                            <div class="resumen__metodo">
+                                <button>PAYPAL</button>
+
+                            </div>
+                            <div class="resumen__metodo">
+                                <button>GOOGLEPAY</button>
+
+                            </div>
+
+                        </div>
+
+
+
+                </aside>
 
             </div>
-
-            <!-- compra -->
-
-            <aside class="resumen">
-                <div class="resumen__cabecera">
-                    <h2 class="resumen__titulo">RESUMEN DE COMPRA</h2>
-
-                </div>
-
-                <div class="resumen__linea">
-                    <span>Subtotal</span>
-                    <strong>73.98</strong>
-
-                </div>
-                <div class="resumen__linea resumen__linea-descuento">
-                    <span>Descuento</span>
-                    <strong>-19.99</strong>
-
-                </div>
-
-                <!-- total -->
-                <div class="resumen__totalpedido">
-                    <div>
-                        <span class="resumen__total">TOTAL A PAGAR</span>
-                    </div>
-                    <strong class="resumen__total-precio">69.18</strong>
-                </div>
-                <button class="resumen__pagar">
-                    PAGAR
-                </button>
-
-                <!-- métodos de pago -->
-                <div class="resumen__metodos">
-                    <div class="resumen__metodos-lista">
-
-                        <div class="resumen__metodo">
-                            <button>TARJETA</button>
-
-                        </div>
-                        <div class="resumen__metodo">
-                            <button>PAYPAL</button>
-
-                        </div>
-                        <div class="resumen__metodo">
-                            <button>GOOGLEPAY</button>
-
-                        </div>
-                    </div>
-                </div>
-
-
-
-            </aside>
-
-        </div>
 
     </main>
     <footer class="pie-pagina">

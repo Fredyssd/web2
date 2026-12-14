@@ -306,6 +306,29 @@ if (contenedorCarrito) {
         return `${cantidad.toFixed(2)} €`;
     }
 
+    //calcular pago
+
+    function actualizarResumen() {
+        const carritoActual = obtenerCarrito();
+        let subtotal = 0;
+        let total = 0;
+
+        carritoActual.forEach(juego => {
+            const precioFinal = Number(
+                (juego.precio * (1 - juego.descuento / 100)).toFixed(2));
+
+            subtotal += juego.precio;
+            total += precioFinal;
+        });
+
+        const descuento = subtotal - total;
+
+        resumenSubtotal.textContent = componerPrecio(subtotal);
+        resumenDescuento.textContent = componerPrecio(descuento);
+        resumenTotal.textContent = componerPrecio(total);
+
+    }
+
     //eliminar
     function eliminarJuego(nombreJuego) {
         const carritoActual = obtenerCarrito();
@@ -346,7 +369,7 @@ if (contenedorCarrito) {
 
         const botonEliminar = tarjeta.querySelector('.juego-carrito__eliminar');
         botonEliminar.addEventListener('click', () => {
-            eliminarJuego.apply(juego.nombre);
+            eliminarJuego(juego.nombre);
         });
 
         return tarjeta;
@@ -360,6 +383,8 @@ if (contenedorCarrito) {
 
         const tarjetasCreadas = listaJuegos.map(juego => crearCarrito(juego));
         contenedorCarrito.append(...tarjetasCreadas);
+
+        actualizarResumen();
     }
 
     mostrarCarrito();

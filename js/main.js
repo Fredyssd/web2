@@ -337,7 +337,7 @@ if (contenedorCarrito) {
 
     function mostrarCarrito() {
         const listaJuegos = obtenerCarrito();
-        contenedorCarrito.querySelectorAll('.juego_carrito').forEach(tarjeta.remove());
+        contenedorCarrito.querySelectorAll('.juego-carrito').forEach(tarjeta => tarjeta.remove());
         mensajeVacio.hidden = listaJuegos.length > 0;
 
         const tarjetasCreadas = listaJuegos.map(juego => crearCarrito(juego));

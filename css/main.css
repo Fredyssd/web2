@@ -1371,14 +1371,14 @@ main {
 
     display: block;
     width: 100%;
-    height: 100px;
+    height: 180px;
     object-fit: cover;
     object-position: center;
 }
 
-.oferta-gratis__boton {
-    padding: 6px 8px;
-    font-size: 11px;
+.oferta-gratis__tarjeta .oferta-gratis__boton {
+    padding: 12px 8px;
+    font-size: 15px;
     position: absolute;
     bottom: 0;
     left: 0;
@@ -1713,7 +1713,15 @@ main {
     }
 
     .buscador {
-        width: min(100%, 500px);
+        flex: 1;
+        min-width: 0;
+        width: 100%;
+    }
+
+    .carrito__boton {
+        font-size: 11px;
+        padding: 8px;
+        white-space: nowrap;
     }
 
     .pie-pagina__superior {
@@ -1766,11 +1774,43 @@ main {
 /* móvil */
 @media screen and (max-width: 600px) {
 
-    .header-inicio__superior,
-    .header-inicio__inferior,
-    .header-inicio__izquierda {
+    .header-inicio {
+        padding: 10px 5px;
+    }
+
+    .header-inicio__superior {
+        position: relative;
         flex-direction: column;
-        align-items: stretch;
+        gap: 10px;
+    }
+
+    .header-inicio__logo img {
+        width: 150px;
+        margin-right: 0;
+    }
+
+    .usuario {
+        position: absolute;
+        top: 0;
+        right: 0;
+    }
+
+    .usuario__boton img {
+        width: 32px;
+        height: 32px;
+    }
+
+    .usuario__boton span {
+        display: none;
+    }
+
+    .header-inicio__inferior {
+
+        flex-direction: row;
+        flex-wrap: nowrap;
+        align-items: center;
+        gap: 8px;
+        margin-top: 10px;
     }
 
     .buscador {
@@ -1818,9 +1858,23 @@ main {
         justify-content: center;
     }
 
+    .navegacion {
+        width: 100%;
+    }
+
     .navegacion__lista {
-        flex-direction: column;
+
+        width: 100%;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
         align-items: center;
+        gap: 2px;
+    }
+
+    .navegacion-pag {
+        font-size: 10px;
+        padding: 8px 5px;
     }
 
     h1 {
@@ -1841,7 +1895,7 @@ main {
 }
 
 @media (hover:none) {
-    .oferta-gratis__boton {
+    .oferta-gratis__tarjeta .oferta-gratis__boton {
         opacity: 1;
         transform: translateY(0);
     }

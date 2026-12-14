@@ -300,6 +300,10 @@ const contenedorCarrito = document.querySelector('.carrito__juegos');
 if (contenedorCarrito) {
     const plantillaTarjeta = document.querySelector('.carrito__plantilla');
     const mensajeVacio = document.querySelector('.carrito__vacio');
+    const resumenSubtotal = document.querySelector('.resumen__subtotal');
+    const resumenDescuento = document.querySelector('.resumen__descuento');
+    const resumenTotal = document.querySelector('.resumen__total-precio');
+    const botonPagar = document.querySelector('.resumen__pagar');
 
     function componerPrecio(cantidad) {
 
@@ -326,6 +330,7 @@ if (contenedorCarrito) {
         resumenSubtotal.textContent = componerPrecio(subtotal);
         resumenDescuento.textContent = componerPrecio(descuento);
         resumenTotal.textContent = componerPrecio(total);
+        botonPagar.disabled = carritoActual.length === 0;
 
     }
 

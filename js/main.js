@@ -268,6 +268,37 @@ if (document.querySelector(".exhibicion-juego__principal")) {
     iniciarCarrusel();
 }
 
+//Lightbox
+
+const botonLig = document.querySelectorAll('.abrir__imagen');
+const efectoGrande = document.querySelector('.efectoGrande');
+
+if (efectoGrande) {
+    const imagenGrande = efectoGrande.querySelector('.grande');
+    const botonCerrarLig = efectoGrande.querySelector('.cerrar');
+
+
+
+    const cerrarLig = () => {
+        efectoGrande.classList.remove('estaActivo');
+    };
+
+    const abrirLig = (indice) => {
+        efectoGrande.classList.add('estaActivo');
+        imagenGrande.src = imagenLig[indice].currentSrc;
+        imagenGrande.alt = imagenLig[indice].alt;
+    };
+
+    imagenLig.forEach((imagen, indice) => {
+        imagen.closest('.abrir__imagen').addEventListener('click', () => {
+            abrirLig(indice);
+        });
+    });
+
+    botonCerrarLig.addEventListener('click', cerrarLig);
+
+}
+
 //fin index
 
 //Funcion carrito compra

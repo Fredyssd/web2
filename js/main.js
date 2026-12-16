@@ -587,8 +587,8 @@ if (categoriaJuegos) {
 /*Fin catalogo*/
 
 /*Registro*/
-const fondo = document.querySelector(".capa-fondo");
-const frente = document.querySelector(".capa-frente");
+const fondo = document.querySelector(".registro__fondo");
+const frente = document.querySelector(".registro__frente");
 
 document.addEventListener("mousemove", event => {
     const posX = event.clientX - window.innerWidth / 2;

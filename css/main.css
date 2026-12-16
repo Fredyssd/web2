@@ -1472,6 +1472,9 @@ main {
     background: var(--color-body);
     color: var(--color-texto);
     padding: 40px 20px;
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
 }
 
 .registro__inicio {
@@ -1533,14 +1536,14 @@ main {
     height: 120%;
     object-fit: cover;
     z-index: -1;
-    opacity: .25;
+    opacity: .10;
     pointer-events: none;
     transition: transform .2s ease-out;
 
 }
 
 .registro__frente {
-    opacity: .40;
+    opacity: .25;
     z-index: -1;
     pointer-events: none;
 }

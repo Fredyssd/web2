@@ -270,7 +270,7 @@ if (document.querySelector(".exhibicion-juego__principal")) {
 
 //Lightbox
 
-const botonLig = document.querySelectorAll('.abrir__imagen img');
+const imagenLig = document.querySelectorAll('.abrir__imagen img');
 const efectoGrande = document.querySelector('.efectoGrande');
 
 if (efectoGrande) {

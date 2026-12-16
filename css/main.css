@@ -780,23 +780,48 @@ main {
 
 .efectoGrande {
     position: fixed;
-    background-color: var(--color-verderesalto);
-    display: none;
+    background-color: var(--color-transparente);
+    display: flex;
     justify-content: center;
     align-items: center;
     z-index: 1000;
     inset: 0;
+    gap: 1rem;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity .5s, visibility .3s;
+
 }
 
-.efectoGrande.estaActivo {
+/* .efectoGrande.estaActivo {
     display: flex;
+} */
+
+.efectoGrande.estaActivo {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+
+.efectoGrande.cerrar:hover {
+    transform: scale(.95);
+}
+
+.efectoGrande.cerrar:active {
+    transform: scale(1.1);
 }
 
 .efectoGrande .grande {
     width: 85%;
-    max-width: 1000px;
-    max-height: 80vh;
+    max-width: 900px;
+    max-height: 70vh;
     object-fit: contain;
+    box-shadow: 0 0 3rem 0 black;
 }
 
 .efectoGrande .cerrar {
@@ -806,9 +831,12 @@ main {
     background: transparent;
     border: none;
     color: var(--color-texto);
-    font-size: 30px;
+    font-size: 2rem;
     cursor: pointer;
+    transition: transform .2s ease;
 }
+
+
 
 
 /*Categoría*/

@@ -424,7 +424,7 @@ main {
 .titulo-inicio {
     margin-top: 0;
     margin-bottom: 15px;
-    font-size: 20px;
+    font-size: 17px;
     color: var(--color-texto);
     text-align: center;
 }
@@ -687,6 +687,7 @@ main {
     margin-top: auto;
     gap: 12px;
     padding: 15px;
+    justify-content: flex-end;
 }
 
 .tarjeta-juego__precio-original {
@@ -706,6 +707,7 @@ main {
     display: inline-flex;
     align-items: center;
     justify-content: center;
+    margin-right: auto;
 
 }
 
@@ -788,18 +790,12 @@ main {
     inset: 0;
     gap: 1rem;
     flex-direction: column;
-    justify-content: center;
-    align-items: center;
     opacity: 0;
     visibility: hidden;
     pointer-events: none;
     transition: opacity .5s, visibility .3s;
 
 }
-
-/* .efectoGrande.estaActivo {
-    display: flex;
-} */
 
 .efectoGrande.estaActivo {
     opacity: 1;
@@ -808,11 +804,11 @@ main {
 }
 
 
-.efectoGrande.cerrar:hover {
+.efectoGrande .cerrar:hover {
     transform: scale(.95);
 }
 
-.efectoGrande.cerrar:active {
+.efectoGrande .cerrar:active {
     transform: scale(1.1);
 }
 
@@ -825,9 +821,7 @@ main {
 }
 
 .efectoGrande .cerrar {
-    position: absolute;
-    top: 20px;
-    right: 30px;
+
     background: transparent;
     border: none;
     color: var(--color-texto);
@@ -835,9 +829,6 @@ main {
     cursor: pointer;
     transition: transform .2s ease;
 }
-
-
-
 
 /*Categoría*/
 
@@ -864,7 +855,6 @@ main {
     border-radius: 2px;
 
 }
-
 
 /*Estructura ordenar*/
 
@@ -1489,9 +1479,10 @@ main {
     margin-bottom: 30px;
 }
 
+.carrito__titulo,
 .registro__titulo {
-    font-size: 30px;
-    margin-bottom: 10px;
+    font-size: 1.25rem;
+    margin-bottom: .625rem;
 }
 
 /* formulario */
@@ -1534,6 +1525,26 @@ main {
 
 }
 
+.registro__fondo {
+    position: absolute;
+    top: -10%;
+    left: -10%;
+    width: 120%;
+    height: 120%;
+    object-fit: cover;
+    z-index: -1;
+    opacity: .25;
+    pointer-events: none;
+    transition: transform .2s ease-out;
+
+}
+
+.registro__frente {
+    opacity: .40;
+    z-index: -1;
+    pointer-events: none;
+}
+
 /* enlace */
 
 .registro__enlace {
@@ -1562,12 +1573,6 @@ main {
     color: var(--color-texto);
     padding: 20px;
 
-}
-
-.carrito__titulo {
-    font-size: 28px;
-    margin-bottom: 5px;
-    text-align: center;
 }
 
 .carrito__contenido {

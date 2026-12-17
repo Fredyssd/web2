@@ -590,10 +590,13 @@ if (categoriaJuegos) {
 const fondo = document.querySelector(".registro__fondo");
 const frente = document.querySelector(".registro__frente");
 
-document.addEventListener("mousemove", event => {
-    const posX = event.clientX - window.innerWidth / 2;
-    const posY = event.clientY - window.innerHeight / 2;
+if (fondo && frente) {
 
-    fondo.style.transform = "translate(" + posX * -0.02 + "%, " + posY * -0.02 + "%)";
-    frente.style.transform = `translate(calc(-50% + ${posX * 0.05}px), ${posY * 0.05}px)`;
-});
+    document.addEventListener("mousemove", evento => {
+        const posX = (evento.clientX / window.innerWidth) * 2 - 1;
+        const posY = (evento.clientY / window.innerHeight) * 2 - 1;
+
+        fondo.style.transform = `translate(${posX * -15}px, ${posY * -15}px)`;
+        frente.style.transform = `translate(${posX * 25}px, ${posY * 25}px)`;
+    });
+}

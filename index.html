@@ -21,7 +21,8 @@
             <!-- menú superior izquierda -->
             <div class="header-inicio__superior">
                 <div class="header-inicio__izquierda">
-                    <a href="index.html" class="header-inicio__logo"><img src="images/logo.png" alt="Logo de la página">
+                    <a href="index.html" class="header-inicio__logo title=" Ir al inicio"><img src="images/logo.png"
+                            alt="Logo de la página">
                     </a>
 
                     <nav class="navegacion">
@@ -40,7 +41,7 @@
                     </nav>
                 </div>
                 <div class="usuario">
-                    <button class="usuario__boton" type="button" aria-expanded="false">
+                    <button class="usuario__boton" title="Menú de usuario" type="button" aria-expanded="false">
                         <img src="images/user.webp" alt="foto de perfil">
                         <span>User123</span>
                         <span class="usuario__opcion" aria-hidden="true">☰</span>
@@ -55,15 +56,17 @@
             <!-- buscador -->
             <div class="header-inicio__inferior">
 
-                <form class="buscador">
-                    <input type="search" class="buscador__campo" name="busqueda" aria-label="Buscar juegos"
-                        placeholder="Buscar un juego"> <button type="submit" aria-label="Buscar">⌕</button>
+                <form class="buscador" action="categorias.html" method="get">
+                    <label for="busqueda" class="solo-lectores">Buscar juegos</label>
+                    <input type="search" id="busqueda" class="buscador__campo" name="busqueda"
+                        aria-label="Buscar juegos" placeholder="Buscar un juego"> <button type="submit"
+                        aria-label="Buscar" title="Buscar juegos">⌕</button>
                 </form>
 
                 <!-- carrito -->
                 <div class="carrito-pago">
 
-                    <a href="carrito.html" class="carrito__boton">Ir al carrito</a>
+                    <a href="carrito.html" class="carrito__boton" title="Ir al carrito">Ir al carrito</a>
                 </div>
             </div>
         </div>
@@ -76,7 +79,8 @@
         <div class="contenedor__inicio">
             <h1 class="titulo-inicio">JUEGOS RECOMENDADOS</h1>
             <div class="exhibicion-juego__contenido">
-                <button class="exhibicion-juego__principal" type="button" aria-label="Ver siguiente imagen">
+                <button class="exhibicion-juego__principal" title="Ver siguiente imagen" type="button"
+                    aria-label="Ver siguiente imagen">
                     <img src="images/juegos/fallout1.webp" alt="imagen juego principal">
 
                 </button>
@@ -91,7 +95,8 @@
                             <del class="exhibicion-juego__precio-original"></del>
                             <span class="exhibicion-juego__precio-final"></span>
                         </div>
-                        <button class="exhibicion-juego__boton" type="button">AÑADIR AL CARRITO</button>
+                        <button class="exhibicion-juego__boton" title="Añadir al carrito" type="button">AÑADIR AL
+                            CARRITO</button>
                     </div>
 
                 </div>
@@ -101,11 +106,13 @@
             <!-- opciones de juegos -->
             <div class="exhibicion-juego__controles">
 
-                <button class="control-juego control-juego--anterior" type="button" aria-label="juego anterior">
+                <button class="control-juego control-juego--anterior" type="button" aria-label="juego anterior"
+                    title="Juego anterior">
                     &#10094;
                 </button>
                 <div class="exhibicion-juego__indicadores"></div>
-                <button class="control-juego control-juego--siguiente" type="button" aria-label="juego siguiente">
+                <button class="control-juego control-juego--siguiente" type="button" aria-label="juego siguiente"
+                    title="Juego siguiente">
                     &#10095;
                 </button>
             </div>
@@ -129,7 +136,7 @@
                         <div class="tarjeta-juego__precio">
                             <span class="tarjeta-juego__valor">39.99 €</span>
                         </div>
-                        <button class="tarjeta-juego__boton">AÑADIR AL CARRITO</button>
+                        <button class="tarjeta-juego__boton" title="Añadir al carrito">AÑADIR AL CARRITO</button>
                     </div>
 
                 </div>
@@ -152,7 +159,7 @@
                             <span class="tarjeta-juego__valor">49.99 €</span>
                         </div>
 
-                        <button class="tarjeta-juego__boton">AÑADIR AL CARRITO</button>
+                        <button class="tarjeta-juego__boton" title="Añadir al carrito">AÑADIR AL CARRITO</button>
                     </div>
 
 
@@ -174,7 +181,7 @@
                             <span class="tarjeta-juego__valor">69.99 €</span>
                         </div>
 
-                        <button class="tarjeta-juego__boton">AÑADIR AL CARRITO</button>
+                        <button class="tarjeta-juego__boton" title="Añadir al carrito">AÑADIR AL CARRITO</button>
                     </div>
 
                 </div>
@@ -203,7 +210,7 @@
                             </div>
                         </div>
 
-                        <button class="tarjeta-juego__boton">AÑADIR AL CARRITO</button>
+                        <button class="tarjeta-juego__boton" title="Añadir al carrito">AÑADIR AL CARRITO</button>
                     </div>
 
                 </div>
@@ -219,7 +226,7 @@
             <div class="oferta-categorias__lista">
 
                 <div class="oferta-categorias__tarjeta">
-                    <button class="abrir__imagen" type="button">
+                    <button class="abrir__imagen" title="Ampliar imagen" type="button">
                         <picture>
                             <source srcset="images/juegos/battle.webp" type="image/webp">
                             <img class="oferta__imagen" src="images/juegos/battle.jpg" alt="Battlefield 6">
@@ -231,7 +238,7 @@
                 </div>
 
                 <div class="oferta-categorias__tarjeta">
-                    <button class="abrir__imagen" type="button">
+                    <button class="abrir__imagen" title="Ampliar imagen" type="button">
                         <picture>
                             <source srcset="images/juegos/zoo.webp" type="image/webp">
                             <img class="oferta__imagen" src="images/juegos/zoo.jpg" alt="Planet Zoo 2">
@@ -242,7 +249,7 @@
                 </div>
 
                 <div class="oferta-categorias__tarjeta">
-                    <button class="abrir__imagen" type="button">
+                    <button class="abrir__imagen" title="Ampliar imagen" type="button">
                         <picture>
                             <source srcset="images/juegos/nba.webp" type="image/webp">
                             <img class="oferta__imagen" src="images/juegos/nba.jpg" alt="NBA">
@@ -253,7 +260,7 @@
                     <span class="oferta-categorias__cantidad">340 Juegos</span>
                 </div>
                 <div class="oferta-categorias__tarjeta">
-                    <button class="abrir__imagen" type="button">
+                    <button class="abrir__imagen" title="Ampliar imagen" type="button">
                         <picture>
                             <source srcset="images/juegos/order.webp" type="image/webp">
                             <img class="oferta__imagen" src="images/juegos/order.jpg" alt="Order of the Sinking Star">
@@ -264,7 +271,7 @@
                     <span class="oferta-categorias__cantidad">1240 Juegos</span>
                 </div>
                 <div class="oferta-categorias__tarjeta">
-                    <button class="abrir__imagen" type="button">
+                    <button class="abrir__imagen" title="Ampliar imagen" type="button">
                         <picture>
                             <source srcset="images/juegos/farming.webp" type="image/webp">
                             <img class="oferta__imagen" src="images/juegos/farming.jpg" alt="Farming Simulator 25">
@@ -275,7 +282,7 @@
                     <span class="oferta-categorias__cantidad">1400 Juegos</span>
                 </div>
                 <div class="oferta-categorias__tarjeta">
-                    <button class="abrir__imagen" type="button">
+                    <button class="abrir__imagen" title="Ampliar imagen" type="button">
                         <picture>
                             <source srcset="images/juegos/jason.webp" type="image/webp">
                             <img class="oferta__imagen" src="images/juegos/jason.jfif" alt="Dead by Daylight: Jason">
@@ -288,7 +295,7 @@
             </div>
         </div>
         <div class="efectoGrande">
-            <button class="cerrar" type="button" aria-label="Cerrar imagen">
+            <button class="cerrar" title="Cerrar imagen" type="button" aria-label="Cerrar imagen">
                 X
             </button>
             <img class="grande" src="images/juegos/jason.webp" alt="Efecto de imagen">

@@ -21,7 +21,8 @@
             <!-- menú superior izquierda -->
             <div class="header-inicio__superior">
                 <div class="header-inicio__izquierda">
-                    <a href="index.html" class="header-inicio__logo"><img src="images/logo.png" alt="Logo de la página">
+                    <a href="index.html" class="header-inicio__logo title=" Ir al inicio"><img src="images/logo.png"
+                            alt="Logo de la página">
                     </a>
                     <nav class="navegacion">
                         <ul class="navegacion__lista">
@@ -39,7 +40,8 @@
                     </nav>
                 </div>
                 <div class="usuario">
-                    <button class="usuario__boton"> <img src="images/user.webp" alt="foto de perfil">
+                    <button class="usuario__boton" title="Menú de usuario" type="button" aria-expanded="false"> <img
+                            src="images/user.webp" alt="foto de perfil">
                         <span>User123</span>
                         <span class="usuario__flecha">☰</span>
                     </button>
@@ -54,14 +56,16 @@
             <!-- buscador -->
             <div class="header-inicio__inferior">
 
-                <form class="buscador">
-                    <input type="search" class="buscador__campo" name="busqueda" aria-label="Buscar juegos"
-                        placeholder="Buscar un juego"> <button type="submit" aria-label="Buscar">⌕</button>
+                <form class="buscador" action="categorias.html" method="get">
+                    <label for="busqueda" class="solo-lectores">Buscar juegos</label>
+                    <input type="search" id="busqueda" class="buscador__campo" name="busqueda"
+                        aria-label="Buscar juegos" placeholder="Buscar un juego"> <button type="submit"
+                        aria-label="Buscar" title="Buscar juegos">⌕</button>
                 </form>
 
                 <!-- carrito -->
                 <div class="carrito-pago">
-                    <a href="carrito.html" class="carrito__boton">Ir al carrito</a>
+                    <a href="carrito.html" class="carrito__boton" title="Ir al carrito">Ir al carrito</a>
                 </div>
             </div>
         </div>
@@ -90,7 +94,8 @@
                         <div class="juego-carrito__informacion">
                             <h2 class="juego-carrito__titulo"></h2>
                             <span class="juego-carrito__descuento" hidden></span>
-                            <button class="juego-carrito__eliminar" type="button">ELIMINAR</button>
+                            <button class="juego-carrito__eliminar" title="Eliminar juego"
+                                type="button">ELIMINAR</button>
                         </div>
                         <div class="juego-carrito__precio">
                             <del class="tarjeta-juego__precio-original" hidden></del>
@@ -128,7 +133,7 @@
                     </div>
                     <strong class="resumen__total-precio">0.00 €</strong>
                 </div>
-                <button class="resumen__pagar" type="button" disabled>
+                <button class="resumen__pagar" title="Pagar pedido" type="button" disabled>
                     PAGAR
                 </button>
 
@@ -137,15 +142,15 @@
                     <div class="resumen__metodos-lista">
 
                         <div class="resumen__metodo">
-                            <button>TARJETA</button>
+                            <button type="button" title="Pagar con tarjeta">TARJETA</button>
 
                         </div>
                         <div class="resumen__metodo">
-                            <button>PAYPAL</button>
+                            <button type="button" title="Pagar con PayPal">PAYPAL</button>
 
                         </div>
                         <div class="resumen__metodo">
-                            <button>GOOGLEPAY</button>
+                            <button type="button" title="Pagar con Google Pay">GOOGLEPAY</button>
 
                         </div>
 

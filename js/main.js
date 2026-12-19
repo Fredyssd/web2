@@ -137,6 +137,8 @@ if (document.querySelector(".exhibicion-juego__principal")) {
 
             boton.type = "button";
             boton.ariaLabel = `Ver imagen ${indice + 1}`;
+            boton.title = `Ver imagen ${indice + 1}`;
+
             boton.innerHTML = `<img src="${ruta}" alt="${juego.nombre} - Imagen ${indice + 1}">`;
 
             boton.addEventListener("click", () => {
@@ -205,6 +207,7 @@ if (document.querySelector(".exhibicion-juego__principal")) {
         punto.type = "button";
         punto.className = "indicador";
         punto.ariaLabel = `Ver ${juego.nombre}`;
+        punto.title = `Ver ${juego.nombre}`;
 
         punto.addEventListener("click", () => {
 
@@ -217,7 +220,7 @@ if (document.querySelector(".exhibicion-juego__principal")) {
 
     });
 
-    botonImagenInd.addEventListener("click", () => {
+    function avanzarImagen() {
 
         const totalImagenes = juegosIndex[indiceJuegoInd].imagenes.length;
 
@@ -232,7 +235,9 @@ if (document.querySelector(".exhibicion-juego__principal")) {
 
         mostrarImagen();
 
-    });
+    }
+
+    botonImagenInd.addEventListener("click", avanzarImagen);
 
     botonSiguienteInd.addEventListener("click", siguienteJuegoInd);
     botonAnteriorInd.addEventListener("click", anteriorJuegoInd);
@@ -246,7 +251,7 @@ if (document.querySelector(".exhibicion-juego__principal")) {
     const botonAgregarCarrito = document.querySelector('.exhibicion-juego__boton');
 
     if (botonAgregarCarrito) {
-        botonAgregarCarrito.addEventListener('click', () => {
+        function agregarJuegoCarrito() {
 
             const juegoActual = juegosIndex[indiceJuegoInd];
             const carritoActual = obtenerCarrito();
@@ -260,7 +265,9 @@ if (document.querySelector(".exhibicion-juego__principal")) {
                 guardarCarrito(carritoActual);
                 actualizarContador();
             }
-        });
+        }
+
+        botonAgregarCarrito.addEventListener('click', agregarJuegoCarrito);
     }
 
 
@@ -482,7 +489,7 @@ if (categoriaJuegos) {
 
     }
 
-    selectorOrden.addEventListener('change', () => {
+    function ordenarJuegos() {
 
         const criterio = selectorOrden.value;
         const juegosOrdenados = [...listaOriginalJuegos];
@@ -495,7 +502,9 @@ if (categoriaJuegos) {
 
         categoriaJuegos.append(...juegosOrdenados);
 
-    });
+    }
+
+    selectorOrden.addEventListener('change', ordenarJuegos);
 
     /*visualizacion*/
 
@@ -575,13 +584,17 @@ if (categoriaJuegos) {
 
     botonAplicar.addEventListener('click', aplicarFiltros);
 
-    botonBorrar.addEventListener('click', () => {
+    function borrarFiltros() {
 
         const seleccionados = [...checkCategoria, ...checkPrecio, checkOferta];
+
         seleccionados.forEach(checkbox => checkbox.checked = false);
 
         aplicarFiltros();
-    });
+
+    }
+
+    botonBorrar.addEventListener('click', borrarFiltros);
 
 };
 /*Fin catalogo*/
@@ -589,14 +602,36 @@ if (categoriaJuegos) {
 /*Registro*/
 const fondo = document.querySelector(".registro__fondo");
 const frente = document.querySelector(".registro__frente");
+const animacionesParallax = new WeakMap();
+
+function animarCapa(capa, x, y) {
+    const transformacion = getComputedStyle(capa).transform;
+
+    animacionesParallax.get(capa)?.cancel();
+
+    const animacion = capa.animate(
+        [
+            { transform: transformacion },
+            { transform: `translate(${x}px, ${y}px)` }
+        ],
+        {
+            duration: 200,
+            easing: "ease-out",
+            fill: "forwards"
+        }
+    );
+
+    animacionesParallax.set(capa, animacion);
+}
+
+function moverParallax(evento) {
+    const posX = (evento.clientX / window.innerWidth) * 2 - 1;
+    const posY = (evento.clientY / window.innerHeight) * 2 - 1;
+
+    animarCapa(fondo, posX * -15, posY * -15);
+    animarCapa(frente, posX * 25, posY * 25);
+}
 
 if (fondo && frente) {
-
-    document.addEventListener("mousemove", evento => {
-        const posX = (evento.clientX / window.innerWidth) * 2 - 1;
-        const posY = (evento.clientY / window.innerHeight) * 2 - 1;
-
-        fondo.style.transform = `translate(${posX * -15}px, ${posY * -15}px)`;
-        frente.style.transform = `translate(${posX * 25}px, ${posY * 25}px)`;
-    });
+    document.addEventListener("mousemove", moverParallax);
 }

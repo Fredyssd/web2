@@ -89,44 +89,52 @@
         </div>
 
         <div class="registro__contenedor">
-            <form class="registro__formulario" action="registro.html" method="post">
+            <form class="registro__formulario" action="registro.html" method="post" enctype="multipart/form-data">
 
                 <div class="registro__campo">
                     <label class="registro__label" for="nombre">
                         Nombre
                     </label>
-                    <input class="registro__input" type="text" id="nombre" name="nombre" autocomplete="given-name"
+                    <input class="registro__entrada" type="text" id="nombre" name="nombre" autocomplete="given-name"
                         placeholder="Ingrese su nombre" required>
                 </div>
                 <div class="registro__campo">
                     <label class="registro__label" for="apellido">
                         Apellido
                     </label>
-                    <input class="registro__input" type="text" id="apellido" name="apellido" autocomplete="family-name"
-                        placeholder="Ingrese su apellido" required>
+                    <input class="registro__entrada" type="text" id="apellido" name="apellido"
+                        autocomplete="family-name" placeholder="Ingrese su apellido" required>
                 </div>
                 <div class="registro__campo">
                     <label class="registro__label" for="correo">
                         Correo electrónico
                     </label>
-                    <input class="registro__input" type="email" id="correo" name="correo" autocomplete="email"
+                    <input class="registro__entrada" type="email" id="correo" name="correo" autocomplete="email"
                         placeholder="Email" required>
                 </div>
                 <div class="registro__campo">
                     <label class="registro__label" for="clave">
                         Contraseña
                     </label>
-                    <input class="registro__input" type="password" id="clave" name="clave" autocomplete="new-password"
+                    <input class="registro__entrada" type="password" id="clave" name="clave" autocomplete="new-password"
                         minlength="8" placeholder="Ingrese una contraseña" required>
                 </div>
                 <div class="registro__campo">
                     <label class="registro__label" for="confirma_clave">
                         Confirmar contraseña
                     </label>
-                    <input class="registro__input" type="password" id="confirma_clave" name="confirma_clave"
+                    <input class="registro__entrada" type="password" id="confirma_clave" name="confirma_clave"
                         autocomplete="new-password" minlength="8" placeholder="Ingrese nuevamente la contraseña"
                         required>
                 </div>
+                <div class="registro__campo">
+                    <label class="registro__label" for="foto-perfil">
+                        Foto de perfil
+                    </label>
+                    <input class="registro__entrada" type="file" id="foto-perfil" name="foto-perfil" accept="image/*">
+
+                </div>
+
                 <button class="registro__boton" title="Crear cuenta" type="submit">
                     CREAR CUENTA
                 </button>

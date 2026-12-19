@@ -1526,7 +1526,7 @@ main {
     color: var(--color-texto);
 }
 
-.registro__input {
+.registro__entrada {
     padding: .75rem;
     background-color: var(--color-busqueda);
     border: .0625rem solid var(--color-bordes);
@@ -1787,6 +1787,7 @@ main {
     font-weight: bold;
     cursor: pointer;
 }
+
 
 .oferta-gratis__boton:hover,
 .filtros__aplicar:hover,

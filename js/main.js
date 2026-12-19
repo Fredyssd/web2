@@ -2,11 +2,13 @@
 const botonUsuario = document.querySelector(".usuario__boton");
 const menuUsuario = document.querySelector(".usuario__menu");
 
-botonUsuario.addEventListener("click", function () {
+function alternarMenuUsuario() {
 
     const abierto = menuUsuario.classList.toggle("activo");
     botonUsuario.setAttribute("aria-expanded", abierto);
-});
+}
+
+botonUsuario.addEventListener("click", alternarMenuUsuario);
 
 document.addEventListener("click", function (eventoPerfil) {
     if (!eventoPerfil.target.closest(".usuario")) {
@@ -411,9 +413,11 @@ if (contenedorCarrito) {
         tarjeta.querySelector('.juego-carrito__valor').textContent = componerPrecio(precioFinal);
 
         const botonEliminar = tarjeta.querySelector('.juego-carrito__eliminar');
-        botonEliminar.addEventListener('click', () => {
+        function eliminarJuegoCarrito() {
             eliminarJuego(juego.nombre);
-        });
+        }
+
+        botonEliminar.addEventListener('click', eliminarJuegoCarrito);
 
         return tarjeta;
 
@@ -458,7 +462,7 @@ botonesOferta.forEach((botonOferta, indice) => {
 const botonesDetalles = document.querySelectorAll('.oferta__boton-ficha');
 
 botonesDetalles.forEach((boton) => {
-    boton.addEventListener('click', () => {
+    function desplegarDetalles() {
         const juego = boton.closest('.oferta__juego');
         const juegoAbierto = document.querySelector('.oferta__juego.activo');
 
@@ -468,7 +472,9 @@ botonesDetalles.forEach((boton) => {
 
         }
         juego.classList.toggle('activo');
-    });
+    }
+
+    boton.addEventListener('click', desplegarDetalles);
 });
 
 //Fin ofertas
@@ -520,8 +526,16 @@ if (categoriaJuegos) {
         botonFila.setAttribute('aria-pressed', esVistaFila);
         botonCuadricula.setAttribute('aria-pressed', !esVistaFila);
     }
-    botonCuadricula.addEventListener('click', () => cambiarVista(false));
-    botonFila.addEventListener('click', () => cambiarVista(true));
+    function mostrarCuadricula() {
+        cambiarVista(false);
+    }
+
+    function mostrarFila() {
+        cambiarVista(true);
+    }
+
+    botonCuadricula.addEventListener('click', mostrarCuadricula);
+    botonFila.addEventListener('click', mostrarFila);
 
     /*filtro*/
     const checkCategoria = document.querySelectorAll('.filtros__categoria');

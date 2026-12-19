@@ -82,7 +82,10 @@
             <div class="exhibicion-juego__contenido">
                 <button class="exhibicion-juego__principal" title="Ver siguiente imagen" type="button"
                     aria-label="Ver siguiente imagen">
-                    <img src="images/juegos/fallout1.webp" alt="imagen juego principal" fetchpriority="high">
+                    <picture>
+                        <source media="(max-width: 600px)" srcset="images/juegos/fallout1-movil.webp" type="image/webp">
+                        <img src="images/juegos/fallout1.webp" alt="Imagen juego principal" fetchpriority="high">
+                    </picture>
 
                 </button>
 

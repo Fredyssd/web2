@@ -106,7 +106,11 @@ if (document.querySelector(".exhibicion-juego__principal")) {
 
     function mostrarImagen() {
         const juego = juegosIndex[indiceJuegoInd];
-        imagenPrincipalInd.src = juego.imagenes[indiceImagenInd];
+        const rutaImagen = juego.imagenes[indiceImagenInd];
+        const fuenteMovil = document.querySelector(".exhibicion-juego__principal source");
+
+        fuenteMovil.srcset = rutaImagen.replace(".webp", "-movil.webp");
+        imagenPrincipalInd.src = rutaImagen;
         imagenPrincipalInd.alt = `${juego.nombre} - Imagen ${indiceImagenInd + 1}`;
     }
 

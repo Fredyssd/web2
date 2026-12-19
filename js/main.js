@@ -141,7 +141,9 @@ if (document.querySelector(".exhibicion-juego__principal")) {
             boton.ariaLabel = `Ver imagen ${indice + 1}`;
             boton.title = `Ver imagen ${indice + 1}`;
 
-            boton.innerHTML = `<img src="${ruta}" alt="${juego.nombre} - Imagen ${indice + 1}">`;
+            const rutaMiniatura = ruta.replace(".webp", "-mini.webp");
+
+            boton.innerHTML = `<img src="${rutaMiniatura}" alt="${juego.nombre} - Imagen ${indice + 1}">`;
 
             boton.addEventListener("click", () => {
                 indiceImagenInd = indice;
@@ -294,7 +296,7 @@ if (lightbox) {
 
     const abrirLig = (indice) => {
         lightbox.classList.add('lightbox--activo');
-        imagenGrande.src = imagenLig[indice].currentSrc;
+        imagenGrande.src = imagenLig[indice].currentSrc.replace("-tarjeta.webp", ".webp");
         imagenGrande.alt = imagenLig[indice].alt;
     };
 

@@ -270,27 +270,27 @@ if (document.querySelector(".exhibicion-juego__principal")) {
 
 //Lightbox
 
-const imagenLig = document.querySelectorAll('.abrir__imagen img');
-const efectoGrande = document.querySelector('.efectoGrande');
+const imagenLig = document.querySelectorAll('.lightbox__abrir img');
+const lightbox = document.querySelector('.lightbox');
 
-if (efectoGrande) {
-    const imagenGrande = efectoGrande.querySelector('.grande');
-    const botonCerrarLig = efectoGrande.querySelector('.cerrar');
+if (lightbox) {
+    const imagenGrande = lightbox.querySelector('.grande');
+    const botonCerrarLig = lightbox.querySelector('.cerrar');
 
 
 
     const cerrarLig = () => {
-        efectoGrande.classList.remove('estaActivo');
+        lightbox.classList.remove('lightbox--activo');
     };
 
     const abrirLig = (indice) => {
-        efectoGrande.classList.add('estaActivo');
+        lightbox.classList.add('lightbox--activo');
         imagenGrande.src = imagenLig[indice].currentSrc;
         imagenGrande.alt = imagenLig[indice].alt;
     };
 
     imagenLig.forEach((imagen, indice) => {
-        imagen.closest('.abrir__imagen').addEventListener('click', () => {
+        imagen.closest('.lightbox__abrir').addEventListener('click', () => {
             abrirLig(indice);
         });
     });
@@ -505,8 +505,8 @@ if (categoriaJuegos) {
     function cambiarVista(esVistaFila) {
         categoriaJuegos.classList.toggle('vista-fila', esVistaFila);
 
-        botonFila.classList.toggle('visualizacion-activa', esVistaFila);
-        botonCuadricula.classList.toggle('visualizacion-activa', !esVistaFila);
+        botonFila.classList.toggle('visualizacion-tienda__boton--activo', esVistaFila);
+        botonCuadricula.classList.toggle('visualizacion-tienda__boton--activo', !esVistaFila);
 
         botonFila.setAttribute('aria-pressed', esVistaFila);
         botonCuadricula.setAttribute('aria-pressed', !esVistaFila);

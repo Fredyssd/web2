@@ -462,8 +462,14 @@ main {
     cursor: pointer;
 }
 
-.exhibicion-juego__principal img {
+.exhibicion-juego__principal picture {
+    display: block;
     width: 100%;
+    height: 100%;
+}
+
+.exhibicion-juego__principal img {
+
     height: 100%;
     display: block;
     object-fit: cover;

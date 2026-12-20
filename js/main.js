@@ -103,6 +103,14 @@ if (document.querySelector(".exhibicion-juego__principal")) {
     let indiceJuegoInd = 0;
     let indiceImagenInd = 0;
     let temporizadorInd;
+    let animacionImagenInd;
+
+    function animarCarrusel() {
+        animacionImagenInd?.cancel();
+        animacionImagenInd = imagenPrincipalInd.animate(
+            [{ transform: "translateX(100%)" }, { transform: "translateX(0)" }], { duration: 500, easing: "ease-out" }
+        );
+    }
 
     function mostrarImagen() {
         const juego = juegosIndex[indiceJuegoInd];
@@ -204,7 +212,7 @@ if (document.querySelector(".exhibicion-juego__principal")) {
 
     function iniciarCarrusel() {
         clearInterval(temporizadorInd);
-        temporizadorInd = setInterval(siguienteJuegoInd, 4000);
+        temporizadorInd = setInterval(siguienteJuegoInd, 6000);
 
     }
 
@@ -253,6 +261,8 @@ if (document.querySelector(".exhibicion-juego__principal")) {
     }
 
     botonImagenInd.addEventListener("click", avanzarImagen);
+
+    imagenPrincipalInd.addEventListener("load", animarCarrusel)
 
     botonSiguienteInd.addEventListener("click", siguienteJuegoInd);
     botonAnteriorInd.addEventListener("click", anteriorJuegoInd);

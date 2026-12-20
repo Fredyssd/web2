@@ -12,6 +12,9 @@
     <meta property="og:site_name" content="Nexusstore">
     <link rel="icon" type="image/svg+xml" href="images/gamepad.svg">
     <meta property="og:image" content="images/logo.png">
+    <link rel="preload" as="image" href="images/juegos/boltgun2-poster.webp" media="(min-width: 601px)"
+        fetchpriority="high">
+
     <link rel="stylesheet" href="css/main.css">
     <script src='js/main.js' defer></script>
     <title>Nexusstore | Tienda de juegos</title>
@@ -23,8 +26,12 @@
             <!-- menú superior izquierda -->
             <div class="header-inicio__superior">
                 <div class="header-inicio__izquierda">
-                    <a href="index.html" class="header-inicio__logo" title="Ir al inicio"><img
-                            src="images/logo-optimizado.webp" width="480" height="85" alt="Logo de la página">
+                    <a href="index.html" class="header-inicio__logo" title="Ir al inicio">
+                        <picture>
+                            <source media="(max-width: 600px)" srcset="images/logo-optimizado-movil.webp"
+                                type="image/webp">
+                            <img src="images/logo-optimizado.webp" width="480" height="85" alt="Logo de la página">
+                        </picture>
                     </a>
 
                     <nav class="navegacion">
@@ -43,7 +50,11 @@
                 </div>
                 <div class="usuario">
                     <button class="usuario__boton" title="Menú de usuario" type="button" aria-expanded="false">
-                        <img src="images/user-optimizado.webp" width="128" height="127" alt="foto de perfil">
+                        <picture>
+                            <source media="(max-width: 600px)" srcset="images/user-optimizado-movil.webp"
+                                type="image/webp">
+                            <img src="images/user-optimizado.webp" width="128" height="127" alt="foto de perfil">
+                        </picture>
                         <span>User123</span>
                         <span class="usuario__opcion" aria-hidden="true">☰</span>
                     </button>
@@ -125,6 +136,8 @@
             <div class="juegos-destacados">
                 <div class="tarjeta-juego">
                     <picture>
+                        <source media="(max-width: 600px)" srcset="images/juegos/warframe-tarjeta-movil.webp"
+                            type="image/webp">
                         <source srcset="images/juegos/warframe-tarjeta.webp" type="image/webp">
                         <img src="images/juegos/warframe.jfif" loading="lazy" alt="Warframe">
                     </picture>
@@ -147,6 +160,8 @@
 
                 <div class="tarjeta-juego">
                     <picture>
+                        <source media="(max-width: 600px)" srcset="images/juegos/rayman-tarjeta-movil.webp"
+                            type="image/webp">
                         <source srcset="images/juegos/rayman-tarjeta.webp" type="image/webp">
                         <img src="images/juegos/rayman.jpg" loading="lazy" alt="Rayman Legends Retold">
                     </picture>
@@ -170,6 +185,8 @@
                 </div>
                 <div class="tarjeta-juego">
                     <picture>
+                        <source media="(max-width: 600px)" srcset="images/juegos/racing-tarjeta-movil.webp"
+                            type="image/webp">
                         <source srcset="images/juegos/racing-tarjeta.webp" type="image/webp">
                         <img src="images/juegos/racing.jpg" loading="lazy" alt="iracing">
                     </picture>
@@ -192,6 +209,8 @@
 
                 <div class="tarjeta-juego">
                     <picture>
+                        <source media="(max-width: 600px)" srcset="images/juegos/legend-tarjeta-movil.webp"
+                            type="image/webp">
                         <source srcset="images/juegos/legend-tarjeta.webp" type="image/webp">
                         <img src="images/juegos/legend.jfif" loading="lazy" alt="ENDLESS Legend">
                     </picture>
@@ -232,6 +251,8 @@
                 <div class="oferta-categorias__tarjeta">
                     <button class="lightbox__abrir" title="Ampliar imagen" type="button">
                         <picture>
+                            <source media="(max-width: 600px)" srcset="images/juegos/battle-tarjeta-movil.webp"
+                                type="image/webp">
                             <source srcset="images/juegos/battle-tarjeta.webp" type="image/webp">
                             <img loading="lazy" class="oferta__imagen" src="images/juegos/battle.jpg"
                                 alt="Battlefield 6">
@@ -245,6 +266,8 @@
                 <div class="oferta-categorias__tarjeta">
                     <button class="lightbox__abrir" title="Ampliar imagen" type="button">
                         <picture>
+                            <source media="(max-width: 600px)" srcset="images/juegos/zoo-tarjeta-movil.webp"
+                                type="image/webp">
                             <source srcset="images/juegos/zoo-tarjeta.webp" type="image/webp">
                             <img loading="lazy" class="oferta__imagen" src="images/juegos/zoo.jpg" alt="Planet Zoo 2">
                         </picture>
@@ -256,6 +279,8 @@
                 <div class="oferta-categorias__tarjeta">
                     <button class="lightbox__abrir" title="Ampliar imagen" type="button">
                         <picture>
+                            <source media="(max-width: 600px)" srcset="images/juegos/nba-tarjeta-movil.webp"
+                                type="image/webp">
                             <source srcset="images/juegos/nba-tarjeta.webp" type="image/webp">
                             <img loading="lazy" class="oferta__imagen" src="images/juegos/nba.jpg" alt="NBA">
                         </picture>
@@ -267,6 +292,8 @@
                 <div class="oferta-categorias__tarjeta">
                     <button class="lightbox__abrir" title="Ampliar imagen" type="button">
                         <picture>
+                            <source media="(max-width: 600px)" srcset="images/juegos/order-tarjeta-movil.webp"
+                                type="image/webp">
                             <source srcset="images/juegos/order-tarjeta.webp" type="image/webp">
                             <img loading="lazy" class="oferta__imagen" src="images/juegos/order.jpg"
                                 alt="Order of the Sinking Star">
@@ -279,6 +306,8 @@
                 <div class="oferta-categorias__tarjeta">
                     <button class="lightbox__abrir" title="Ampliar imagen" type="button">
                         <picture>
+                            <source media="(max-width: 600px)" srcset="images/juegos/farming-tarjeta-movil.webp"
+                                type="image/webp">
                             <source srcset="images/juegos/farming-tarjeta.webp" type="image/webp">
                             <img loading="lazy" class="oferta__imagen" src="images/juegos/farming.jpg"
                                 alt="Farming Simulator 25">
@@ -291,6 +320,8 @@
                 <div class="oferta-categorias__tarjeta">
                     <button class="lightbox__abrir" title="Ampliar imagen" type="button">
                         <picture>
+                            <source media="(max-width: 600px)" srcset="images/juegos/jason-tarjeta-movil.webp"
+                                type="image/webp">
                             <source srcset="images/juegos/jason-tarjeta.webp" type="image/webp">
                             <img loading="lazy" class="oferta__imagen" src="images/juegos/jason.jfif"
                                 alt="Dead by Daylight: Jason">
@@ -314,8 +345,12 @@
             <!-- footer primera columna -->
             <div class="pie-pagina__superior">
                 <div class="pie-pagina__marca">
-                    <img src="images/logo-blanco-optimizado.webp" width="480" height="85" loading="lazy"
-                        alt="Logo de la página">
+                    <picture>
+                        <source media="(max-width: 600px)" srcset="images/logo-blanco-optimizado-movil.webp"
+                            type="image/webp">
+                        <img src="images/logo-blanco-optimizado.webp" width="480" height="85" loading="lazy"
+                            alt="Logo de la página">
+                    </picture>
                     <p class="pie-pagina__descripcion">
                         Tu plataforma de distribución digital de videojuegos de última generación, DLCs y
                         coleccionables.

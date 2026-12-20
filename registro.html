@@ -12,6 +12,9 @@
     <meta property="og:site_name" content="Nexusstore">
     <link rel="icon" type="image/svg+xml" href="images/gamepad.svg">
     <meta property="og:image" content="images/logo.png">
+    <link rel="preload" as="image" href="images/juegos/boltgun2-poster.webp" media="(min-width: 601px)"
+        fetchpriority="high">
+
     <link rel="stylesheet" href="css/main.css">
     <script src='js/main.js' defer></script>
     <title>Nexusstore Registro</title>
@@ -23,8 +26,12 @@
             <!-- menú superior izquierda -->
             <div class="header-inicio__superior">
                 <div class="header-inicio__izquierda">
-                    <a href="index.html" class="header-inicio__logo" title="Ir al inicio"><img
-                            src="images/logo-optimizado.webp" width="480" height="85" alt="Logo de la página">
+                    <a href="index.html" class="header-inicio__logo" title="Ir al inicio">
+                        <picture>
+                            <source media="(max-width: 600px)" srcset="images/logo-optimizado-movil.webp"
+                                type="image/webp">
+                            <img src="images/logo-optimizado.webp" width="480" height="85" alt="Logo de la página">
+                        </picture>
                     </a>
 
                     <nav class="navegacion">
@@ -42,8 +49,12 @@
                     </nav>
                 </div>
                 <div class="usuario">
-                    <button class="usuario__boton" title="Menú de usuario" type="button" aria-expanded="false"> <img
-                            src="images/user-optimizado.webp" width="128" height="127" alt="foto de perfil">
+                    <button class="usuario__boton" title="Menú de usuario" type="button" aria-expanded="false">
+                        <picture>
+                            <source media="(max-width: 600px)" srcset="images/user-optimizado-movil.webp"
+                                type="image/webp">
+                            <img src="images/user-optimizado.webp" width="128" height="127" alt="foto de perfil">
+                        </picture>
                         <span>User123</span>
                         <span class="usuario__flecha">☰</span>
                     </button>
@@ -79,9 +90,12 @@
     <main class="registro">
         <picture>
             <source srcset="images/fondo.webp" type="image/webp">
-            <img class="registro__fondo" src="images/fondo.jpg" alt="fondo">
+            <img class="registro__fondo" src="images/fondo.jpg" alt="" fetchpriority="high">
         </picture>
-        <img src="images/street.webp" class="registro__frente" alt="gif">
+        <picture>
+            <source media="(max-width: 600px)" srcset="images/street-movil.webp" type="image/webp">
+            <img src="images/street.webp" class="registro__frente" alt="">
+        </picture>
 
         <div class="registro__inicio">
             <h1 class="registro__titulo">CREAR CUENTA</h1>
@@ -151,8 +165,12 @@
             <!-- footer primera columna -->
             <div class="pie-pagina__superior">
                 <div class="pie-pagina__marca">
-                    <img src="images/logo-blanco-optimizado.webp" width="480" height="85" loading="lazy"
-                        alt="Logo de la página">
+                    <picture>
+                        <source media="(max-width: 600px)" srcset="images/logo-blanco-optimizado-movil.webp"
+                            type="image/webp">
+                        <img src="images/logo-blanco-optimizado.webp" width="480" height="85" loading="lazy"
+                            alt="Logo de la página">
+                    </picture>
                     <p class="pie-pagina__descripcion">
                         Tu plataforma de distribución digital de videojuegos de última generación, DLCs y
                         coleccionables.

@@ -12,6 +12,9 @@
     <meta property="og:site_name" content="Nexusstore">
     <link rel="icon" type="image/svg+xml" href="images/gamepad.svg">
     <meta property="og:image" content="images/logo.png">
+    <link rel="preload" as="image" href="images/juegos/boltgun2-poster.webp" media="(min-width: 601px)"
+        fetchpriority="high">
+
     <link rel="stylesheet" href="css/main.css">
     <script src='js/main.js' defer></script>
     <title>Nexusstore ofertas</title>
@@ -23,8 +26,12 @@
             <!-- menú superior izquierda -->
             <div class="header-inicio__superior">
                 <div class="header-inicio__izquierda">
-                    <a href="index.html" class="header-inicio__logo" title="Ir al inicio"><img
-                            src="images/logo-optimizado.webp" width="480" height="85" alt="Logo de la página">
+                    <a href="index.html" class="header-inicio__logo" title="Ir al inicio">
+                        <picture>
+                            <source media="(max-width: 600px)" srcset="images/logo-optimizado-movil.webp"
+                                type="image/webp">
+                            <img src="images/logo-optimizado.webp" width="480" height="85" alt="Logo de la página">
+                        </picture>
                     </a>
 
                     <nav class="navegacion">
@@ -41,8 +48,12 @@
                     </nav>
                 </div>
                 <div class="usuario">
-                    <button class="usuario__boton" title="Menú de usuario" type="button" aria-expanded="false"> <img
-                            src="images/user-optimizado.webp" width="128" height="127" alt="foto de perfil">
+                    <button class="usuario__boton" title="Menú de usuario" type="button" aria-expanded="false">
+                        <picture>
+                            <source media="(max-width: 600px)" srcset="images/user-optimizado-movil.webp"
+                                type="image/webp">
+                            <img src="images/user-optimizado.webp" width="128" height="127" alt="foto de perfil">
+                        </picture>
                         <span>User123</span>
                         <span class="usuario__flecha">☰</span>
                     </button>
@@ -84,8 +95,10 @@
             <div class="juegos-destacados">
                 <div class="tarjeta-juego">
                     <picture>
+                        <source media="(max-width: 600px)" srcset="images/juegos/fc-oferta-movil.webp"
+                            type="image/webp">
                         <source srcset="images/juegos/fc-tarjeta.webp" type="image/webp">
-                        <img src="images/juegos/fc27.jpg" alt="FC 27">
+                        <img src="images/juegos/fc27.jpg" fetchpriority="high" alt="FC 27">
                     </picture>
                     <div class="tarjeta-juego__informacion">
                         <span class="tarjeta-juego__deportes">DEPORTES</span>
@@ -110,8 +123,10 @@
 
                 <div class="tarjeta-juego">
                     <picture>
+                        <source media="(max-width: 600px)" srcset="images/juegos/path-oferta-movil.webp"
+                            type="image/webp">
                         <source srcset="images/juegos/path-tarjeta.webp" type="image/webp">
-                        <img src="images/juegos/path.jpg" alt="Path of Exile 2">
+                        <img src="images/juegos/path.jpg" fetchpriority="high" alt="Path of Exile 2">
                     </picture>
                     <div class="tarjeta-juego__informacion">
                         <span class="tarjeta-juego__terror">TERROR</span>
@@ -138,8 +153,10 @@
                 </div>
                 <div class="tarjeta-juego">
                     <picture>
+                        <source media="(max-width: 600px)" srcset="images/juegos/truck-oferta-movil.webp"
+                            type="image/webp">
                         <source srcset="images/juegos/truck-tarjeta.webp" type="image/webp">
-                        <img src="images/juegos/truck.jpg" alt="Euro Truck Simulator 2">
+                        <img src="images/juegos/truck.jpg" loading="lazy" alt="Euro Truck Simulator 2">
                     </picture>
                     <div class="tarjeta-juego__informacion">
                         <span class="tarjeta-juego__simulacion">SIMULACIÓN</span>
@@ -166,8 +183,10 @@
 
                 <div class="tarjeta-juego">
                     <picture>
+                        <source media="(max-width: 600px)" srcset="images/juegos/wardogs-oferta-movil.webp"
+                            type="image/webp">
                         <source srcset="images/juegos/wardogs-tarjeta.webp" type="image/webp">
-                        <img src="images/juegos/wardogs.jfif" alt="WARDOGS">
+                        <img src="images/juegos/wardogs.jfif" loading="lazy" alt="WARDOGS">
                     </picture>
                     <div class="tarjeta-juego__informacion">
                         <span class="tarjeta-juego__accion">ACCIÓN</span>
@@ -210,6 +229,8 @@
                 <div class="oferta__lista activo">
                     <article class="oferta__juego">
                         <picture>
+                            <source media="(max-width: 600px)" srcset="images/juegos/gta6-tarjeta-movil.webp"
+                                type="image/webp">
                             <source srcset="images/juegos/gta6-tarjeta.webp" type="image/webp">
                             <img loading="lazy" class="oferta__imagen" src="images/juegos/gta6.png" alt="GTA6">
                         </picture>
@@ -241,6 +262,8 @@
                     </article>
                     <article class="oferta__juego">
                         <picture>
+                            <source media="(max-width: 600px)" srcset="images/juegos/repo-tarjeta-movil.webp"
+                                type="image/webp">
                             <source srcset="images/juegos/repo-tarjeta.webp" type="image/webp">
                             <img loading="lazy" class="oferta__imagen" src="images/juegos/repo.jpg" alt="R.E.P.O.">
                         </picture>
@@ -272,6 +295,8 @@
                     </article>
                     <article class="oferta__juego">
                         <picture>
+                            <source media="(max-width: 600px)" srcset="images/juegos/assa-tarjeta-movil.webp"
+                                type="image/webp">
                             <source srcset="images/juegos/assa-tarjeta.webp" type="image/webp">
                             <img loading="lazy" class="oferta__imagen" src="images/juegos/assa.jpg"
                                 alt="Assassin's Creed Valhalla">
@@ -304,6 +329,8 @@
                     </article>
                     <article class="oferta__juego">
                         <picture>
+                            <source media="(max-width: 600px)" srcset="images/juegos/tekken-tarjeta-movil.webp"
+                                type="image/webp">
                             <source srcset="images/juegos/tekken-tarjeta.webp" type="image/webp">
                             <img loading="lazy" class="oferta__imagen" src="images/juegos/tekken.jpg" alt="TEKKEN 8">
                         </picture>
@@ -335,6 +362,8 @@
                     </article>
                     <article class="oferta__juego">
                         <picture>
+                            <source media="(max-width: 600px)" srcset="images/juegos/carrots-tarjeta-movil.webp"
+                                type="image/webp">
                             <source srcset="images/juegos/carrots-tarjeta.webp" type="image/webp">
                             <img loading="lazy" class="oferta__imagen" src="images/juegos/carrots.jpg"
                                 alt="Quadrillion Carrots">
@@ -370,6 +399,8 @@
                 <div class="oferta__lista">
                     <article class="oferta__juego">
                         <picture>
+                            <source media="(max-width: 600px)" srcset="images/juegos/gta6-tarjeta-movil.webp"
+                                type="image/webp">
                             <source srcset="images/juegos/gta6-tarjeta.webp" type="image/webp">
                             <img loading="lazy" class="oferta__imagen" src="images/juegos/gta6.png" alt="GTA6">
                         </picture>
@@ -401,6 +432,8 @@
                     </article>
                     <article class="oferta__juego">
                         <picture>
+                            <source media="(max-width: 600px)" srcset="images/juegos/atta-tarjeta-movil.webp"
+                                type="image/webp">
                             <source srcset="images/juegos/atta-tarjeta.webp" type="image/webp">
                             <img loading="lazy" class="oferta__imagen" src="images/juegos/atta.jpg"
                                 alt="Attack on Titan 3 / A.O.T. 3">
@@ -433,6 +466,8 @@
                     </article>
                     <article class="oferta__juego">
                         <picture>
+                            <source media="(max-width: 600px)" srcset="images/juegos/stone-tarjeta-movil.webp"
+                                type="image/webp">
                             <source srcset="images/juegos/stone-tarjeta.webp" type="image/webp">
                             <img loading="lazy" class="oferta__imagen" src="images/juegos/stone.jpg"
                                 alt="The Stone of Madness">
@@ -466,6 +501,8 @@
                     </article>
                     <article class="oferta__juego">
                         <picture>
+                            <source media="(max-width: 600px)" srcset="images/juegos/silk-tarjeta-movil.webp"
+                                type="image/webp">
                             <source srcset="images/juegos/silk-tarjeta.webp" type="image/webp">
                             <img loading="lazy" class="oferta__imagen" src="images/juegos/silk.avif"
                                 alt="Hollow Knight: Silksong">
@@ -497,6 +534,8 @@
                     </article>
                     <article class="oferta__juego">
                         <picture>
+                            <source media="(max-width: 600px)" srcset="images/juegos/callto-tarjeta-movil.webp"
+                                type="image/webp">
                             <source srcset="images/juegos/callto-tarjeta.webp" type="image/webp">
                             <img loading="lazy" class="oferta__imagen" src="images/juegos/callto.jpg"
                                 alt="Call to Arms: Panzer Elite">
@@ -533,6 +572,8 @@
                 <div class="oferta__lista">
                     <article class="oferta__juego">
                         <picture>
+                            <source media="(max-width: 600px)" srcset="images/juegos/armored-tarjeta-movil.webp"
+                                type="image/webp">
                             <source srcset="images/juegos/armored-tarjeta.webp" type="image/webp">
                             <img loading="lazy" class="oferta__imagen" src="images/juegos/armored.jpg"
                                 alt="ARMORED CORE VI FIRES OF RUBICON">
@@ -565,6 +606,8 @@
                     </article>
                     <article class="oferta__juego">
                         <picture>
+                            <source media="(max-width: 600px)" srcset="images/juegos/astro-tarjeta-movil.webp"
+                                type="image/webp">
                             <source srcset="images/juegos/astro-tarjeta.webp" type="image/webp">
                             <img loading="lazy" class="oferta__imagen" src="images/juegos/astro.avif" alt="ASTRONEER">
                         </picture>
@@ -596,6 +639,8 @@
                     </article>
                     <article class="oferta__juego">
                         <picture>
+                            <source media="(max-width: 600px)" srcset="images/juegos/worms-tarjeta-movil.webp"
+                                type="image/webp">
                             <source srcset="images/juegos/worms-tarjeta.webp" type="image/webp">
                             <img loading="lazy" class="oferta__imagen" src="images/juegos/worms.jpg"
                                 alt="WORMS COLLECTION">
@@ -628,6 +673,8 @@
                     </article>
                     <article class="oferta__juego">
                         <picture>
+                            <source media="(max-width: 600px)" srcset="images/juegos/spyro-tarjeta-movil.webp"
+                                type="image/webp">
                             <source srcset="images/juegos/spyro-tarjeta.webp" type="image/webp">
                             <img loading="lazy" class="oferta__imagen" src="images/juegos/spyro.jpg"
                                 alt="Spyro Reignited Trilogy">
@@ -661,6 +708,8 @@
                     </article>
                     <article class="oferta__juego">
                         <picture>
+                            <source media="(max-width: 600px)" srcset="images/juegos/over-tarjeta-movil.webp"
+                                type="image/webp">
                             <source srcset="images/juegos/over-tarjeta.webp" type="image/webp">
                             <img loading="lazy" class="oferta__imagen" src="images/juegos/over.jpg" alt="Overcooked">
                         </picture>
@@ -702,6 +751,8 @@
                     <article class="oferta-gratis__tarjeta">
                         <h3 class="solo-lectores">Subnautica 2</h3>
                         <picture>
+                            <source media="(max-width: 600px)" srcset="images/juegos/sub-tarjeta-movil.webp"
+                                type="image/webp">
                             <source srcset="images/juegos/sub-tarjeta.webp" type="image/webp">
                             <img src="images/juegos/sub.jpg" loading="lazy" alt="Subnautica 2">
                         </picture>
@@ -714,6 +765,8 @@
                     <article class="oferta-gratis__tarjeta">
                         <h3 class="solo-lectores">Warrior Cats: Clans of the Forest</h3>
                         <picture>
+                            <source media="(max-width: 600px)" srcset="images/juegos/cats-tarjeta-movil.webp"
+                                type="image/webp">
                             <source srcset="images/juegos/cats-tarjeta.webp" type="image/webp">
                             <img src="images/juegos/cats.jpg" loading="lazy" alt="Warrior Cats: Clans of the Forest">
                         </picture>
@@ -726,6 +779,8 @@
                     <article class="oferta-gratis__tarjeta">
                         <h3 class="solo-lectores">Call of Duty: Modern Warfare III</h3>
                         <picture>
+                            <source media="(max-width: 600px)" srcset="images/juegos/callof-tarjeta-movil.webp"
+                                type="image/webp">
                             <source srcset="images/juegos/callof-tarjeta.webp" type="image/webp">
                             <img src="images/juegos/cats.jpg" loading="lazy"
                                 alt="Call of Duty®: Modern Warfare® III - Paquete Trazadoras del Paquete de Profesional - Subjefe">
@@ -746,8 +801,12 @@
             <!-- footer primera columna -->
             <div class="pie-pagina__superior">
                 <div class="pie-pagina__marca">
-                    <img src="images/logo-blanco-optimizado.webp" width="480" height="85" loading="lazy"
-                        alt="Logo de la página">
+                    <picture>
+                        <source media="(max-width: 600px)" srcset="images/logo-blanco-optimizado-movil.webp"
+                            type="image/webp">
+                        <img src="images/logo-blanco-optimizado.webp" width="480" height="85" loading="lazy"
+                            alt="Logo de la página">
+                    </picture>
                     <p class="pie-pagina__descripcion">
                         Tu plataforma de distribución digital de videojuegos de última generación, DLCs y
                         coleccionables.

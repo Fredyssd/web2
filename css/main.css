@@ -1560,7 +1560,7 @@ main {
 .registro__frente {
     position: absolute;
     width: 90%;
-    height: 90%;
+    height: auto;
     top: 7%;
     left: 0.5%;
     opacity: .10;

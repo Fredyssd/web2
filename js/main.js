@@ -300,7 +300,7 @@ if (lightbox) {
 
     const abrirLig = (indice) => {
         lightbox.classList.add('lightbox--activo');
-        imagenGrande.src = imagenLig[indice].currentSrc.replace("-tarjeta.webp", ".webp");
+        imagenGrande.src = imagenLig[indice].currentSrc.replace(/-tarjeta(-movil)?\.webp$/, ".webp");
         imagenGrande.alt = imagenLig[indice].alt;
     };
 

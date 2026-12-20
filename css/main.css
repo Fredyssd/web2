@@ -1,3 +1,11 @@
+@font-face {
+    font-family: "Inter";
+    src: url("../fonts/InterVariable.woff2") format("woff2");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
 :root {
     --color-body: #09132b;
     --color-superficie: #060a16;
@@ -32,7 +40,7 @@ html {
 
 body {
 
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-family: "Inter", Verdana, Geneva, Tahoma, sans-serif;
     background-color: var(--color-body);
     color: var(--color-texto);
     display: flex;
@@ -40,6 +48,13 @@ body {
     min-height: 100vh;
     width: 100%;
 
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
 }
 
 main {
@@ -835,7 +850,7 @@ main {
 }
 
 .lightbox .grande {
-    width: 85%;
+    width: 100%;
     max-height: 70vh;
     object-fit: contain;
     box-shadow: 0 0 3rem 0 var(--color-fondotexto);
@@ -1822,6 +1837,42 @@ main {
 
 }
 
+.usuario__boton:hover {
+    color: var(--color-verderesalto);
+}
+
+.exhibicion-juego__principal:hover,
+.lightbox__abrir:hover {
+    outline: .125rem solid var(--color-verderesalto);
+    outline-offset: -.125rem;
+}
+
+input:not(:disabled):hover,
+select:not(:disabled):hover {
+    border-color: var(--color-verderesalto);
+}
+
+button:not(:disabled):active {
+    transform: scale(.98);
+}
+
+a:active {
+    opacity: .8;
+}
+
+input:not(:disabled):active,
+select:not(:disabled):active {
+    border-color: var(--color-verderesalto);
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 2px solid var(--color-verderesalto);
+    outline-offset: 3px;
+}
+
 /* Tablets */
 @media screen and (max-width: 1024px) {
 
@@ -1890,21 +1941,6 @@ main {
         grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 
-    button:not(:disabled):active {
-        transform: scale(.98);
-    }
-
-    a:active {
-        opacity: .8;
-    }
-
-    button:focus-visible,
-    a:focus-visible,
-    input:focus-visible,
-    select:focus-visible {
-        outline: 2px solid var(--color-verderesalto);
-        outline-offset: 3px;
-    }
 }
 
 /* móvil */

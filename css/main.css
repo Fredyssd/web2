@@ -603,6 +603,12 @@ main {
     border-radius: .125rem;
 }
 
+.exhibicion-juego__precio-original[hidden],
+.exhibicion-juego__descuento[hidden] {
+    display: block;
+    visibility: hidden;
+}
+
 .exhibicion-juego__boton {
     grid-column: 1/-1;
 }

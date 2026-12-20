@@ -147,7 +147,14 @@ if (document.querySelector(".exhibicion-juego__principal")) {
 
             const rutaMiniatura = ruta.replace(".webp", "-mini.webp");
 
-            boton.innerHTML = `<img src="${rutaMiniatura}" alt="${juego.nombre} - Imagen ${indice + 1}">`;
+            boton.innerHTML = `
+    <picture>
+        <source media="(max-width: 600px)"
+            srcset="${rutaMiniatura.replace('.webp', '-movil.webp')}"
+            type="image/webp">
+        <img src="${rutaMiniatura}"
+            alt="${juego.nombre} - Imagen ${indice + 1}">
+    </picture>`;
 
             boton.addEventListener("click", () => {
                 indiceImagenInd = indice;
@@ -300,7 +307,11 @@ if (lightbox) {
 
     const abrirLig = (indice) => {
         lightbox.classList.add('lightbox--activo');
-        imagenGrande.src = imagenLig[indice].currentSrc.replace(/-tarjeta(-movil)?\.webp$/, ".webp");
+        const rutaOriginal = imagenLig[indice].currentSrc.replace(/-tarjeta(-movil)?\.webp$/, ".webp");
+
+        lightbox.querySelector('source').srcset = rutaOriginal.replace(".webp", "-lightbox-movil.webp");
+
+        imagenGrande.src = rutaOriginal;
         imagenGrande.alt = imagenLig[indice].alt;
     };
 
@@ -402,7 +413,7 @@ if (contenedorCarrito) {
         const imagen = tarjeta.querySelector('.juego-carrito__imagen');
         imagen.src = juego.imagenes[0];
         imagen.alt = juego.nombre;
-        tarjeta.querySelector('source').srcset = juego.imagenes[0];
+        tarjeta.querySelector('source').srcset = juego.imagenes[0].replace(".webp", "-movil.webp");
         tarjeta.querySelector('.juego-carrito__titulo').textContent = juego.nombre;
 
         //descuento

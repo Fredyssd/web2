@@ -337,7 +337,10 @@
             <button class="cerrar" title="Cerrar imagen" type="button" aria-label="Cerrar imagen">
                 X
             </button>
-            <img class="grande" src="images/juegos/jason.webp" alt="Efecto de imagen">
+            <picture>
+                <source media="(max-width: 600px)" srcset="images/juegos/jason-lightbox-movil.webp" type="image/webp">
+                <img class="grande" src="images/juegos/jason.webp" alt="Efecto de imagen" loading="lazy">
+            </picture>
         </div>
     </main>
     <footer class="pie-pagina">

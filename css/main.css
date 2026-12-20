@@ -141,7 +141,7 @@ main {
     color: var(--color-texto);
     text-decoration: none;
     display: block;
-    padding: .625rem .875rem;
+    padding: 1.75rem .875rem;
     border-radius: .125rem;
     transition: background-color 0.3s ease, color 0.3s ease;
 }
@@ -1959,6 +1959,14 @@ select:focus-visible {
     .header-inicio__logo img {
         width: 150px;
         margin: 0;
+    }
+
+    .header-inicio__logo {
+        transition: opacity .3s ease;
+    }
+
+    .header-inicio__logo:hover {
+        opacity: .8;
     }
 
     .usuario {

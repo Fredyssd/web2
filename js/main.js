@@ -91,6 +91,7 @@ if (document.querySelector(".exhibicion-juego__principal")) {
     const botonImagenInd = document.querySelector(".exhibicion-juego__principal");
     const tituloJuegoInd = document.querySelector(".exhibicion-juego__titulo");
     const miniaturasInd = document.querySelector(".exhibicion-juego__miniaturas");
+    const plantillaMiniatura = document.querySelector(".exhibicion-juego__plantilla");
     const precioOriginalInd = document.querySelector(".exhibicion-juego__precio-original");
     const precioFinalInd = document.querySelector(".exhibicion-juego__precio-final");
     const descuentoJuegoInd = document.querySelector(".exhibicion-juego__descuento");
@@ -147,7 +148,7 @@ if (document.querySelector(".exhibicion-juego__principal")) {
             if (indice === 0)
                 return;
 
-            const boton = document.createElement("button");
+            const boton = plantillaMiniatura.content.firstElementChild.cloneNode(true);
 
             boton.type = "button";
             boton.ariaLabel = `Ver imagen ${indice + 1}`;
@@ -155,14 +156,12 @@ if (document.querySelector(".exhibicion-juego__principal")) {
 
             const rutaMiniatura = ruta.replace(".webp", "-mini.webp");
 
-            boton.innerHTML = `
-    <picture>
-        <source media="(max-width: 600px)"
-            srcset="${rutaMiniatura.replace('.webp', '-movil.webp')}"
-            type="image/webp">
-        <img src="${rutaMiniatura}"
-            alt="${juego.nombre} - Imagen ${indice + 1}">
-    </picture>`;
+            const fuente = boton.querySelector("source");
+            const imagen = boton.querySelector("img");
+
+            fuente.srcset = rutaMiniatura.replace(".webp", "-movil.webp");
+            imagen.src = rutaMiniatura;
+            imagen.alt = `${juego.nombre} - Imagen ${indice + 1}`;
 
             boton.addEventListener("click", () => {
                 indiceImagenInd = indice;
@@ -496,9 +495,12 @@ botonesDetalles.forEach((boton) => {
         if (juegoAbierto && juegoAbierto !== juego) {
 
             juegoAbierto.classList.remove('activo');
+            juegoAbierto.querySelector('.oferta__boton-ficha')
+                .setAttribute('aria-expanded', 'false')
 
         }
-        juego.classList.toggle('activo');
+        const abierto = juego.classList.toggle('activo');
+        boton.setAttribute('aria-expanded', abierto)
     }
 
     boton.addEventListener('click', desplegarDetalles);

@@ -298,7 +298,7 @@ main {
     align-items: center;
     padding: .5625rem .9375rem;
     text-decoration: none;
-    border: .0063rem solid var(--color-boton);
+    border: .0625rem solid var(--color-boton);
     border-radius: .3125rem;
     color: var(--color-verderesalto);
     font-size: .9375rem;

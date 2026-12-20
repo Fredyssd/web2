@@ -102,7 +102,15 @@
                 <!-- imagen grande -->
                 <div class="exhibicion-juego__galeria">
                     <h2 class="exhibicion-juego__titulo">Fallout 76</h2>
-                    <div class="exhibicion-juego__miniaturas"></div>
+                    <template class="exhibicion-juego__plantilla">
+                        <button type="button" title="Ver imagen" aria-label="Ver imagen">
+                            <picture>
+                                <source media="(max-width: 600px)" srcset="images/juegos/fallout2-mini-movil.webp"
+                                    type="image/webp">
+                                <img src="images/juegos/fallout2-mini.webp" alt="">
+                            </picture>
+                        </button>
+                    </template>
                     <div class="exhibicion-juego__compra">
                         <div class="exhibicion-juego__descuento"></div>
                         <div class="exhibicion-juego__precio">
@@ -244,7 +252,7 @@
 
         <div class="oferta-categorias">
             <h2 class="oferta-categorias__titulo">CATEGORÍAS</h2>
-
+            <div class="exhibicion-juego__miniaturas"></div>
             <div class="oferta-categorias__lista">
 
                 <div class="oferta-categorias__tarjeta">

@@ -348,7 +348,7 @@ function guardarCarrito(carrito) {
 }
 
 function actualizarContador() {
-    const enlaceCarrito = document.querySelector('.carrito__boton');
+    const enlaceCarrito = document.querySelector('.carrito-pago__boton');
     const carrito = obtenerCarrito();
 
     if (enlaceCarrito) {

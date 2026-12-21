@@ -292,7 +292,7 @@ main {
 
 }
 
-.carrito__boton {
+.carrito-pago__boton {
 
     display: flex;
     align-items: center;
@@ -306,7 +306,7 @@ main {
 
 }
 
-.carrito__boton:hover {
+.carrito-pago__boton:hover {
     color: var(--color-fondotexto);
     background-color: var(--color-verderesalto);
     border: .0625rem solid var(--color-bordes);
@@ -434,7 +434,7 @@ main {
 /*index*/
 
 /*Contenido principal*/
-.contenedor__inicio {
+.exhibicion-juego {
     background-color: var(--color-superficie);
     border: .0625rem solid var(--color-bordes);
     padding: 1.25rem;
@@ -1937,7 +1937,7 @@ select:focus-visible {
 button,
 a,
 .navegacion__enlace,
-.carrito__boton,
+.carrito-pago__boton,
 .pie-pagina__enlace,
 .header-inicio__logo,
 .lightbox .lightbox__cerrar,
@@ -1964,7 +1964,7 @@ a,
         width: 100%;
     }
 
-    .carrito__boton {
+    .carrito-pago__boton {
         font-size: .6875rem;
         padding: .5rem;
         white-space: nowrap;

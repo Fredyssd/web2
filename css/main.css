@@ -1308,32 +1308,32 @@ main {
 
 
 
-.etiqueta-categoria etiqueta-categoria--accion {
+.etiqueta-categoria--accion {
 
     background-color: var(--color-accion);
 }
 
-.etiqueta-categoria etiqueta-categoria--aventura {
+.etiqueta-categoria--aventura {
 
     background-color: var(--color-aventura);
 }
 
-.etiqueta-categoria etiqueta-categoria--deportes {
+.etiqueta-categoria--deportes {
 
     background-color: var(--color-deportes);
 }
 
-.etiqueta-categoria etiqueta-categoria--estrategia {
+.etiqueta-categoria--estrategia {
 
     background-color: var(--color-estrategia);
 }
 
-.etiqueta-categoria etiqueta-categoria--simulacion {
+.etiqueta-categoria--simulacion {
 
     background-color: var(--color-simulacion);
 }
 
-.etiqueta-categoria etiqueta-categoria--terror {
+.etiqueta-categoria--terror {
 
     background-color: var(--color-terror);
 }

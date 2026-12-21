@@ -87,13 +87,12 @@
     </header>
 
     <!-- inicio main -->
-    <main>
-
+    <main class="detalle-juego">
         <div class="contenedor-detalle">
-            <div class="resena">
+            <div class="detalle-juego__multimedia">
                 <h1 class="titulo-inicio">Warhammer 40,000: Boltgun II</h1>
 
-                <div class="resena__video-principal">
+                <div class="detalle-juego__video-principal">
                     <video controls preload="none" poster="images/juegos/boltgun2-poster.webp">
                         <source src="images/video/botgun2.mp4" type="video/mp4">
                     </video>
@@ -101,23 +100,23 @@
                 </div>
 
                 <!-- videos mini -->
-                <div class="resena__videos-lista">
-                    <div class="resena__video-mini">
+                <div class="detalle-juego__videos-lista">
+                    <div class="detalle-juego__video-mini">
                         <video controls preload="none" poster="images/juegos/boltgun1-poster.webp">
                             <source src="images/video/botgun1.mp4" type="video/mp4">
                         </video>
 
                     </div>
-                    <div class="resena__video-mini">
+                    <div class="detalle-juego__video-mini">
                         <video controls preload="none" poster="images/juegos/boltgun3-poster.webp">
                             <source src="images/video/botgun3.mp4" type="video/mp4">
                         </video>
 
                     </div>
-                    <div class="resena__video-mini">
+                    <div class="detalle-juego__video-mini">
                         <iframe src="https://www.youtube-nocookie.com/embed/B3irEK1igZY"
                             title="Tráiler oficial de Warhammer 40,000 Boltgun 2" loading="lazy" allowfullscreen>
-                            <a class="resena__video-enlace" href="https://www.youtube.com/watch?v=B3irEK1igZY"
+                            <a class="detalle-juego__video-enlace" href="https://www.youtube.com/watch?v=B3irEK1igZY"
                                 target="_blank" rel="noopener noreferrer" title="Ver tráiler oficial en YouTube">
                                 Ver tráiler en YouTube
                             </a>
@@ -129,7 +128,7 @@
             </div>
 
             <!-- descripción -->
-            <div class="resena__descripcion">
+            <div class="detalle-juego__descripcion">
                 <div class="tarjeta-juego">
                     <picture>
                         <source media="(max-width: 600px)" srcset="images/juegos/bolt-movil.webp" type="image/webp">
@@ -137,11 +136,11 @@
                         <img src="images/juegos/bolt.jpg" fetchpriority="high" alt="Warhammer 40,000: Boltgun">
                     </picture>
                     <div class="tarjeta-juego__informacion">
-                        <span class="etiqueta-categoria--accion">ACCIÓN</span>
-                        <div class="resena__estrellas">
+                        <span class="etiqueta-categoria etiqueta-categoria etiqueta-categoria--accion">ACCIÓN</span>
+                        <div class="detalle-juego__estrellas">
                             ★★★★★
                         </div>
-                        <p class="resena__nota">
+                        <p class="detalle-juego__nota">
                             <strong>4,8 / 5</strong>
                         </p>
                         <div class="tarjeta-juego__precio">
@@ -155,23 +154,23 @@
 
                         <button class="tarjeta-juego__boton" title="Añadir al carrito">AÑADIR AL CARRITO</button>
                     </div>
-                    <div class="resena__ficha">
-                        <h2 class="juego__resena-titulo">FICHA TÉCNICA</h2>
-                        <div class="juego__resena-requisito">
-                            <span class="juego__resena-etiqueta">DESARROLLADOR</span>
-                            <span class="juego__resena-valor"> Auroch Digital</span>
+                    <div class="detalle-juego__ficha">
+                        <h2 class="detalle-juego__resena-titulo">FICHA TÉCNICA</h2>
+                        <div class="detalle-juego__resena-requisito">
+                            <span class="detalle-juego__resena-etiqueta">DESARROLLADOR</span>
+                            <span class="detalle-juego__resena-valor"> Auroch Digital</span>
                         </div>
-                        <div class="juego__resena-requisito">
-                            <span class="juego__resena-etiqueta">DISTRIBUIDOR</span>
-                            <span class="juego__resena-valor">Focus Entertainment</span>
+                        <div class="detalle-juego__resena-requisito">
+                            <span class="detalle-juego__resena-etiqueta">DISTRIBUIDOR</span>
+                            <span class="detalle-juego__resena-valor">Focus Entertainment</span>
                         </div>
-                        <div class="juego__resena-requisito">
-                            <span class="juego__resena-etiqueta">MOTOR GRÁFICO</span>
-                            <span class="juego__resena-valor"> Unreal Engine</span>
+                        <div class="detalle-juego__resena-requisito">
+                            <span class="detalle-juego__resena-etiqueta">MOTOR GRÁFICO</span>
+                            <span class="detalle-juego__resena-valor"> Unreal Engine</span>
                         </div>
-                        <div class="juego__resena-requisito">
-                            <span class="juego__resena-etiqueta">EXPANSIONES</span>
-                            <span class="juego__resena-valor">Forges of Corruption</span>
+                        <div class="detalle-juego__resena-requisito">
+                            <span class="detalle-juego__resena-etiqueta">EXPANSIONES</span>
+                            <span class="detalle-juego__resena-valor">Forges of Corruption</span>
                         </div>
                     </div>
                 </div>
@@ -183,11 +182,12 @@
         </div>
 
         <!-- reseña -->
-        <div class="juego__resena">
+        <div class="detalle-juego__resena">
 
-            <div class="juego__resena-descripcion">
-                <h2 class="juego__resena-titulo">ACERCA DEL JUEGO</h2>
-                <p class="juego__resena-texto">Si pensamos en juegos retro de disparos en primera persona (lo que hoy
+            <div class="detalle-juego__resena-descripcion">
+                <h2 class="detalle-juego__resena-titulo">ACERCA DEL JUEGO</h2>
+                <p class="detalle-juego__resena-texto">Si pensamos en juegos retro de disparos en primera persona (lo
+                    que hoy
                     llamamos, con guasa y felizmente, boomer shooters), vienen a la cabeza una serie de elementos en los
                     que resulta tentador pensar como definitorios: los enemigos planos, hechos con sprites que nos
                     persiguen con la mirada, como carteles de propaganda electoral, mientras los intentamos esquivar a
@@ -201,27 +201,28 @@
             </div>
 
             <!-- columna derecha -->
-            <div class="juego__resena-requisitos">
-                <h2 class="juego__resena-titulo">REQUISITOS MÍNIMOS</h2>
-                <div class="juego__resena-requisito">
-                    <span class="juego__resena-etiqueta"> SISTEMA OPERATIVO</span>
-                    <span class="juego__resena-valor">Windows 10 (64 bits)</span>
+            <div class="detalle-juego__resena-requisitos">
+                <h2 class="detalle-juego__resena-titulo">REQUISITOS MÍNIMOS</h2>
+                <div class="detalle-juego__resena-requisito">
+                    <span class="detalle-juego__resena-etiqueta"> SISTEMA OPERATIVO</span>
+                    <span class="detalle-juego__resena-valor">Windows 10 (64 bits)</span>
                 </div>
-                <div class="juego__resena-requisito">
-                    <span class="juego__resena-etiqueta">PROESADOR</span>
-                    <span class="juego__resena-valor"> AMD Phenom II X4 965 o Intel Core i3-2120</span>
+                <div class="detalle-juego__resena-requisito">
+                    <span class="detalle-juego__resena-etiqueta">PROESADOR</span>
+                    <span class="detalle-juego__resena-valor"> AMD Phenom II X4 965 o Intel Core i3-2120</span>
                 </div>
-                <div class="juego__resena-requisito">
-                    <span class="juego__resena-etiqueta"> MEMORIA</span>
-                    <span class="juego__resena-valor"> 8 GB de RAM</span>
+                <div class="detalle-juego__resena-requisito">
+                    <span class="detalle-juego__resena-etiqueta"> MEMORIA</span>
+                    <span class="detalle-juego__resena-valor"> 8 GB de RAM</span>
                 </div>
-                <div class="juego__resena-requisito">
-                    <span class="juego__resena-etiqueta">GRÁFICOS</span>
-                    <span class="juego__resena-valor">AMD Radeon HD 7770 o NVIDIA GeForce GTX 560 (1 GB de VRAM)</span>
+                <div class="detalle-juego__resena-requisito">
+                    <span class="detalle-juego__resena-etiqueta">GRÁFICOS</span>
+                    <span class="detalle-juego__resena-valor">AMD Radeon HD 7770 o NVIDIA GeForce GTX 560 (1 GB de
+                        VRAM)</span>
                 </div>
-                <div class="juego__resena-requisito">
-                    <span class="juego__resena-etiqueta">DIRECTX</span>
-                    <span class="juego__resena-valor"> Versión 11</span>
+                <div class="detalle-juego__resena-requisito">
+                    <span class="detalle-juego__resena-etiqueta">DIRECTX</span>
+                    <span class="detalle-juego__resena-valor"> Versión 11</span>
                 </div>
 
             </div>

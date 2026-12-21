@@ -610,7 +610,7 @@ if (categoriaJuegos) {
 
             const pasaCategoria = categoriasActivas.length === 0 ||
                 categoriasActivas.some(categoria =>
-                    tarjetaJuego.querySelector(`.tarjeta-juego__${categoria}`)
+                    tarjetaJuego.querySelector(`.etiqueta-categoria--${categoria}`)
                 );
 
             const pasaPrecio = rangosPrecioActivos.length === 0 ||

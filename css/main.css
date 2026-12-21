@@ -148,7 +148,7 @@ main {
 
 .indicador:hover,
 .indicador--activo,
-.navegacion__enlace.activo,
+.navegacion__enlace--activo,
 .navegacion__enlace:hover {
 
     color: var(--color-fondotexto);
@@ -218,7 +218,7 @@ main {
 
 }
 
-.usuario__menu.activo {
+.usuario__menu--activo {
     display: block;
 }
 
@@ -858,11 +858,11 @@ main {
 }
 
 
-.lightbox .cerrar:hover {
+.lightbox .lightbox__cerrar:hover {
     transform: scale(.95);
 }
 
-.lightbox .cerrar:active {
+.lightbox .lightbox__cerrar:active {
     transform: scale(1.1);
 }
 
@@ -873,14 +873,14 @@ main {
     justify-content: center;
 }
 
-.lightbox .grande {
+.lightbox .lightbox__imagen {
     width: 100%;
     max-height: 70vh;
     object-fit: contain;
     box-shadow: 0 0 3rem 0 var(--color-fondotexto);
 }
 
-.lightbox .cerrar {
+.lightbox .lightbox__cerrar {
 
     background: var(--color-transparente);
     border: none;
@@ -1032,38 +1032,38 @@ main {
 }
 
 /*filtro visualización*/
-.pagina-categoria .catalogo-juegos.vista-fila {
+.pagina-categoria .catalogo-juegos--vista-fila {
     grid-template-columns: 1fr;
     gap: .9375rem;
 }
 
-.vista-fila .tarjeta-juego {
+.catalogo-juegos--vista-fila .tarjeta-juego {
     flex-direction: row;
     align-items: center;
 }
 
-.vista-fila .tarjeta-juego picture {
+.catalogo-juegos--vista-fila .tarjeta-juego picture {
 
     width: 25%;
     flex-shrink: 0;
 }
 
-.vista-fila .tarjeta-juego__informacion {
+.catalogo-juegos--vista-fila .tarjeta-juego__informacion {
     flex: 1;
     min-width: 0;
 }
 
-.vista-fila .tarjeta-juego__precio {
+.catalogo-juegos--vista-fila .tarjeta-juego__precio {
     padding: .3125rem 0;
 }
 
-.vista-fila .tarjeta-juego__boton {
+.catalogo-juegos--vista-fila .tarjeta-juego__boton {
     width: auto;
     align-self: flex-start;
     padding: .75rem 1.25rem;
 }
 
-.catalogo-juegos .tarjeta-juego.oculto {
+.catalogo-juegos .tarjeta-juego--oculta {
     display: none;
 }
 
@@ -1150,6 +1150,24 @@ main {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: .625rem
+}
+
+.resena__video-mini iframe {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border: none;
+    border-radius: 2px;
+}
+
+.resena__video-enlace {
+    display: block;
+    text-align: center;
+    font-size: 75rem;
+    color: var(--color-verderesalto);
+    text-decoration: none;
+    padding: 5rem;
 }
 
 .resena__video-mini video {
@@ -1292,32 +1310,32 @@ main {
 
 
 
-.tarjeta-juego__accion {
+.etiqueta-categoria--accion {
 
     background-color: var(--color-accion);
 }
 
-.tarjeta-juego__aventura {
+.etiqueta-categoria--aventura {
 
     background-color: var(--color-aventura);
 }
 
-.tarjeta-juego__deportes {
+.etiqueta-categoria--deportes {
 
     background-color: var(--color-deportes);
 }
 
-.tarjeta-juego__estrategia {
+.etiqueta-categoria--estrategia {
 
     background-color: var(--color-estrategia);
 }
 
-.tarjeta-juego__simulacion {
+.etiqueta-categoria--simulacion {
 
     background-color: var(--color-simulacion);
 }
 
-.tarjeta-juego__terror {
+.etiqueta-categoria--terror {
 
     background-color: var(--color-terror);
 }
@@ -1345,7 +1363,7 @@ main {
 
 }
 
-.oferta__lista.activo {
+.oferta__lista--activa {
     display: flex;
 }
 
@@ -1466,7 +1484,7 @@ main {
     overflow: hidden;
 }
 
-.oferta__juego.activo .oferta__descripcion {
+.oferta__juego--activo .oferta__descripcion {
     grid-template-rows: 1fr 1fr;
     gap: .75rem;
     padding: 1.25rem;
@@ -1648,8 +1666,8 @@ main {
     text-decoration: none;
 }
 
-.oferta__juego.activo .oferta__boton-ficha,
-.oferta__pestana.activo,
+.oferta__juego--activo .oferta__boton-ficha,
+.oferta__pestana--activa,
 .oferta__pestana:hover,
 .registro__enlace a:hover {
     background-color: var(--color-verderesalto);
@@ -1924,7 +1942,7 @@ a,
 .carrito__boton,
 .pie-pagina__enlace,
 .header-inicio__logo,
-.lightbox .cerrar,
+.lightbox .lightbox__cerrar,
 .oferta-gratis__tarjeta .oferta-gratis__boton {
 
     transition: background-color .4s ease,

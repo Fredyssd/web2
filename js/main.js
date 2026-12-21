@@ -4,7 +4,7 @@ const menuUsuario = document.querySelector(".usuario__menu");
 
 function alternarMenuUsuario() {
 
-    const abierto = menuUsuario.classList.toggle("activo");
+    const abierto = menuUsuario.classList.toggle("usuario__menu--activo");
     botonUsuario.setAttribute("aria-expanded", abierto);
 }
 
@@ -12,7 +12,7 @@ botonUsuario.addEventListener("click", alternarMenuUsuario);
 
 document.addEventListener("click", function (eventoPerfil) {
     if (!eventoPerfil.target.closest(".usuario")) {
-        menuUsuario.classList.remove("activo");
+        menuUsuario.classList.remove("usuario__menu--activo");
         botonUsuario.setAttribute("aria-expanded", false);
 
     }
@@ -305,8 +305,8 @@ const imagenLig = document.querySelectorAll('.lightbox__abrir img');
 const lightbox = document.querySelector('.lightbox');
 
 if (lightbox) {
-    const imagenGrande = lightbox.querySelector('.grande');
-    const botonCerrarLig = lightbox.querySelector('.cerrar');
+    const imagenGrande = lightbox.querySelector('.lightbox__imagen');
+    const botonCerrarLig = lightbox.querySelector('.lightbox__cerrar');
 
 
 
@@ -473,12 +473,12 @@ const listaOferta = document.querySelectorAll('.oferta__lista');
 botonesOferta.forEach((botonOferta, indice) => {
 
     botonOferta.addEventListener('click', () => {
-        document.querySelector('.oferta__pestana.activo').classList.remove('activo');
-        document.querySelector('.oferta__lista.activo').classList.remove('activo');
+        document.querySelector('.oferta__pestana--activa').classList.remove('oferta__pestana--activa');
+        document.querySelector('.oferta__lista--activa').classList.remove('oferta__lista--activa');
 
 
-        botonOferta.classList.add('activo');
-        listaOferta[indice].classList.add('activo')
+        botonOferta.classList.add('oferta__pestana--activa');
+        listaOferta[indice].classList.add('oferta__lista--activa')
 
     });
 });
@@ -490,16 +490,16 @@ const botonesDetalles = document.querySelectorAll('.oferta__boton-ficha');
 botonesDetalles.forEach((boton) => {
     function desplegarDetalles() {
         const juego = boton.closest('.oferta__juego');
-        const juegoAbierto = document.querySelector('.oferta__juego.activo');
+        const juegoAbierto = document.querySelector('.oferta__juego--activo');
 
         if (juegoAbierto && juegoAbierto !== juego) {
 
-            juegoAbierto.classList.remove('activo');
+            juegoAbierto.classList.remove('oferta__juego--activo');
             juegoAbierto.querySelector('.oferta__boton-ficha')
                 .setAttribute('aria-expanded', 'false')
 
         }
-        const abierto = juego.classList.toggle('activo');
+        const abierto = juego.classList.toggle('oferta__juego--activo');
         boton.setAttribute('aria-expanded', abierto)
     }
 
@@ -547,7 +547,7 @@ if (categoriaJuegos) {
     const botonFila = document.querySelector('.visualizacion-tienda__fila');
 
     function cambiarVista(esVistaFila) {
-        categoriaJuegos.classList.toggle('vista-fila', esVistaFila);
+        categoriaJuegos.classList.toggle('catalogo-juegos--vista-fila', esVistaFila);
 
         botonFila.classList.toggle('visualizacion-tienda__boton--activo', esVistaFila);
         botonCuadricula.classList.toggle('visualizacion-tienda__boton--activo', !esVistaFila);
@@ -620,7 +620,7 @@ if (categoriaJuegos) {
                 tarjetaJuego.querySelector('.tarjeta-juego__descuento') !== null;
 
             const debeMostrarse = pasaCategoria && pasaPrecio && pasaOferta;
-            tarjetaJuego.classList.toggle('oculto', !debeMostrarse);
+            tarjetaJuego.classList.toggle('tarjeta-juego--oculta', !debeMostrarse);
         });
 
     }

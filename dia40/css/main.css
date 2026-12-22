@@ -49,11 +49,61 @@ nav a:hover {
 
 .pagina-dia40 {
     font-family: Arial, sans-serif;
-    line-height: 1.6;
+
+    line-hei .ubicacion__mapa {
+        width: 100%;
+        height: 450px;
+        border-radius: .75rem;
+    }
+
+    .ubicacion__informacion {
+        text-align: left;
+    }
+
+    .ubicacion__informacion h3 {
+        margin-top: 1rem;
+        margin-bottom: .25rem;
+    }
+
+    .ubicacion__informacion a {
+        color: #333;
+    }
+
+    .ubicacion__redes {
+        display: flex;
+        gap: 1rem;
+    }
+
+    t: 1.6;
     color: #222;
     display: flex;
     flex-direction: column;
-    min-height: 100vh;
+
+    min-hei .ubicacion__mapa {
+        width: 100%;
+        height: 450px;
+        border-radius: .75rem;
+    }
+
+    .ubicacion__informacion {
+        text-align: left;
+    }
+
+    .ubicacion__informacion h3 {
+        margin-top: 1rem;
+        margin-bottom: .25rem;
+    }
+
+    .ubicacion__informacion a {
+        color: #333;
+    }
+
+    .ubicacion__redes {
+        display: flex;
+        gap: 1rem;
+    }
+
+    t: 100vh;
 }
 
 
@@ -84,7 +134,32 @@ footer {
 
 .logo__imagen {
     width: 70px;
-    height: auto;
+
+    hei .ubicacion__mapa {
+        width: 100%;
+        height: 450px;
+        border-radius: .75rem;
+    }
+
+    .ubicacion__informacion {
+        text-align: left;
+    }
+
+    .ubicacion__informacion h3 {
+        margin-top: 1rem;
+        margin-bottom: .25rem;
+    }
+
+    .ubicacion__informacion a {
+        color: #333;
+    }
+
+    .ubicacion__redes {
+        display: flex;
+        gap: 1rem;
+    }
+
+    t: auto;
 }
 
 .logo .titulo {
@@ -105,7 +180,32 @@ footer {
 .baner__imagen img {
     display: block;
     width: 100%;
-    height: auto;
+
+    hei .ubicacion__mapa {
+        width: 100%;
+        height: 450px;
+        border-radius: .75rem;
+    }
+
+    .ubicacion__informacion {
+        text-align: left;
+    }
+
+    .ubicacion__informacion h3 {
+        margin-top: 1rem;
+        margin-bottom: .25rem;
+    }
+
+    .ubicacion__informacion a {
+        color: #333;
+    }
+
+    .ubicacion__redes {
+        display: flex;
+        gap: 1rem;
+    }
+
+    t: auto;
 }
 
 .boton__inicio {
@@ -135,13 +235,63 @@ footer {
 
 .bienvenida__contenido img {
     width: 35%;
-    height: auto;
+
+    hei .ubicacion__mapa {
+        width: 100%;
+        height: 450px;
+        border-radius: .75rem;
+    }
+
+    .ubicacion__informacion {
+        text-align: left;
+    }
+
+    .ubicacion__informacion h3 {
+        margin-top: 1rem;
+        margin-bottom: .25rem;
+    }
+
+    .ubicacion__informacion a {
+        color: #333;
+    }
+
+    .ubicacion__redes {
+        display: flex;
+        gap: 1rem;
+    }
+
+    t: auto;
 }
 
 .descripcion__inicio {
     flex: 1;
     text-align: left;
-    line-height: 1.8;
+
+    line-hei .ubicacion__mapa {
+        width: 100%;
+        height: 450px;
+        border-radius: .75rem;
+    }
+
+    .ubicacion__informacion {
+        text-align: left;
+    }
+
+    .ubicacion__informacion h3 {
+        margin-top: 1rem;
+        margin-bottom: .25rem;
+    }
+
+    .ubicacion__informacion a {
+        color: #333;
+    }
+
+    .ubicacion__redes {
+        display: flex;
+        gap: 1rem;
+    }
+
+    t: 1.8;
 }
 
 .subtitulo__inicio {
@@ -182,7 +332,32 @@ footer {
     display: block;
     margin-bottom: .5rem;
     color: black;
-    font-weight: bold;
+
+    font-wei .ubicacion__mapa {
+        width: 100%;
+        height: 450px;
+        border-radius: .75rem;
+    }
+
+    .ubicacion__informacion {
+        text-align: left;
+    }
+
+    .ubicacion__informacion h3 {
+        margin-top: 1rem;
+        margin-bottom: .25rem;
+    }
+
+    .ubicacion__informacion a {
+        color: #333;
+    }
+
+    .ubicacion__redes {
+        display: flex;
+        gap: 1rem;
+    }
+
+    t: bold;
     font-size: .875rem;
 }
 
@@ -202,7 +377,32 @@ footer {
     border: none;
     border-radius: .5rem;
     font-size: 1rem;
-    font-weight: bold;
+
+    font-wei .ubicacion__mapa {
+        width: 100%;
+        height: 450px;
+        border-radius: .75rem;
+    }
+
+    .ubicacion__informacion {
+        text-align: left;
+    }
+
+    .ubicacion__informacion h3 {
+        margin-top: 1rem;
+        margin-bottom: .25rem;
+    }
+
+    .ubicacion__informacion a {
+        color: #333;
+    }
+
+    .ubicacion__redes {
+        display: flex;
+        gap: 1rem;
+    }
+
+    t: bold;
     cursor: pointer;
 
 }
@@ -218,20 +418,45 @@ footer {
 /*Contacto*/
 
 .ubicacion {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-
+    width: 90%;
 }
 
 .ubicación__contenedor {
 
     display: grid;
-    grid-template-columns: 1fr;
+    grid-template-columns: 3fr 2fr;
     width: 100%;
     justify-items: center;
     gap: 2rem;
+    width: 100%;
+}
+
+.ubicacion__titulo {
+    grid-column: 1 / -1;
+}
+
+.ubicacion__mapa {
+    width: 100%;
+    height: 450px;
+    border-radius: .75rem;
+}
+
+.ubicacion__informacion {
+    text-align: left;
+}
+
+.ubicacion__informacion h3 {
+    margin-top: 1rem;
+    margin-bottom: .25rem;
+}
+
+.ubicacion__informacion a {
+    color: #333;
+}
+
+.ubicacion__redes {
+    display: flex;
+    gap: 1rem;
 }
 
 /*about*/
@@ -253,7 +478,32 @@ footer {
 .presentacion__logo {
     width: 100%;
     max-width: 800px;
-    height: auto;
+
+    hei .ubicacion__mapa {
+        width: 100%;
+        height: 450px;
+        border-radius: .75rem;
+    }
+
+    .ubicacion__informacion {
+        text-align: left;
+    }
+
+    .ubicacion__informacion h3 {
+        margin-top: 1rem;
+        margin-bottom: .25rem;
+    }
+
+    .ubicacion__informacion a {
+        color: #333;
+    }
+
+    .ubicacion__redes {
+        display: flex;
+        gap: 1rem;
+    }
+
+    t: auto;
     border-radius: 12px;
 }
 
@@ -261,13 +511,63 @@ footer {
     width: 100%;
     max-width: 800px;
     text-align: justify;
-    line-height: 1.8;
+
+    line-hei .ubicacion__mapa {
+        width: 100%;
+        height: 450px;
+        border-radius: .75rem;
+    }
+
+    .ubicacion__informacion {
+        text-align: left;
+    }
+
+    .ubicacion__informacion h3 {
+        margin-top: 1rem;
+        margin-bottom: .25rem;
+    }
+
+    .ubicacion__informacion a {
+        color: #333;
+    }
+
+    .ubicacion__redes {
+        display: flex;
+        gap: 1rem;
+    }
+
+    t: 1.8;
 }
 
 .presentacion__tienda {
     width: 100%;
     max-width: 800px;
-    height: auto;
+
+    hei .ubicacion__mapa {
+        width: 100%;
+        height: 450px;
+        border-radius: .75rem;
+    }
+
+    .ubicacion__informacion {
+        text-align: left;
+    }
+
+    .ubicacion__informacion h3 {
+        margin-top: 1rem;
+        margin-bottom: .25rem;
+    }
+
+    .ubicacion__informacion a {
+        color: #333;
+    }
+
+    .ubicacion__redes {
+        display: flex;
+        gap: 1rem;
+    }
+
+    t: auto;
     border-radius: 12px;
 }
 
@@ -284,7 +584,7 @@ footer {
 
 }
 
-.categorias-noticia {
+.poster {
     overflow: hidden;
     padding: .75rem;
     background-color: rgb(194, 189, 189);
@@ -299,13 +599,129 @@ footer {
 .imagen__poster {
     display: block;
     width: 100%;
-    height: 200px;
+
+    hei .ubicacion__mapa {
+        width: 100%;
+        height: 450px;
+        border-radius: .75rem;
+    }
+
+    .ubicacion__informacion {
+        text-align: left;
+    }
+
+    .ubicacion__informacion h3 {
+        margin-top: 1rem;
+        margin-bottom: .25rem;
+    }
+
+    .ubicacion__informacion a {
+        color: #333;
+    }
+
+    .ubicacion__redes {
+        display: flex;
+        gap: 1rem;
+    }
+
+    t: 200px;
     object-fit: cover;
     border-radius: .625rem;
 
 }
 
-.imagen-categoria:hover {
+.poster__nombre {
+    font-size: 20px;
+
+    font-wei .ubicacion__mapa {
+        width: 100%;
+        height: 450px;
+        border-radius: .75rem;
+    }
+
+    .ubicacion__informacion {
+        text-align: left;
+    }
+
+    .ubicacion__informacion h3 {
+        margin-top: 1rem;
+        margin-bottom: .25rem;
+    }
+
+    .ubicacion__informacion a {
+        color: #333;
+    }
+
+    .ubicacion__redes {
+        display: flex;
+        gap: 1rem;
+    }
+
+    t: bold;
+}
+
+.poster__descripcion {
+    font-size: 14px;
+
+    line-hei .ubicacion__mapa {
+        width: 100%;
+        height: 450px;
+        border-radius: .75rem;
+    }
+
+    .ubicacion__informacion {
+        text-align: left;
+    }
+
+    .ubicacion__informacion h3 {
+        margin-top: 1rem;
+        margin-bottom: .25rem;
+    }
+
+    .ubicacion__informacion a {
+        color: #333;
+    }
+
+    .ubicacion__redes {
+        display: flex;
+        gap: 1rem;
+    }
+
+    t: 1.6;
+}
+
+.poster__precio {
+    font-size: 20px;
+
+    font-wei .ubicacion__mapa {
+        width: 100%;
+        height: 450px;
+        border-radius: .75rem;
+    }
+
+    .ubicacion__informacion {
+        text-align: left;
+    }
+
+    .ubicacion__informacion h3 {
+        margin-top: 1rem;
+        margin-bottom: .25rem;
+    }
+
+    .ubicacion__informacion a {
+        color: #333;
+    }
+
+    .ubicacion__redes {
+        display: flex;
+        gap: 1rem;
+    }
+
+    t: bold;
+    margin-top: auto;
+}
+
+.imagen__poster:hover {
     transform: translateY(-.3125rem);
     box-shadow: 0 .625rem 25px black;
 }
@@ -320,5 +736,13 @@ footer {
 
     .bienvenida__contenido img {
         width: 60%;
+    }
+
+    .ubicacion__contenedor {
+        grid-template-columns: 1fr;
+    }
+
+    .ubicacion__mapa {
+        height: 300px;
     }
 }

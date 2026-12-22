@@ -121,6 +121,33 @@ footer {
     cursor: pointer;
 }
 
+.bienvenida {
+    width: 90%;
+    max-width: 1000px;
+    margin: 32px auto;
+}
+
+.bienvenida__contenido {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.bienvenida__contenido img {
+    width: 35%;
+    height: auto;
+}
+
+.descripcion__inicio {
+    flex: 1;
+    text-align: left;
+    line-height: 1.8;
+}
+
+.subtitulo__inicio {
+    margin-bottom: 24px;
+}
+
 /*Formulario*/
 
 .contenedorFormulario {
@@ -208,6 +235,42 @@ footer {
 }
 
 /*about*/
+.presentacion {
+    width: 90%;
+    display: flex;
+    max-width: 800px;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.fila__presentacion {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+
+.presentacion__logo {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    border-radius: 12px;
+}
+
+.fila__presentacion p {
+    width: 100%;
+    max-width: 800px;
+    text-align: justify;
+    line-height: 1.8;
+}
+
+.presentacion__tienda {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    border-radius: 12px;
+}
+
 
 
 /*posters*/
@@ -233,7 +296,7 @@ footer {
     transition: transform 0.3 ease, box-shadow 0.3 ease;
 }
 
-.imagen-categoria {
+.imagen__poster {
     display: block;
     width: 100%;
     height: 200px;
@@ -245,4 +308,17 @@ footer {
 .imagen-categoria:hover {
     transform: translateY(-.3125rem);
     box-shadow: 0 .625rem 25px black;
+}
+
+
+/*movil*/
+@media(max-width: 600px) {
+
+    .bienvenida__contenido {
+        flex-direction: column;
+    }
+
+    .bienvenida__contenido img {
+        width: 60%;
+    }
 }

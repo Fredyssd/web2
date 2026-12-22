@@ -1946,7 +1946,7 @@ a,
         transform .25s ease;
 }
 
-/* Tablets */
+/* Pantalla grande */
 @media screen and (max-width: 1024px) {
 
     .header-inicio__superior,
@@ -2014,6 +2014,22 @@ a,
         grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 
+}
+
+/*tablets*/
+/* Responsive menú hamburguesa */
+@media (max-width: 920px) {
+    .header-inicio__superior {
+        position: relative;
+        flex-direction: column;
+        gap: .625rem;
+    }
+
+    .usuario {
+        position: absolute;
+        top: 0;
+        right: 0;
+    }
 }
 
 /* móvil */
@@ -2177,7 +2193,7 @@ a,
 }
 
 /* Base styles */
-.menu-btn {
+.header-inicio__menu-boton {
     display: none;
     flex-direction: column;
     cursor: pointer;
@@ -2187,9 +2203,9 @@ a,
     align-items: center;
 }
 
-.menu-btn span,
-.menu-btn span::before,
-.menu-btn span::after {
+.header-inicio__menu-boton span,
+.header-inicio__menu-boton span::before,
+.header-inicio__menu-boton span::after {
     display: block;
     width: 1.5625rem;
     height: .1875rem;
@@ -2197,21 +2213,21 @@ a,
     position: relative;
 }
 
-.menu-btn span::before,
-.menu-btn span::after {
+.header-inicio__menu-boton span::before,
+.header-inicio__menu-boton span::after {
     content: "";
     position: absolute;
 }
 
-.menu-btn span::before {
+.header-inicio__menu-boton span::before {
     top: -0.5rem;
 }
 
-.menu-btn span::after {
+.header-inicio__menu-boton span::after {
     top: .5rem;
 }
 
-.menu-box {
+.navegacion--desplegable {
     display: flex;
     gap: .9375rem;
 }
@@ -2223,19 +2239,13 @@ a,
 
 /* Responsive rules */
 @media (max-width: 600px) {
-    .menu-btn {
+    .header-inicio__menu-boton {
 
         display: flex;
-        width: 2.75rem;
-        height: 2.75rem;
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
-        cursor: pointer;
 
     }
 
-    .menu-box {
+    .navegacion--desplegable {
         display: none;
         width: 100%;
         flex-basis: 100%;
@@ -2244,7 +2254,7 @@ a,
         padding: .625rem;
     }
 
-    #menu-toggle:checked~.menu-box {
+    #menu-toggle:checked~.navegacion--desplegable {
         display: flex;
     }
 
@@ -2255,14 +2265,14 @@ a,
         gap: .75rem;
     }
 
-    .menu-box .navegacion__lista {
+    .navegacion--desplegable .navegacion__lista {
         flex-direction: column;
         align-items: stretch;
         width: 100%;
         gap: .5rem;
     }
 
-    .menu-box .navegacion__enlace {
+    .navegacion--desplegable .navegacion__enlace {
         width: 100%;
         text-align: center;
         font-size: .875rem;

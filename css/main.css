@@ -2207,7 +2207,6 @@ a,
     justify-content: center;
     align-items: center;
     border-radius: .25rem;
-    border-radius: .25rem;
     transition: background-color .3s ease, transform .2s ease;
 }
 

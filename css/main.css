@@ -2221,15 +2221,11 @@ a,
     display: none;
 }
 
-#menu-toggle:checked~.menu-box {
-    display: flex;
-}
-
 /* Responsive rules */
 @media (max-width: 600px) {
     .menu-btn {
 
-        display: none;
+        display: flex;
         width: 2.75rem;
         height: 2.75rem;
         flex-direction: column;
@@ -2273,7 +2269,4 @@ a,
         padding: .75rem;
     }
 
-    .menu-box {
-        flex-basis: 100%;
-    }
 }

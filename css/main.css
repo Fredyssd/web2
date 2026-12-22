@@ -2238,7 +2238,7 @@ a,
 }
 
 /* Responsive rules */
-@media (max-width: 600px) {
+@media (max-width: 920px) {
     .header-inicio__menu-boton {
 
         display: flex;

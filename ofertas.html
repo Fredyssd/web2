@@ -25,6 +25,10 @@
             <!-- menú superior izquierda -->
             <div class="header-inicio__superior">
                 <div class="header-inicio__izquierda">
+                    <input id="menu-toggle" type="checkbox" />
+                    <label class="header-inicio__menu-boton" for="menu-toggle">
+                        <span></span>
+                    </label>
                     <a href="index.html" class="header-inicio__logo" title="Ir al inicio">
                         <picture>
                             <source media="(max-width: 600px)" srcset="images/logo-optimizado-movil.webp"
@@ -33,7 +37,7 @@
                         </picture>
                     </a>
 
-                    <nav class="navegacion">
+                    <nav class="navegacion navegacion--desplegable">
                         <ul class="navegacion__lista">
                             <li><a href="index.html" class="navegacion__enlace" title="Página inicio">TIENDA</a></li>
                             <li><a href="categorias.html" class="navegacion__enlace"

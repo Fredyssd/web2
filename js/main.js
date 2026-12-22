@@ -132,184 +132,184 @@ if (document.querySelector(".exhibicion-juego__principal")) {
             fuenteMovil.srcset = rutaMovil;
             imagenPrincipalInd.src = rutaImagen;
         }
-    }
-    imagenPrincipalInd.alt = `${juego.nombre} - Imagen ${indiceImagenInd + 1}`;
-}
 
-function mostrarJuegoInd() {
-
-    const juego = juegosIndex[indiceJuegoInd];
-    const precioFinal = juego.precio * (1 - juego.descuento / 100);
-    indiceImagenInd = 0;
-
-    mostrarImagen();
-
-    tituloJuegoInd.textContent = juego.nombre;
-    precioOriginalInd.textContent = `${juego.precio.toFixed(2).replace(".", ",")} €`;
-    precioFinalInd.textContent = `${precioFinal.toFixed(2).replace(".", ",")} €`;
-
-    //visualización de precio 
-    precioOriginalInd.hidden = juego.descuento <= 0;
-    descuentoJuegoInd.hidden = juego.descuento <= 0;
-
-    descuentoJuegoInd.textContent = `-${juego.descuento}%`;
-
-    miniaturasInd.innerHTML = "";
-
-    juego.imagenes.forEach((ruta, indice) => {
-
-        if (indice === 0)
-            return;
-
-        const boton = plantillaMiniatura.content.firstElementChild.cloneNode(true);
-
-        boton.type = "button";
-        boton.ariaLabel = `Ver imagen ${indice + 1}`;
-        boton.title = `Ver imagen ${indice + 1}`;
-
-        const rutaMiniatura = ruta.replace(".webp", "-mini.webp");
-
-        const fuente = boton.querySelector("source");
-        const imagen = boton.querySelector("img");
-
-        fuente.srcset = rutaMiniatura.replace(".webp", "-movil.webp");
-        imagen.src = rutaMiniatura;
-        imagen.alt = `${juego.nombre} - Imagen ${indice + 1}`;
-
-        boton.addEventListener("click", () => {
-            indiceImagenInd = indice;
-            mostrarImagen();
-        });
-        miniaturasInd.appendChild(boton);
-    });
-
-    const puntos = indicadoresInd.querySelectorAll(".indicador");
-
-    puntos.forEach((punto, indice) => {
-
-        const actual = indice === indiceJuegoInd;
-
-        punto.classList.toggle("indicador--activo", actual);
-        punto.setAttribute("aria-pressed", actual);
-
-    });
-
-}
-
-function siguienteJuegoInd() {
-
-    indiceJuegoInd++;
-
-    if (indiceJuegoInd >= juegosIndex.length) {
-        indiceJuegoInd = 0;
+        imagenPrincipalInd.alt = `${juego.nombre} - Imagen ${indiceImagenInd + 1}`;
     }
 
-    mostrarJuegoInd();
+    function mostrarJuegoInd() {
 
-}
-
-function anteriorJuegoInd() {
-
-    indiceJuegoInd--;
-
-    if (indiceJuegoInd < 0) {
-
-        indiceJuegoInd = juegosIndex.length - 1;
-
-    }
-
-    mostrarJuegoInd();
-
-}
-
-function iniciarCarrusel() {
-    clearInterval(temporizadorInd);
-    temporizadorInd = setInterval(siguienteJuegoInd, 6000);
-
-}
-
-function pausarCarrusel() {
-
-    clearInterval(temporizadorInd);
-}
-
-indicadoresInd.innerHTML = "";
-
-juegosIndex.forEach((juego, indice) => {
-
-    const punto = document.createElement("button");
-
-    punto.type = "button";
-    punto.className = "indicador";
-    punto.ariaLabel = `Ver ${juego.nombre}`;
-    punto.title = `Ver ${juego.nombre}`;
-
-    punto.addEventListener("click", () => {
-
-        indiceJuegoInd = indice;
-        mostrarJuegoInd();
-
-    });
-
-    indicadoresInd.appendChild(punto);
-
-});
-
-function avanzarImagen() {
-
-    const totalImagenes = juegosIndex[indiceJuegoInd].imagenes.length;
-
-
-    indiceImagenInd++;
-
-    if (indiceImagenInd >= totalImagenes) {
-
+        const juego = juegosIndex[indiceJuegoInd];
+        const precioFinal = juego.precio * (1 - juego.descuento / 100);
         indiceImagenInd = 0;
 
+        mostrarImagen();
+
+        tituloJuegoInd.textContent = juego.nombre;
+        precioOriginalInd.textContent = `${juego.precio.toFixed(2).replace(".", ",")} €`;
+        precioFinalInd.textContent = `${precioFinal.toFixed(2).replace(".", ",")} €`;
+
+        //visualización de precio 
+        precioOriginalInd.hidden = juego.descuento <= 0;
+        descuentoJuegoInd.hidden = juego.descuento <= 0;
+
+        descuentoJuegoInd.textContent = `-${juego.descuento}%`;
+
+        miniaturasInd.innerHTML = "";
+
+        juego.imagenes.forEach((ruta, indice) => {
+
+            if (indice === 0)
+                return;
+
+            const boton = plantillaMiniatura.content.firstElementChild.cloneNode(true);
+
+            boton.type = "button";
+            boton.ariaLabel = `Ver imagen ${indice + 1}`;
+            boton.title = `Ver imagen ${indice + 1}`;
+
+            const rutaMiniatura = ruta.replace(".webp", "-mini.webp");
+
+            const fuente = boton.querySelector("source");
+            const imagen = boton.querySelector("img");
+
+            fuente.srcset = rutaMiniatura.replace(".webp", "-movil.webp");
+            imagen.src = rutaMiniatura;
+            imagen.alt = `${juego.nombre} - Imagen ${indice + 1}`;
+
+            boton.addEventListener("click", () => {
+                indiceImagenInd = indice;
+                mostrarImagen();
+            });
+            miniaturasInd.appendChild(boton);
+        });
+
+        const puntos = indicadoresInd.querySelectorAll(".indicador");
+
+        puntos.forEach((punto, indice) => {
+
+            const actual = indice === indiceJuegoInd;
+
+            punto.classList.toggle("indicador--activo", actual);
+            punto.setAttribute("aria-pressed", actual);
+
+        });
+
     }
 
-    mostrarImagen();
+    function siguienteJuegoInd() {
 
-}
+        indiceJuegoInd++;
 
-botonImagenInd.addEventListener("click", avanzarImagen);
-
-imagenPrincipalInd.addEventListener("load", animarCarrusel)
-
-botonSiguienteInd.addEventListener("click", siguienteJuegoInd);
-botonAnteriorInd.addEventListener("click", anteriorJuegoInd);
-
-
-contenedorCarruselInd.addEventListener("mouseenter", pausarCarrusel);
-contenedorCarruselInd.addEventListener("mouseleave", iniciarCarrusel);
-
-//añadir al carrito
-
-const botonAgregarCarrito = document.querySelector('.exhibicion-juego__boton');
-
-if (botonAgregarCarrito) {
-    function agregarJuegoCarrito() {
-
-        const juegoActual = juegosIndex[indiceJuegoInd];
-        const carritoActual = obtenerCarrito();
-
-        const juegoExistente = carritoActual.some(juego =>
-            juego.nombre === juegoActual.nombre);
-
-        if (!juegoExistente) {
-
-            carritoActual.push(juegoActual);
-            guardarCarrito(carritoActual);
-            actualizarContador();
+        if (indiceJuegoInd >= juegosIndex.length) {
+            indiceJuegoInd = 0;
         }
+
+        mostrarJuegoInd();
+
     }
 
-    botonAgregarCarrito.addEventListener('click', agregarJuegoCarrito);
-}
+    function anteriorJuegoInd() {
+
+        indiceJuegoInd--;
+
+        if (indiceJuegoInd < 0) {
+
+            indiceJuegoInd = juegosIndex.length - 1;
+
+        }
+
+        mostrarJuegoInd();
+
+    }
+
+    function iniciarCarrusel() {
+        clearInterval(temporizadorInd);
+        temporizadorInd = setInterval(siguienteJuegoInd, 6000);
+
+    }
+
+    function pausarCarrusel() {
+
+        clearInterval(temporizadorInd);
+    }
+
+    indicadoresInd.innerHTML = "";
+
+    juegosIndex.forEach((juego, indice) => {
+
+        const punto = document.createElement("button");
+
+        punto.type = "button";
+        punto.className = "indicador";
+        punto.ariaLabel = `Ver ${juego.nombre}`;
+        punto.title = `Ver ${juego.nombre}`;
+
+        punto.addEventListener("click", () => {
+
+            indiceJuegoInd = indice;
+            mostrarJuegoInd();
+
+        });
+
+        indicadoresInd.appendChild(punto);
+
+    });
+
+    function avanzarImagen() {
+
+        const totalImagenes = juegosIndex[indiceJuegoInd].imagenes.length;
 
 
-mostrarJuegoInd();
-iniciarCarrusel();
+        indiceImagenInd++;
+
+        if (indiceImagenInd >= totalImagenes) {
+
+            indiceImagenInd = 0;
+
+        }
+
+        mostrarImagen();
+
+    }
+
+    botonImagenInd.addEventListener("click", avanzarImagen);
+
+    imagenPrincipalInd.addEventListener("load", animarCarrusel)
+
+    botonSiguienteInd.addEventListener("click", siguienteJuegoInd);
+    botonAnteriorInd.addEventListener("click", anteriorJuegoInd);
+
+
+    contenedorCarruselInd.addEventListener("mouseenter", pausarCarrusel);
+    contenedorCarruselInd.addEventListener("mouseleave", iniciarCarrusel);
+
+    //añadir al carrito
+
+    const botonAgregarCarrito = document.querySelector('.exhibicion-juego__boton');
+
+    if (botonAgregarCarrito) {
+        function agregarJuegoCarrito() {
+
+            const juegoActual = juegosIndex[indiceJuegoInd];
+            const carritoActual = obtenerCarrito();
+
+            const juegoExistente = carritoActual.some(juego =>
+                juego.nombre === juegoActual.nombre);
+
+            if (!juegoExistente) {
+
+                carritoActual.push(juegoActual);
+                guardarCarrito(carritoActual);
+                actualizarContador();
+            }
+        }
+
+        botonAgregarCarrito.addEventListener('click', agregarJuegoCarrito);
+    }
+
+
+    mostrarJuegoInd();
+    iniciarCarrusel();
 }
 
 //Lightbox

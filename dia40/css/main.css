@@ -75,6 +75,52 @@ footer {
     padding: .9375rem;
 }
 
+/*inicio*/
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.logo__imagen {
+    width: 70px;
+    height: auto;
+}
+
+.logo .titulo {
+    color: white;
+}
+
+.pagina-inicio main {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+}
+
+.baner__imagen {
+    position: relative;
+    width: 100%;
+}
+
+.baner__imagen img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.boton__inicio {
+    position: absolute;
+    top: 50%;
+    left: 5%;
+    transform: translateY(-50%);
+    background-color: black;
+    color: white;
+    padding: 14px 32px;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
 /*Formulario*/
 
 .contenedorFormulario {

@@ -199,6 +199,12 @@ main {
 
 }
 
+.usuario__nombre {
+    padding: .75rem .9375rem;
+    color: var(--color-verderesalto);
+    font-weight: bold;
+}
+
 .usuario__menu a {
 
     display: block;

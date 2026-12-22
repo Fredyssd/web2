@@ -100,7 +100,6 @@ main {
     display: flex;
     align-items: flex-start;
 
-
 }
 
 .header-inicio__logo {
@@ -184,9 +183,6 @@ main {
 
 
 /*menú desplegable*/
-.usuario__opcion {
-    font-size: 1.5rem;
-}
 
 .usuario__menu {
 
@@ -2232,14 +2228,28 @@ a,
 /* Responsive rules */
 @media (max-width: 600px) {
     .menu-btn {
-        display: flex;
+
+        display: none;
+        width: 2.75rem;
+        height: 2.75rem;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        cursor: pointer;
+
     }
 
     .menu-box {
         display: none;
+        width: 100%;
+        flex-basis: 100%;
         flex-direction: column;
         background-color: var(--color-superficie);
         padding: .625rem;
+    }
+
+    #menu-toggle:checked~.menu-box {
+        display: flex;
     }
 
     .header-inicio__izquierda {
@@ -2247,6 +2257,20 @@ a,
         flex-wrap: wrap;
         align-items: center;
         gap: .75rem;
+    }
+
+    .menu-box .navegacion__lista {
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        gap: .5rem;
+    }
+
+    .menu-box .navegacion__enlace {
+        width: 100%;
+        text-align: center;
+        font-size: .875rem;
+        padding: .75rem;
     }
 
     .menu-box {

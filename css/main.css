@@ -838,13 +838,14 @@ main {
 .lightbox {
     position: fixed;
     background-color: var(--color-transparente);
-    display: flex;
+    display: grid;
+    grid-template-columns: min(85%, 56.25rem);
+    align-content: center;
     justify-content: center;
     align-items: center;
     z-index: 100;
     inset: 0;
     gap: 1rem;
-    flex-direction: column;
     opacity: 0;
     visibility: hidden;
     pointer-events: none;
@@ -868,7 +869,7 @@ main {
 }
 
 .lightbox picture {
-    width: 85%;
+    width: 100%;
     max-width: 56.25rem;
     display: flex;
     justify-content: center;
@@ -888,8 +889,7 @@ main {
     color: var(--color-texto);
     font-size: 2rem;
     cursor: pointer;
-    align-items: right;
-    justify-content: right;
+    justify-self: end;
     transition: transform .2s ease;
 }
 

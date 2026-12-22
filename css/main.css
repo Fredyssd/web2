@@ -369,6 +369,7 @@ main {
     align-items: center;
     margin: .75rem 0 0;
     gap: .75rem;
+    list-style: none;
 }
 
 .redes-sociales a:hover svg {

@@ -2185,15 +2185,19 @@ a,
     display: none;
     flex-direction: column;
     cursor: pointer;
+    width: 2.75rem;
+    height: 2.75rem;
+    justify-content: center;
+    align-items: center;
 }
 
 .menu-btn span,
 .menu-btn span::before,
 .menu-btn span::after {
     display: block;
-    width: 25px;
-    height: 3px;
-    background-color: #333;
+    width: 1.5625rem;
+    height: .1875rem;
+    background-color: var(--color-verderesalto);
     position: relative;
 }
 
@@ -2204,16 +2208,16 @@ a,
 }
 
 .menu-btn span::before {
-    top: -8px;
+    top: -0.5rem;
 }
 
 .menu-btn span::after {
-    top: 8px;
+    top: .5rem;
 }
 
 .menu-box {
     display: flex;
-    gap: 15px;
+    gap: .9375rem;
 }
 
 /* Toggle effect */
@@ -2222,7 +2226,7 @@ a,
 }
 
 #menu-toggle:checked~.menu-box {
-    display: block;
+    display: flex;
 }
 
 /* Responsive rules */
@@ -2234,7 +2238,18 @@ a,
     .menu-box {
         display: none;
         flex-direction: column;
-        background-color: #f4f4f4;
-        padding: 10px;
+        background-color: var(--color-superficie);
+        padding: .625rem;
+    }
+
+    .header-inicio__izquierda {
+        width: 100%;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: .75rem;
+    }
+
+    .menu-box {
+        flex-basis: 100%;
     }
 }

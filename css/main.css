@@ -27,7 +27,6 @@
 }
 
 /*Footer*/
-
 * {
     margin: 0;
     padding: 0;
@@ -39,7 +38,6 @@ html {
 }
 
 body {
-
     font-family: "Inter", Verdana, Geneva, Tahoma, sans-serif;
     background-color: var(--color-body);
     color: var(--color-texto);
@@ -47,7 +45,6 @@ body {
     flex-direction: column;
     min-height: 100vh;
     width: 100%;
-
 }
 
 button,
@@ -70,23 +67,19 @@ main {
 .carrito {
     width: min(90%, 87.5rem);
     margin: 0 auto;
-
 }
 
 
 /*  Header*/
 
 .header-inicio {
-
     width: 100%;
     background-color: var(--color-superficie);
     padding: 1.125rem .3125rem;
     border: .0625rem solid var(--color-bordes);
-
 }
 
 .header-inicio__superior {
-
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
@@ -96,21 +89,17 @@ main {
 /*Logo*/
 
 .header-inicio__izquierda {
-
     display: flex;
     align-items: flex-start;
-
 }
 
 .header-inicio__logo {
     display: flex;
     align-items: center;
     text-decoration: none;
-
 }
 
 .header-inicio__logo img {
-
     width: 13.75rem;
     height: auto;
     object-fit: contain;
@@ -119,24 +108,18 @@ main {
 
 /*navegación*/
 .navegacion {
-
     display: flex;
     align-items: center;
-
-
 }
 
 .navegacion__lista {
-
     display: flex;
     list-style: none;
     flex-wrap: wrap;
     gap: .25rem;
-
 }
 
 .navegacion__enlace {
-
     color: var(--color-texto);
     text-decoration: none;
     display: block;
@@ -149,19 +132,16 @@ main {
 .indicador--activo,
 .navegacion__enlace--activo,
 .navegacion__enlace:hover {
-
     color: var(--color-fondotexto);
     background-color: var(--color-verderesalto);
 }
 
 /*perfil*/
 .usuario {
-
     position: relative;
 }
 
 .usuario__boton {
-
     display: flex;
     align-items: center;
     gap: .625rem;
@@ -173,19 +153,14 @@ main {
 }
 
 .usuario__boton img {
-
     width: 2.5rem;
     height: 2.5rem;
     border-radius: 50%;
     object-fit: cover;
-
 }
 
-
 /*menú desplegable*/
-
 .usuario__menu {
-
     display: none;
     position: absolute;
     top: 100%;
@@ -196,7 +171,6 @@ main {
     border-radius: .375rem;
     overflow: hidden;
     z-index: 10;
-
 }
 
 .usuario__nombre {
@@ -206,18 +180,14 @@ main {
 }
 
 .usuario__menu a {
-
     display: block;
     padding: .75rem .9375rem;
     color: var(--color-texto);
     text-decoration: none;
-
 }
 
 .usuario__menu a:hover {
-
     background-color: var(--color-busqueda);
-
 }
 
 .usuario__menu--activo {
@@ -225,7 +195,6 @@ main {
 }
 
 .header-inicio__inferior {
-
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -233,7 +202,6 @@ main {
 }
 
 /*Buscador */
-
 .solo-lectores {
     position: absolute;
     width: .0625rem;
@@ -244,7 +212,6 @@ main {
     clip-path: inset(50%);
     white-space: nowrap;
     border: 0;
-
 }
 
 .buscador {
@@ -257,7 +224,6 @@ main {
 }
 
 .buscador input {
-
     flex: 1;
     min-width: 0;
     padding: 0 .75rem;
@@ -266,11 +232,9 @@ main {
     border: none;
     outline: none;
     font-size: .875rem;
-
 }
 
 .buscador button {
-
     width: 2.8125rem;
     border: none;
     background-color: var(--color-busqueda);
@@ -280,22 +244,16 @@ main {
 }
 
 .buscador button:hover {
-
     background-color: var(--color-fondotexto);
-
 }
 
 /*carrito*/
-
 .carrito-pago {
-
     display: flex;
     justify-content: flex-end;
-
 }
 
 .carrito-pago__boton {
-
     display: flex;
     align-items: center;
     padding: .5625rem .9375rem;
@@ -305,17 +263,13 @@ main {
     color: var(--color-verderesalto);
     font-size: .9375rem;
     cursor: pointer;
-
 }
 
 .carrito-pago__boton:hover {
     color: var(--color-fondotexto);
     background-color: var(--color-verderesalto);
     border: .0625rem solid var(--color-bordes);
-
 }
-
-
 
 .pie-pagina {
     width: 100%;
@@ -396,7 +350,6 @@ main {
 
 .pie-pagina__lista {
     list-style: none;
-
     display: flex;
     flex-direction: column;
     gap: .75rem;
@@ -434,8 +387,6 @@ main {
     text-align: center;
 }
 
-/*index*/
-
 /*Contenido principal*/
 .exhibicion-juego {
     background-color: var(--color-superficie);
@@ -465,9 +416,7 @@ main {
     align-items: start;
 }
 
-
 /*columna izquierda*/
-
 .exhibicion-juego__principal {
     width: 100%;
     aspect-ratio: 16 / 9;
@@ -491,17 +440,14 @@ main {
     height: 100%;
     display: block;
     object-fit: cover;
-
 }
 
 /*imegen derecha*/
-
 .exhibicion-juego__galeria {
     display: flex;
     flex-direction: column;
     gap: 1.125rem;
 }
-
 
 /*Título del juego*/
 .exhibicion-juego__titulo {
@@ -512,13 +458,10 @@ main {
 }
 
 /*imagenes mini*/
-
 .exhibicion-juego__miniaturas {
-
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: .75rem;
-
 }
 
 .exhibicion-juego__miniaturas button {
@@ -546,11 +489,9 @@ main {
         transform: translateX(0);
         opacity: 1;
     }
-
 }
 
 .exhibicion-juego__miniaturas img {
-
     width: 100%;
     aspect-ratio: 16 / 9;
     display: block;
@@ -563,7 +504,6 @@ main {
 }
 
 /*Compra*/
-
 .exhibicion-juego__compra {
     display: grid;
     grid-template-columns: auto 1fr;
@@ -617,7 +557,6 @@ main {
 }
 
 .exhibicion-juego__controles {
-
     display: flex;
     justify-content: center;
     align-items: center;
@@ -627,7 +566,6 @@ main {
 }
 
 .control-juego {
-
     background-color: var(--color-boton);
     color: var(--color-verderesalto);
     border: none;
@@ -657,7 +595,6 @@ main {
     outline-offset: .1875rem;
 }
 
-
 /*fila juegos*/
 .juegos-destacados {
     display: grid;
@@ -675,7 +612,6 @@ main {
 }
 
 .tarjeta-juego {
-
     display: flex;
     flex-direction: column;
     min-width: 0;
@@ -691,12 +627,10 @@ main {
 }
 
 .tarjeta-juego img {
-
     width: 100%;
     aspect-ratio: 16/9;
     display: block;
     object-fit: cover;
-
 }
 
 .tarjeta-juego__informacion {
@@ -716,26 +650,20 @@ main {
     align-self: flex-start;
     line-height: 1.6;
     border-radius: .125rem;
-
 }
 
 .tarjeta-juego__titulo {
-
     color: var(--color-texto);
     font-size: 1.125rem;
-
 }
 
 .tarjeta-juego__descripcion {
-
     color: var(--color-texto);
     font-size: .8125rem;
     line-height: 1.6;
-
 }
 
 .tarjeta-juego__precio {
-
     display: flex;
     align-items: center;
     margin: auto 0 0;
@@ -751,7 +679,6 @@ main {
 }
 
 .tarjeta-juego__descuento {
-
     background-color: var(--color-descuento);
     color: var(--color-fondotexto);
     font-size: .875rem;
@@ -762,7 +689,6 @@ main {
     align-items: center;
     justify-content: center;
     margin: 0 auto 0 0;
-
 }
 
 .tarjeta-juego__valor {
@@ -772,7 +698,6 @@ main {
 }
 
 /*categorías index*/
-
 .oferta-categorias {
     width: 100%;
     max-width: none;
@@ -781,7 +706,6 @@ main {
     box-sizing: border-box;
     background-color: var(--color-superficie);
     color: var(--color-texto);
-
 }
 
 .oferta-categorias__titulo {
@@ -805,7 +729,6 @@ main {
     text-align: center;
     cursor: pointer;
     transition: transform .4s ease;
-
 }
 
 .oferta-categorias__tarjeta:hover {
@@ -818,7 +741,6 @@ main {
     object-fit: cover;
 }
 
-
 .oferta-categorias__cantidad {
     margin: 0;
     color: var(--color-verderesalto);
@@ -826,7 +748,6 @@ main {
 }
 
 /*Lightbox*/
-
 .lightbox__abrir {
     width: 100%;
     padding: 0;
@@ -850,7 +771,6 @@ main {
     visibility: hidden;
     pointer-events: none;
     transition: opacity .5s, visibility .3s;
-
 }
 
 .lightbox.lightbox--activo {
@@ -858,7 +778,6 @@ main {
     visibility: visible;
     pointer-events: auto;
 }
-
 
 .lightbox .lightbox__cerrar:hover {
     transform: scale(.95);
@@ -883,7 +802,6 @@ main {
 }
 
 .lightbox .lightbox__cerrar {
-
     background: var(--color-transparente);
     border: none;
     color: var(--color-texto);
@@ -894,18 +812,14 @@ main {
 }
 
 /*Categoría*/
-
 .pagina-categoria .contenedor-busqueda {
-
     display: flex;
     justify-content: center;
     align-items: center;
     width: 100%;
-
 }
 
 .pagina-categoria .herramientas-tienda {
-
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -916,11 +830,9 @@ main {
     background-color: var(--color-superficie);
     border: .0625rem solid var(--color-bordes);
     border-radius: .125rem;
-
 }
 
 /*Estructura ordenar*/
-
 .exhibicion-juego__indicadores,
 .pagina-categoria .ordenar-tienda {
     display: flex;
@@ -939,9 +851,7 @@ main {
 }
 
 .pagina-categoria .ordenar-tienda__seleccion option {
-
     background-color: var(--color-busqueda);
-
 }
 
 .herramientas-tienda .titulo-inicio {
@@ -949,13 +859,10 @@ main {
 }
 
 /*visualización*/
-
 .pagina-categoria .visualizacion-tienda {
-
     display: flex;
     align-items: center;
     gap: .5rem;
-
 }
 
 .pagina-categoria .visualizacion-tienda__boton {
@@ -966,7 +873,6 @@ main {
     border: .0625rem solid var(--color-bordes);
     border-radius: .125rem;
     cursor: pointer;
-
 }
 
 .pagina-categoria .visualizacion-tienda__boton:hover {
@@ -980,24 +886,19 @@ main {
 }
 
 /*contenido categoría*/
-
 .pagina-categoria .catalogo {
     display: grid;
     grid-template-columns: 13.75rem minmax(0, 1fr);
     gap: 1.25rem;
     margin: 0 auto 1.5625rem;
-
 }
 
 /*filtro*/
-
 .pagina-categoria .filtros {
-
     padding: 1.25rem;
     background-color: var(--color-superficie);
     border-radius: .125rem;
     height: auto;
-
 }
 
 .pagina-categoria .filtros h2 {
@@ -1025,13 +926,10 @@ main {
 }
 
 /* columna juegos*/
-
 .pagina-categoria .catalogo-juegos {
-
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 1.5625rem;
-
 }
 
 /*filtro visualización*/
@@ -1046,7 +944,6 @@ main {
 }
 
 .catalogo-juegos--vista-fila .tarjeta-juego picture {
-
     width: 25%;
     flex-shrink: 0;
 }
@@ -1070,7 +967,6 @@ main {
     display: none;
 }
 
-
 .pagina-categoria .juegos {
     background-color: var(--color-superficie);
     border: .0625rem solid var(--color-bordes);
@@ -1085,7 +981,6 @@ main {
     aspect-ratio: 1/1;
     object-fit: cover;
     border-radius: .125rem;
-
 }
 
 .pagina-categoria .juegos h3 {
@@ -1094,9 +989,7 @@ main {
 }
 
 /* botones */
-
 .pagina-categoria .juego-info {
-
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -1109,15 +1002,12 @@ main {
     font-size: 1rem;
 }
 
-
 /*Reseña*/
-
 .contenedor-detalle {
     margin: 1.875rem auto .625rem;
     display: grid;
     gap: 1.5625rem;
     grid-template-columns: minmax(0, 70fr) minmax(0, 30fr);
-
 }
 
 .detalle-juego__multimedia {
@@ -1148,7 +1038,6 @@ main {
 }
 
 /*videos mini*/
-
 .detalle-juego__videos-lista {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1174,12 +1063,10 @@ main {
 }
 
 .detalle-juego__video-mini video {
-
     width: 100%;
     aspect-ratio: 16/9;
     object-fit: cover;
     border-radius: .125rem;
-
 }
 
 /*información*/
@@ -1202,7 +1089,6 @@ main {
 }
 
 /*Descripción valoracion*/
-
 .detalle-juego__descripcion,
 .detalle-juego__ficha,
 .detalle-juego__valoracion {
@@ -1210,7 +1096,6 @@ main {
     border: .0625rem solid var(--color-bordes);
     border-radius: .125rem;
     background-color: var(--color-superficie);
-
 }
 
 /*títulos*/
@@ -1227,13 +1112,10 @@ main {
 
 .detalle-juego__nota {
     font-weight: bold;
-
 }
 
 /*juegos*/
-
 .detalle-juego__resena {
-
     display: grid;
     grid-template-columns: minmax(0, 70fr) minmax(0, 30fr);
     gap: 1.5625rem;
@@ -1297,12 +1179,10 @@ main {
 }
 
 /*Ofertas*/
-
 .contenedor-oferta {
     display: flex;
     flex-direction: column;
     margin: 1.25rem auto;
-
 }
 
 .contenedor-oferta .juegos-destacados {
@@ -1310,43 +1190,31 @@ main {
 }
 
 /*primera fila */
-
-
-
 .etiqueta-categoria--accion {
-
     background-color: var(--color-accion);
 }
 
 .etiqueta-categoria--aventura {
-
     background-color: var(--color-aventura);
 }
 
 .etiqueta-categoria--deportes {
-
     background-color: var(--color-deportes);
 }
 
 .etiqueta-categoria--estrategia {
-
     background-color: var(--color-estrategia);
 }
 
 .etiqueta-categoria--simulacion {
-
     background-color: var(--color-simulacion);
 }
 
 .etiqueta-categoria--terror {
-
     background-color: var(--color-terror);
 }
 
-
-
 /*lista juegos*/
-
 .contenedor-oferta .oferta {
     display: block;
     width: 100%;
@@ -1356,14 +1224,12 @@ main {
     box-sizing: border-box;
     background-color: var(--color-superficie);
     color: var(--color-texto);
-
 }
 
 .oferta__lista {
     display: none;
     flex-direction: column;
     width: 100%;
-
 }
 
 .oferta__lista--activa {
@@ -1390,9 +1256,7 @@ main {
 }
 
 .oferta__juego {
-
     display: grid;
-    /* grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr) minmax(0, 2fr) repeat(2, minmax(0, 1.2fr));(11.25rem, 1fr) 16.875rem repeat(2, 10rem); */
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr) minmax(0, 2fr) repeat(2, minmax(0, 1.2fr));
     align-items: center;
     gap: .9375rem;
@@ -1411,9 +1275,7 @@ main {
     display: block;
     object-fit: cover;
     border-radius: .125rem;
-
 }
-
 
 .oferta__juego .oferta__informacion {
     min-width: 0;
@@ -1462,7 +1324,6 @@ main {
 }
 
 .oferta__descripcion {
-
     display: grid;
     grid-column: 1 / -1;
     grid-template-rows: 0fr 0fr;
@@ -1482,7 +1343,6 @@ main {
 }
 
 .oferta__descripcion>* {
-
     min-height: 0;
     overflow: hidden;
 }
@@ -1494,7 +1354,6 @@ main {
     border-top-width: .0625rem;
     opacity: 1;
     visibility: visible;
-
 }
 
 .oferta__encabezado {
@@ -1505,7 +1364,6 @@ main {
 
 .oferta__encabezado h3 {
     font-size: 1.125rem;
-
 }
 
 .oferta__descripcion {
@@ -1542,7 +1400,6 @@ main {
 }
 
 .oferta-gratis__tarjeta img {
-
     display: block;
     width: 100%;
     height: 11.25rem;
@@ -1569,7 +1426,6 @@ main {
 }
 
 /*Registro*/
-
 .registro {
     background: var(--color-body);
     color: var(--color-texto);
@@ -1591,7 +1447,6 @@ main {
 }
 
 /* formulario */
-
 .registro__contenedor {
     max-width: 31.25rem;
     margin: 0 auto;
@@ -1611,7 +1466,6 @@ main {
     display: flex;
     flex-direction: column;
     gap: .5rem;
-
 }
 
 .registro__label {
@@ -1627,7 +1481,6 @@ main {
     border-radius: .125rem;
     color: var(--color-texto);
     font-size: .8125rem;
-
 }
 
 .registro__fondo {
@@ -1641,7 +1494,6 @@ main {
     opacity: .05;
     pointer-events: none;
     transition: transform .2s ease-out;
-
 }
 
 .registro__frente {
@@ -1657,7 +1509,6 @@ main {
 }
 
 /* enlace */
-
 .registro__enlace {
     text-align: center;
     font-size: .75rem;
@@ -1678,12 +1529,10 @@ main {
 }
 
 /*Carrito*/
-
 .carrito {
     background: var(--color-body);
     color: var(--color-texto);
     padding: 1.25rem;
-
 }
 
 .carrito__contenido {
@@ -1710,11 +1559,8 @@ main {
     border-radius: .125rem;
 }
 
-
 /* juegos */
-
 .juego-carrito {
-
     display: grid;
     grid-template-columns: 9.375rem minmax(0, 1fr) 5.625rem;
     gap: .9375rem;
@@ -1732,7 +1578,6 @@ main {
     height: 100%;
     object-fit: cover;
     border-radius: .125rem;
-
 }
 
 .juego-carrito__descuento {
@@ -1743,7 +1588,6 @@ main {
     font-size: .6875rem;
     font-weight: bold;
 }
-
 
 .juego-carrito__titulo {
     font-size: .9375rem;
@@ -1756,7 +1600,6 @@ main {
     font-size: .6875rem;
     line-height: 1.5;
     margin: 0 0 .3125rem;
-
 }
 
 .juego-carrito__precio {
@@ -1781,7 +1624,6 @@ main {
 }
 
 /*Resumen pedido*/
-
 .resumen {
     background-color: var(--color-superficie);
     border: .0625rem solid var(--color-bordes);
@@ -1820,7 +1662,6 @@ main {
 }
 
 /* total */
-
 .resumen__totalpedido {
     display: flex;
     justify-content: space-between;
@@ -1841,7 +1682,6 @@ main {
 }
 
 /* métodos de pago */
-
 .resumen__metodos {
     display: flex;
     padding: .75rem .3125rem;
@@ -1899,7 +1739,6 @@ main {
 
 .resumen__metodo span {
     font-size: .9375rem;
-
 }
 
 .usuario__boton:hover {
@@ -2020,7 +1859,6 @@ a,
     .oferta-categorias__lista {
         grid-template-columns: repeat(3, minmax(0, 1fr));
     }
-
 }
 
 /*tablets*/
@@ -2040,7 +1878,6 @@ a,
 
 /* móvil */
 @media screen and (max-width: 600px) {
-
     .header-inicio {
         padding: 10px 5px;
     }
@@ -2080,7 +1917,6 @@ a,
     }
 
     .header-inicio__inferior {
-
         flex-direction: row;
         flex-wrap: nowrap;
         align-items: center;
@@ -2138,7 +1974,6 @@ a,
     }
 
     .navegacion__lista {
-
         width: 100%;
         flex-direction: row;
         flex-wrap: wrap;
